@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+*.exe
+
+# 运行产物
+output/
+female_reader.log
+female_reader_settings.json
+female_reader_inbox.txt
+
+# 备份文件
+*.bak
+*.bak_*
