@@ -226,48 +226,110 @@ def _apply_tone_audio(wav_path: Path, tone: str) -> None:
         tmp.unlink(missing_ok=True)
 
 
-def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
-              tone: str = DEFAULT_TONE) -> bool:
-    prof = tone_profile(tone)
-    styled = apply_tone_style(text, tone)
-    eff_speed = max(0.5, min(1.6, speed * prof["speed"]))
-    payload = {
-        "text": styled,
-        "text_lang": "zh",
-        "ref_audio_path": REF_AUDIO,
-        "prompt_text": REF_TEXT,
-        "prompt_lang": "zh",
-        "speed_factor": eff_speed,
-        "temperature": prof["temperature"],
-        "top_p": prof["top_p"],
-        "top_k": TOP_K,
-        "media_type": "wav",
-        "streaming_mode": False,
-        "text_split_method": "cut5" if batch else "cut0",
-        "batch_size": 4 if batch else 1,
-        "parallel_infer": True,
-    }
-    cache_dir = TMP_DIR / "cache"
-    cache_dir.mkdir(exist_ok=True)
-    key = hashlib.sha1(
-        f"{REF_AUDIO}|{eff_speed:.3f}|{batch}|{tone}|{styled}".encode()).hexdigest()
-    cached = cache_dir / f"{key}.wav"
-    if cached.exists() and cached.stat().st_size > 1000:
-        shutil.copyfile(cached, out_wav)
-        return True
+def _sanitize_tts_text(text: str) -> str:
+    """去掉 api_v2 Bert/G2P 易 400 的字符:控制符/emoji/markdown/波浪号/省略号。"""
+    t = clean_for_speech(text or "")
+    t = t.replace("～", "，").replace("~", "，")
+    t = t.replace("……", "。").replace("…", "。")
+    t = re.sub(r"[\x00-\x1f\x7f]", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" ，,")
+    return t
+
+
+def _tts_request(payload: dict) -> bytes:
     req = urllib.request.Request(
         API_BASE + "/tts",
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json; charset=utf-8"},
     )
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
             data = r.read()
-    except Exception as e:
-        print(f"合成请求失败: {e}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:1000]
+        msg = f"tts HTTP {e.code}: {body} | text={payload.get('text','')[:80]!r}"
+        print(msg)
+        log_line(msg)
+        raise
+    if len(data) < 1000 or not data.startswith(b"RIFF"):
+        msg = f"tts 返回非 wav({len(data)}B): {data[:300]!r}"
+        print(msg)
+        log_line(msg)
+        raise ValueError(msg)
+    return data
+
+
+def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
+              tone: str = DEFAULT_TONE) -> bool:
+    prof = tone_profile(tone)
+    styled = _sanitize_tts_text(apply_tone_style(text, tone))
+    plain = _sanitize_tts_text(text)
+    if not styled:
         return False
-    if len(data) < 1000:
-        print(f"合成失败,返回太短: {data[:200]!r}")
+    eff_speed = max(0.5, min(1.6, speed * prof["speed"]))
+    base = {
+        "text_lang": "zh",
+        "ref_audio_path": REF_AUDIO,
+        "prompt_text": REF_TEXT,
+        "prompt_lang": "zh",
+        "media_type": "wav",
+        "streaming_mode": False,
+    }
+    # 参数合法化:温度/top_p 夹到 (0,1],batch_size=1、关并行推理(CPU 上易崩),
+    # 长段用 cut5 让服务端再分句,短段 cut0。
+    attempts = [
+        dict(base, text=styled, speed_factor=eff_speed,
+             temperature=max(0.1, min(1.0, prof["temperature"])),
+             top_p=max(0.01, min(1.0, prof["top_p"])), top_k=int(TOP_K),
+             text_split_method="cut5" if len(styled) > 80 else "cut0",
+             batch_size=1, parallel_infer=False),
+        # 400 降级重试:去语气标点、默认采样参数、语速收窄、cut5 分句
+        dict(base, text=plain, speed_factor=max(0.8, min(1.2, eff_speed)),
+             temperature=TEMPERATURE, top_p=TOP_P, top_k=int(TOP_K),
+             text_split_method="cut5", batch_size=1, parallel_infer=False),
+    ]
+    cache_dir = TMP_DIR / "cache"
+    cache_dir.mkdir(exist_ok=True)
+    key = hashlib.sha1(
+        f"{REF_AUDIO}|{eff_speed:.3f}|{batch}|{tone}|{styled}|v2".encode()).hexdigest()
+    cached = cache_dir / f"{key}.wav"
+    if cached.exists() and cached.stat().st_size > 1000:
+        shutil.copyfile(cached, out_wav)
+        return True
+    data = None
+    for payload in attempts:
+        try:
+            data = _tts_request(payload)
+            break
+        except Exception as e:
+            print(f"合成请求失败,降级重试: {e}")
+    if data is None:
+        # 仍失败且文本较长:对半拆分递归合成再拼接,别整段丢弃
+        if len(plain) > 40:
+            mid = len(plain) // 2
+            cut = max(plain.rfind(c, 0, mid + 20) for c in "。！？，,；;、")
+            if cut < 10:
+                cut = mid
+            parts = [plain[:cut + 1].strip(), plain[cut + 1:].strip()]
+            tmp_parts = []
+            for idx, part in enumerate(parts):
+                if not part:
+                    continue
+                tmp = out_wav.with_suffix(f".part{idx}.wav")
+                if synth_one(part, speed, tmp, batch=False, tone=DEFAULT_TONE):
+                    tmp_parts.append(tmp)
+            if tmp_parts:
+                try:
+                    if len(tmp_parts) == 1:
+                        shutil.copyfile(tmp_parts[0], out_wav)
+                    else:
+                        _concat_wavs(tmp_parts, out_wav)
+                    for tmp in tmp_parts:
+                        tmp.unlink(missing_ok=True)
+                    shutil.copyfile(out_wav, cached)
+                    return True
+                except Exception as e:
+                    log_line(f"split synth concat failed: {e}")
         return False
     out_wav.write_bytes(data)
     _apply_tone_audio(out_wav, tone)  # 变调后的版本进缓存,重复朗读不用再处理
@@ -457,18 +519,21 @@ class Reader:
         if not ensure_api(self.status):
             return
         # 第一小句单独合成尽快出声(实测约 0.55s/字+固定开销),
-        # 剩余整段一次 batch 请求(实测比逐句快约两成),播放第一句时预合成
+        # 其余按句分段(每段<=120字),播放当前段时预合成下一段
         raw_segs = split_text(text)
         first = raw_segs[0] if raw_segs else text
         clause = re.split(r"(?<=[，,、])", first)[0]
-        rest = ""
+        rest_pieces: list[str] = []
         if 4 <= len(clause) < len(first):
-            rest = first[len(clause):].strip(" ，,")
+            rest_pieces.append(first[len(clause):].strip(" ，,"))
             first = clause
-        if len(raw_segs) > 1:
-            rest = (rest + "".join(raw_segs[1:])).strip()
-        segs = [first] + ([rest] if rest else [])
-        batch_flags = [False] + ([True] if rest else [])
+        rest_pieces += raw_segs[1:]
+        # 每段 <=MAX_CHARS 独立合成:一段失败只跳过该段,不丢后面全部
+        segs = [first]
+        for piece in rest_pieces:
+            segs += split_text(piece)
+        segs = [x for x in segs if x.strip()]
+        batch_flags = [False] * len(segs)
         if not segs:
             self.status("没有可读的文字")
             return
