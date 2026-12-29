@@ -15,6 +15,11 @@ female_reader.log
 female_reader_settings.json
 female_reader_inbox.txt
 
+# Android 构建产物
+.gradle/
+local.properties
+*.apk
+
 # 备份文件
 *.bak
 *.bak_*
