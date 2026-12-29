@@ -20,6 +20,7 @@
            background: #0284c7; color: #fff; font-weight: 600; margin-top: 12px; }
   button:disabled { background: #94a3b8; }
   button.sub { background: #e0f2fe; color: #0369a1; font-size: 15px; padding: 11px; }
+  button.stop { background: #fee2e2; color: #b91c1c; font-size: 15px; padding: 11px; display: none; }
   #status { font-size: 14px; color: #475569; min-height: 20px; margin-top: 10px;
             word-break: break-all; }
   audio { width: 100%; margin-top: 12px; display: none; }
@@ -40,7 +41,7 @@
 
 <div class="card">
   <label>要朗读的文字</label>
-  <textarea id="text" placeholder="粘贴或输入文字，长文会自动分段合成后合并成一个 mp3"></textarea>
+  <textarea id="text" placeholder="粘贴或输入文字，长文边合成边播放，不用等全部完成"></textarea>
   <div class="row">
     <div><label>语气</label>
       <select id="tone">
@@ -50,8 +51,9 @@
     <div><label>语速 <span id="speedVal">1.00</span></label>
       <input id="speed" type="range" min="0.7" max="1.4" step="0.05" value="1"></div>
   </div>
-  <button id="readBtn">▶ 朗读</button>
-  <button class="sub" id="saveBtn" disabled>💾 保存 mp3 到手机</button>
+  <button id="readBtn">▶ 朗读（边合成边播）</button>
+  <button class="stop" id="stopBtn">⏹ 停止</button>
+  <button class="sub" id="saveBtn" disabled>💾 保存完整 mp3 到手机</button>
   <audio id="player" controls></audio>
   <div id="status"></div>
 </div>
@@ -62,15 +64,16 @@ const store = {
   get(k, d) { try { return localStorage.getItem(k) || d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 };
-// 从电脑网页打开时自动用当前主机；APK 里填保存过的 IP
 $('ip').value = store.get('fr_ip', location.hostname && location.protocol.startsWith('http') ? location.hostname : '');
 $('port').value = store.get('fr_port', location.port || '9882');
 $('tone').value = store.get('fr_tone', '正常');
 $('speed').oninput = () => $('speedVal').textContent = Number($('speed').value).toFixed(2);
 
 let lastBlob = null, lastName = 'female_reader.mp3';
+let playing = false, currentJob = null;
 const base = () => `http://${$('ip').value.trim()}:${$('port').value.trim() || '9882'}`;
 const say = m => $('status').textContent = m;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 function remember() {
   store.set('fr_ip', $('ip').value.trim()); store.set('fr_port', $('port').value.trim());
   store.set('fr_tone', $('tone').value);
@@ -79,11 +82,24 @@ function remember() {
 $('testBtn').onclick = async () => {
   remember(); say('连接中…');
   try {
-    const r = await fetch(base() + '/health');
-    const j = await r.json();
+    const j = await (await fetch(base() + '/health')).json();
     say(j.ok ? `✅ 已连接电脑，合成引擎${j.api_ready ? '就绪' : '未启动（首次朗读会自动拉起，约1-2分钟）'}`
              : '❌ 电脑服务异常');
   } catch (e) { say('❌ 连不上：检查电脑 mobile_server 是否启动、IP 是否正确、是否同一 WiFi、防火墙是否放行 9882'); }
+};
+
+async function fetchSeg(job, i) {
+  const r = await fetch(`${base()}/tts/seg?job=${job}&i=${i}`);
+  if (!r.ok) throw new Error('取段失败 ' + r.status);
+  return URL.createObjectURL(await r.blob());
+}
+
+$('stopBtn').onclick = async () => {
+  playing = false;
+  $('player').pause();
+  if (currentJob) fetch(`${base()}/tts/cancel?job=${currentJob}`, { method: 'POST' }).catch(() => {});
+  say('⏹ 已停止');
+  $('readBtn').disabled = false; $('stopBtn').style.display = 'none';
 };
 
 $('readBtn').onclick = async () => {
@@ -92,34 +108,85 @@ $('readBtn').onclick = async () => {
   if (!$('ip').value.trim()) { say('先填电脑 IP'); return; }
   remember();
   $('readBtn').disabled = true; $('saveBtn').disabled = true;
-  say('合成中…长文要等一会儿，电脑端在逐段合成');
+  $('stopBtn').style.display = 'block';
+  lastBlob = null; playing = true;
+  const p = $('player'); p.style.display = 'block';
   try {
-    const r = await fetch(base() + '/tts', {
+    say('提交中…');
+    const r = await fetch(base() + '/tts/start', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ text, tone: $('tone').value, speed: Number($('speed').value) })
     });
     if (!r.ok) throw new Error((await r.text()).slice(0, 200));
-    lastBlob = await r.blob();
-    const cd = r.headers.get('Content-Disposition') || '';
-    const m = cd.match(/filename="?([^"]+)"?/); if (m) lastName = m[1];
-    const url = URL.createObjectURL(lastBlob);
-    const p = $('player'); p.src = url; p.style.display = 'block';
-    await p.play().catch(() => {});
-    $('saveBtn').disabled = false;
-    say(`✅ 合成完成（${(lastBlob.size / 1024).toFixed(0)} KB），正在播放`);
+    const { job, total } = await r.json();
+    currentJob = job;
+    say(`共 ${total} 段，合成好一段播一段…`);
+
+    // 状态轮询（后台）：更新已就绪段、完整 mp3 就绪后启用保存
+    let status = { ready: [], failed: [], state: 'queued', full_ready: false };
+    (async () => {
+      while (playing && currentJob === job) {
+        try {
+          status = await (await fetch(`${base()}/tts/status?job=${job}`)).json();
+          if (status.full_ready && !lastBlob) {
+            const fr2 = await fetch(`${base()}/tts/full?job=${job}`);
+            if (fr2.ok) {
+              lastBlob = await fr2.blob();
+              const m = (fr2.headers.get('Content-Disposition') || '').match(/filename="?([^"]+)"?/);
+              if (m) lastName = m[1];
+              $('saveBtn').disabled = false;
+            }
+          }
+          if (status.state === 'done' || status.state === 'error') break;
+        } catch (e) {}
+        await sleep(800);
+      }
+    })();
+
+    const segCache = {};  // i -> Promise<url>，预取下一段
+    const getSeg = i => segCache[i] || (segCache[i] = fetchSeg(job, i));
+    for (let i = 0; i < total && playing; i++) {
+      // 等第 i 段合成好（或失败跳过）
+      while (playing && !status.ready.includes(i) && !status.failed.includes(i)) {
+        if (status.state === 'error') throw new Error(status.error || '合成失败');
+        say(`⏳ 合成中 ${status.ready.length}/${total} 段…`);
+        await sleep(600);
+      }
+      if (!playing) break;
+      if (status.failed.includes(i)) continue;
+      const url = await getSeg(i);
+      if (i + 1 < total) {  // 播当前段时预取下一段（等它就绪后立刻取）
+        (async () => { while (playing && !status.ready.includes(i + 1) &&
+                              !status.failed.includes(i + 1)) await sleep(600);
+                       if (status.ready.includes(i + 1)) getSeg(i + 1).catch(() => {}); })();
+      }
+      say(`▶ 播放第 ${i + 1}/${total} 段（已合成 ${status.ready.length} 段）`);
+      p.src = url;
+      await p.play().catch(() => {});
+      await new Promise(res => { p.onended = res; p.onerror = res;
+        const chk = setInterval(() => { if (!playing) { clearInterval(chk); res(); } }, 300);
+        p.addEventListener('ended', () => clearInterval(chk), { once: true }); });
+    }
+    if (playing) {
+      // 等完整 mp3 合并好
+      for (let k = 0; k < 60 && !lastBlob; k++) await sleep(1000);
+      say(lastBlob ? `✅ 播放完成，完整 mp3 可保存（${(lastBlob.size / 1024).toFixed(0)} KB）`
+                   : '✅ 播放完成');
+    }
   } catch (e) { say('❌ 失败：' + e.message); }
-  $('readBtn').disabled = false;
+  playing = false; currentJob = null;
+  $('readBtn').disabled = false; $('stopBtn').style.display = 'none';
 };
 
 $('saveBtn').onclick = async () => {
   if (!lastBlob) return;
-  if (window.Android && Android.saveBase64) {          // APK 壳：存到 Download/FemaleReader
+  if (window.Android && Android.saveBase64) {
     const buf = new Uint8Array(await lastBlob.arrayBuffer());
     let bin = ''; const CH = 0x8000;
     for (let i = 0; i < buf.length; i += CH)
       bin += String.fromCharCode.apply(null, buf.subarray(i, i + CH));
     say(Android.saveBase64(btoa(bin), lastName));
-  } else {                                              // 浏览器：普通下载
+  } else {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(lastBlob); a.download = lastName; a.click();
   }
