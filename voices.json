@@ -1,0 +1,19 @@
+{
+  "voices": [
+    {
+      "name": "默认女声",
+      "ref_audio": "E:\\SD_OpenVINO\\GPT-SoVITS\\female-voice-dataset\\wavs\\f_0063.wav",
+      "ref_text": "是好像都用谷歌的,只有第五那种好像是自己去定制的",
+      "ref_lang": "zh"
+    },
+    {
+      "name": "第二个人（改名后启用）",
+      "ref_audio": "E:\\SD_OpenVINO\\GPT-SoVITS\\第二个人\\ref.wav",
+      "ref_text": "参考音频对应的文字",
+      "ref_lang": "zh",
+      "gpt_weights": "",
+      "sovits_weights": "",
+      "enabled": false
+    }
+  ]
+}

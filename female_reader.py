@@ -13,8 +13,15 @@ female_reader.py — 用本地 GPT-SoVITS female 声音朗读任意文字
     保存到程序目录 output/ 下(带时间戳),窗口里可点「打开」查看
   - 窗口里「语气」下拉可切换正常/撒娇/生气/开心/温柔/严肃/难过,
     选择会保存,下次打开自动恢复
+  - 窗口里「音色」下拉可切换多个人声音:在程序目录 voices.json 里
+    每个音色填 name/ref_audio/ref_text,训练了单独权重再填
+    gpt_weights/sovits_weights(可选),切换时自动调 api_v2 换权重
+  - 长文本点「拆分预览」显示段落列表,选中一段后点「从选中段朗读」
+    (或双击该段),就从那一段开始读到结尾
   命令行: python female_reader.py --text "要读的文字"
           python female_reader.py --clipboard --tone 撒娇
+          python female_reader.py --list-voices
+          python female_reader.py 长文.txt --voice 音色名 --start-segment 5
           python female_reader.py 某个文本文件.txt
           python female_reader.py --check
 
@@ -37,6 +44,7 @@ import tempfile
 import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import wave
 from datetime import datetime
@@ -64,6 +72,116 @@ APP_DIR = (Path(sys.executable).resolve().parent if getattr(sys, "frozen", False
 OUTPUT_DIR = APP_DIR / "output"
 MERGE_GAP_MS = 250  # 合并时段与段之间留的停顿
 SETTINGS_FILE = APP_DIR / "female_reader_settings.json"
+VOICES_FILE = APP_DIR / "voices.json"
+
+# 多音色配置 voices.json(程序目录,UTF-8)。格式:
+# {"voices": [
+#   {"name": "默认女声", "ref_audio": "E:\\...\\f_0063.wav",
+#    "ref_text": "参考音频对应的文字", "ref_lang": "zh"},
+#   {"name": "第二个人", "ref_audio": "E:\\...\\ref.wav",
+#    "ref_text": "参考文字", "ref_lang": "zh",
+#    "gpt_weights": "E:\\...\\xxx.ckpt",      // 可选,单独训练的 GPT 权重
+#    "sovits_weights": "E:\\...\\xxx.pth",    // 可选,单独训练的 SoVITS 权重
+#    "enabled": true}                            // 可选,false 时不在下拉里显示
+# ]}
+# ref_audio/gpt_weights/sovits_weights 相对路径按程序目录解析。
+# 只换参考音频不填权重 = 用当前模型克隆;填了权重 = 切换音色时
+# 调 api_v2 的 /set_gpt_weights、/set_sovits_weights 换成该人的模型。
+# voices.json 不存在或为空时,只有下面这个内置默认音色。
+DEFAULT_VOICE = "默认女声"
+_BUILTIN_VOICE = {"name": DEFAULT_VOICE, "ref_audio": REF_AUDIO,
+                  "ref_text": REF_TEXT, "ref_lang": "zh"}
+
+
+def _resolve_path(value: str) -> str:
+    value = os.path.expandvars(str(value or "")).strip()
+    if not value:
+        return ""
+    path = Path(value)
+    return str(path if path.is_absolute() else APP_DIR / path)
+
+
+def load_voices() -> list[dict]:
+    """读 voices.json,返回可用音色列表(至少含内置默认音色)。"""
+    voices: list[dict] = []
+    try:
+        data = json.loads(VOICES_FILE.read_text(encoding="utf-8"))
+        items = data.get("voices", []) if isinstance(data, dict) else data
+    except Exception:
+        items = []
+    seen = set()
+    for item in items if isinstance(items, list) else []:
+        if not isinstance(item, dict) or item.get("enabled") is False:
+            continue
+        name = str(item.get("name") or "").strip()
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        voices.append({
+            "name": name,
+            "ref_audio": _resolve_path(item.get("ref_audio") or REF_AUDIO),
+            "ref_text": str(item.get("ref_text") or REF_TEXT),
+            "ref_lang": str(item.get("ref_lang") or "zh"),
+            "gpt_weights": _resolve_path(item.get("gpt_weights") or ""),
+            "sovits_weights": _resolve_path(item.get("sovits_weights") or ""),
+        })
+    if not voices:
+        voices = [dict(_BUILTIN_VOICE, gpt_weights="", sovits_weights="")]
+    return voices
+
+
+def voice_names() -> list[str]:
+    return [v["name"] for v in load_voices()]
+
+
+def get_voice(name: str | None) -> dict:
+    voices = load_voices()
+    for v in voices:
+        if v["name"] == name:
+            return v
+    return voices[0]
+
+
+_active_weights: tuple[str, str] | None = None
+_weights_lock = threading.Lock()
+
+
+def ensure_voice_weights(voice: dict, status=lambda msg: None) -> bool:
+    """音色带单独权重时调 api_v2 换权重;同一组权重不重复换。
+
+    权重文件不存在或接口失败返回 False(不静默用错音色继续)。
+    没填权重的音色不换模型,只换参考音频。
+    """
+    global _active_weights
+    gpt, sovits = voice.get("gpt_weights", ""), voice.get("sovits_weights", "")
+    if not gpt and not sovits:
+        return True
+    with _weights_lock:
+        if _active_weights == (gpt, sovits):
+            return True
+        for label, path, endpoint in (
+                ("GPT", gpt, "/set_gpt_weights"),
+                ("SoVITS", sovits, "/set_sovits_weights")):
+            if not path:
+                continue
+            if not Path(path).exists():
+                status(f"音色「{voice['name']}」的 {label} 权重不存在: {path}")
+                log_line(f"voice weights missing {label}: {path}")
+                return False
+            url = API_BASE + endpoint + "?weights_path=" + \
+                urllib.parse.quote(path)
+            try:
+                with urllib.request.urlopen(url, timeout=120) as r:
+                    body = r.read().decode("utf-8", "replace")
+                    if r.status >= 400:
+                        raise RuntimeError(body[:300])
+            except Exception as e:
+                status(f"切换音色「{voice['name']}」{label} 权重失败: {e}")
+                log_line(f"set weights failed {endpoint} {path}: {e}")
+                return False
+        _active_weights = (gpt, sovits)
+        status(f"已切换到音色「{voice['name']}」的模型权重")
+        return True
 
 # 语气档位:GPT-SoVITS 本身只有语速/温度等参数,没有情绪参数,
 # 这里用 语速倍率 + 采样温度 + ffmpeg 变调(半音)/音量 + 标点风格 组合出听感差异。
@@ -196,6 +314,28 @@ def split_text(text: str, max_chars: int = MAX_CHARS) -> list[str]:
     return [p for p in pieces if re.search(r"[\w\u4e00-\u9fff]", p)]
 
 
+def segment_text(text: str) -> list[str]:
+    """长文本拆成朗读段落(与实际朗读完全一致的拆法)。
+
+    第一小句单独成段尽快出声,其余按句分段、每段 <=MAX_CHARS。
+    GUI/手机端段落列表和选段朗读都用这个,编号不会对不上。
+    """
+    raw_segs = split_text(clean_for_speech(text or ""))
+    if not raw_segs:
+        return []
+    first = raw_segs[0]
+    clause = re.split(r"(?<=[，,、])", first)[0]
+    rest_pieces: list[str] = []
+    if 4 <= len(clause) < len(first):
+        rest_pieces.append(first[len(clause):].strip(" ，,"))
+        first = clause
+    rest_pieces += raw_segs[1:]
+    segs = [first]
+    for piece in rest_pieces:
+        segs += split_text(piece)
+    return [x for x in segs if x.strip()]
+
+
 def _apply_tone_audio(wav_path: Path, tone: str) -> None:
     """用 ffmpeg 变调/调音量(原地替换);没 ffmpeg 或失败则保留原音频。"""
     prof = tone_profile(tone)
@@ -260,7 +400,11 @@ def _tts_request(payload: dict) -> bytes:
 
 
 def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
-              tone: str = DEFAULT_TONE) -> bool:
+              tone: str = DEFAULT_TONE, voice: dict | str | None = None) -> bool:
+    if not isinstance(voice, dict):
+        voice = get_voice(voice if isinstance(voice, str) else None)
+    if not ensure_voice_weights(voice):
+        return False
     prof = tone_profile(tone)
     styled = _sanitize_tts_text(apply_tone_style(text, tone))
     plain = _sanitize_tts_text(text)
@@ -269,9 +413,9 @@ def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
     eff_speed = max(0.5, min(1.6, speed * prof["speed"]))
     base = {
         "text_lang": "zh",
-        "ref_audio_path": REF_AUDIO,
-        "prompt_text": REF_TEXT,
-        "prompt_lang": "zh",
+        "ref_audio_path": voice["ref_audio"],
+        "prompt_text": voice["ref_text"],
+        "prompt_lang": voice.get("ref_lang") or "zh",
         "media_type": "wav",
         "streaming_mode": False,
     }
@@ -291,7 +435,9 @@ def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
     cache_dir = TMP_DIR / "cache"
     cache_dir.mkdir(exist_ok=True)
     key = hashlib.sha1(
-        f"{REF_AUDIO}|{eff_speed:.3f}|{batch}|{tone}|{styled}|v2".encode()).hexdigest()
+        f"{voice['name']}|{voice['ref_audio']}|{voice.get('gpt_weights','')}|"
+        f"{voice.get('sovits_weights','')}|{eff_speed:.3f}|{batch}|{tone}|{styled}|v3"
+        .encode()).hexdigest()
     cached = cache_dir / f"{key}.wav"
     if cached.exists() and cached.stat().st_size > 1000:
         shutil.copyfile(cached, out_wav)
@@ -316,7 +462,8 @@ def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
                 if not part:
                     continue
                 tmp = out_wav.with_suffix(f".part{idx}.wav")
-                if synth_one(part, speed, tmp, batch=False, tone=DEFAULT_TONE):
+                if synth_one(part, speed, tmp, batch=False, tone=DEFAULT_TONE,
+                             voice=voice):
                     tmp_parts.append(tmp)
             if tmp_parts:
                 try:
@@ -462,13 +609,15 @@ class Reader:
         self.status = status
         self.on_saved = on_saved  # 合并音频保存后回调(Path),GUI 用来显示路径
         self.last_output: Path | None = None
-        self.jobs: "queue.Queue[tuple[str, float, int, str]]" = queue.Queue()
+        self.jobs: "queue.Queue[tuple]" = queue.Queue()
         self.generation = 0
         self.thread: threading.Thread | None = None
         self.lock = threading.Lock()
 
     def read(self, text: str, speed: float = 1.0, interrupt: bool = False,
-             tone: str = DEFAULT_TONE) -> None:
+             tone: str = DEFAULT_TONE, voice: str | None = None,
+             start_segment: int = 1) -> None:
+        """start_segment 为 1 起的段号,从该段读到结尾(段号按 segment_text)。"""
         text = (text or "").strip()
         if not text:
             self.status("没有文字可读")
@@ -480,7 +629,8 @@ class Reader:
             if self.thread is None or not self.thread.is_alive():
                 self.thread = threading.Thread(target=self._worker, daemon=True)
                 self.thread.start()
-        self.jobs.put((text, speed, gen, tone if tone in TONES else DEFAULT_TONE))
+        self.jobs.put((text, speed, gen, tone if tone in TONES else DEFAULT_TONE,
+                       voice, max(1, int(start_segment or 1))))
         if self.jobs.qsize() > 1:
             self.status(f"已排队,前面还有 {self.jobs.qsize() - 1} 条")
 
@@ -498,10 +648,11 @@ class Reader:
 
     def _worker(self) -> None:
         while True:
-            text, speed, gen, tone = self.jobs.get()
+            text, speed, gen, tone, voice, start_segment = self.jobs.get()
             try:
                 if gen == self.generation:
-                    self._run(text, speed, _GenFlag(self, gen), tone)
+                    self._run(text, speed, _GenFlag(self, gen), tone,
+                              voice=voice, start_segment=start_segment)
             except Exception:
                 import traceback
                 log_line("worker error:\n" + traceback.format_exc())
@@ -515,28 +666,20 @@ class Reader:
 
 
     def _run(self, text: str, speed: float, stop_flag: threading.Event,
-             tone: str = DEFAULT_TONE) -> None:
+             tone: str = DEFAULT_TONE, voice: str | None = None,
+             start_segment: int = 1) -> None:
         if not ensure_api(self.status):
             return
-        # 第一小句单独合成尽快出声(实测约 0.55s/字+固定开销),
-        # 其余按句分段(每段<=120字),播放当前段时预合成下一段
-        raw_segs = split_text(text)
-        first = raw_segs[0] if raw_segs else text
-        clause = re.split(r"(?<=[，,、])", first)[0]
-        rest_pieces: list[str] = []
-        if 4 <= len(clause) < len(first):
-            rest_pieces.append(first[len(clause):].strip(" ，,"))
-            first = clause
-        rest_pieces += raw_segs[1:]
-        # 每段 <=MAX_CHARS 独立合成:一段失败只跳过该段,不丢后面全部
-        segs = [first]
-        for piece in rest_pieces:
-            segs += split_text(piece)
-        segs = [x for x in segs if x.strip()]
-        batch_flags = [False] * len(segs)
-        if not segs:
+        voice_obj = get_voice(voice)
+        if not ensure_voice_weights(voice_obj, self.status):
+            return
+        all_segs = segment_text(text)
+        if not all_segs:
             self.status("没有可读的文字")
             return
+        start = min(max(1, int(start_segment or 1)), len(all_segs))
+        segs = all_segs[start - 1:]
+        batch_flags = [False] * len(segs)
         # 本次朗读的分段单独存一个 session 目录,结束时合并,避免被下一条覆盖
         session_dir = TMP_DIR / (
             "session_" + datetime.now().strftime("%Y%m%d_%H%M%S_%f")[:-3])
@@ -544,31 +687,33 @@ class Reader:
         played: list[Path] = []  # 已朗读(或已开始朗读)的段,结束时合并
         merged: Path | None = None
         merge_failed = False
-        self.status(f"共 {len(segs)} 段,开始合成…"
-                    + (f"(语气:{tone})" if tone != DEFAULT_TONE else ""))
+        self.status(f"共 {len(all_segs)} 段,从第 {start} 段开始合成…"
+                    f"(音色:{voice_obj['name']}"
+                    + (f",语气:{tone}" if tone != DEFAULT_TONE else "") + ")")
         try:
             from concurrent.futures import ThreadPoolExecutor
             with ThreadPoolExecutor(max_workers=1) as pool:
                 futures = {}
                 def submit(i):
                     wav = session_dir / f"seg_{i:03d}.wav"
-                    futures[i] = (pool.submit(synth_one, segs[i - 1], speed, wav,
-                                              batch_flags[i - 1], tone), wav)
+                    futures[i] = (pool.submit(
+                        synth_one, segs[i - 1], speed, wav,
+                        batch_flags[i - 1], tone, voice_obj), wav)
                 submit(1)
                 for i in range(1, len(segs) + 1):
                     if stop_flag.is_set():
                         break
-                    self.status(f"合成第 {i}/{len(segs)} 段…")
+                    self.status(f"合成第 {start + i - 1}/{len(all_segs)} 段…")
                     fut, wav = futures.pop(i)
                     ok = fut.result()
                     if i < len(segs):
                         submit(i + 1)  # 播放当前段时预合成下一段
                     if not ok:
-                        self.status(f"第 {i} 段合成失败,跳过")
+                        self.status(f"第 {start + i - 1} 段合成失败,跳过")
                         continue
                     if stop_flag.is_set():
                         break
-                    self.status(f"朗读第 {i}/{len(segs)} 段")
+                    self.status(f"朗读第 {start + i - 1}/{len(all_segs)} 段")
                     started = time.monotonic()
                     if sys.platform == "win32":
                         import winsound
@@ -752,7 +897,7 @@ def run_gui() -> None:
 
     root = tk.Tk()
     root.title("female 朗读")
-    root.geometry("860x490")
+    root.geometry("960x640")
     root.attributes("-topmost", True)
 
     status_var = tk.StringVar(value="就绪。选中任意文字按 Ctrl+Alt+R 朗读,Ctrl+Alt+S 停止")
@@ -797,6 +942,21 @@ def run_gui() -> None:
     folder_btn.config(command=lambda: _open_saved(folder=True))
     bar = ttk.Frame(root)
     bar.pack(side="bottom", fill="x", padx=8, pady=(0, 4))
+    seg_frame = ttk.Frame(root)
+    seg_frame.pack(side="bottom", fill="x", padx=8, pady=(0, 4))
+    seg_head = ttk.Frame(seg_frame)
+    seg_head.pack(fill="x")
+    ttk.Label(seg_head, text="段落(选中一段,从那段开始读):").pack(side="left")
+    seg_info_var = tk.StringVar(value="点「拆分预览」后显示")
+    ttk.Label(seg_head, textvariable=seg_info_var).pack(side="left", padx=6)
+    seg_list = tk.Listbox(seg_frame, height=6, font=("Microsoft YaHei UI", 10),
+                          activestyle="dotbox")
+    seg_scroll = ttk.Scrollbar(seg_frame, orient="vertical",
+                               command=seg_list.yview)
+    seg_list.config(yscrollcommand=seg_scroll.set)
+    seg_scroll.pack(side="right", fill="y")
+    seg_list.pack(side="left", fill="x", expand=True)
+    seg_state = {"text": "", "segs": []}
     text_box = tk.Text(root, wrap="word", font=("Microsoft YaHei UI", 11), height=10)
     text_box.pack(fill="both", expand=True, padx=8, pady=8)
     text_box.insert("1.0", "在这里粘贴要朗读的文字,或者在其他窗口选中文字按 Ctrl+Alt+R / F9。")
@@ -824,10 +984,57 @@ def run_gui() -> None:
     tone_var.trace_add("write", lambda *_: (
         save_settings(tone=tone_var.get()),
         status(f"语气切换为:{tone_var.get()}")))
+    ttk.Label(bar, text="音色").pack(side="left", padx=(10, 2))
+    names = voice_names()
+    saved_voice = settings.get("voice")
+    voice_var = tk.StringVar(value=saved_voice if saved_voice in names else names[0])
+    voice_box = ttk.Combobox(bar, textvariable=voice_var, values=names,
+                             state="readonly", width=12)
+    voice_box.pack(side="left")
+    voice_var.trace_add("write", lambda *_: (
+        save_settings(voice=voice_var.get()),
+        status(f"音色切换为:{voice_var.get()}"
+               "(带单独权重的音色朗读时自动换模型)")))
 
-    def read_box() -> None:
+    def preview_segments() -> list[str]:
+        text = text_box.get("1.0", "end")
+        segs = segment_text(text)
+        seg_state["text"] = text
+        seg_state["segs"] = segs
+        seg_list.delete(0, "end")
+        for idx, seg in enumerate(segs, 1):
+            preview = seg.replace("\n", " ")
+            seg_list.insert("end", f"{idx}. {preview[:80]}"
+                            + ("…" if len(preview) > 80 else ""))
+        if segs:
+            seg_list.selection_clear(0, "end")
+            seg_list.selection_set(0)
+            seg_list.activate(0)
+            seg_info_var.set(f"共 {len(segs)} 段,当前选中第 1 段")
+        else:
+            seg_info_var.set("没有可拆分的文字")
+        return segs
+
+    def selected_start() -> int:
+        # 预览与当前输入框一致时才用选中段号,否则从第 1 段
+        if seg_state["text"] != text_box.get("1.0", "end"):
+            return 1
+        sel = seg_list.curselection()
+        return int(sel[0]) + 1 if sel else 1
+
+    def read_box(start_segment: int | None = None) -> None:
+        if start_segment is None:
+            start_segment = selected_start()
         reader.read(text_box.get("1.0", "end"), speed_var.get(), interrupt=True,
-                    tone=tone_var.get())
+                    tone=tone_var.get(), voice=voice_var.get(),
+                    start_segment=start_segment)
+
+    def read_from_selected() -> None:
+        if seg_state["text"] != text_box.get("1.0", "end") or not seg_state["segs"]:
+            preview_segments()
+        start = selected_start()
+        seg_info_var.set(f"共 {len(seg_state['segs'])} 段,从第 {start} 段开始朗读")
+        read_box(start_segment=start)
 
     def gui_clipboard_get() -> str:
         try:
@@ -837,9 +1044,16 @@ def run_gui() -> None:
 
     def read_clipboard() -> None:
         reader.read(gui_clipboard_get(), speed_var.get(), interrupt=True,
-                    tone=tone_var.get())
+                    tone=tone_var.get(), voice=voice_var.get())
 
-    ttk.Button(bar, text="朗读输入框", command=read_box).pack(side="left", padx=6)
+    ttk.Button(bar, text="朗读输入框", command=lambda: read_box()).pack(side="left", padx=6)
+    ttk.Button(seg_head, text="拆分预览", command=preview_segments).pack(side="right", padx=2)
+    ttk.Button(seg_head, text="从选中段朗读",
+               command=read_from_selected).pack(side="right", padx=2)
+    seg_list.bind("<<ListboxSelect>>", lambda _e: seg_info_var.set(
+        f"共 {len(seg_state['segs'])} 段,当前选中第 {selected_start()} 段")
+        if seg_state["segs"] else None)
+    seg_list.bind("<Double-Button-1>", lambda _e: read_from_selected())
     ttk.Button(bar, text="朗读剪贴板", command=read_clipboard).pack(side="left")
     ttk.Button(bar, text="3秒后读选中", command=lambda: _countdown(3)).pack(side="left", padx=6)
     ttk.Button(bar, text="停止", command=lambda: (reader.stop(), status("已停止"))).pack(side="left")
@@ -875,7 +1089,8 @@ def run_gui() -> None:
         if selected.strip():
             text_box.delete("1.0", "end")
             text_box.insert("1.0", selected)
-            reader.read(selected, speed_var.get(), interrupt=True, tone=tone_var.get())
+            reader.read(selected, speed_var.get(), interrupt=True,
+                        tone=tone_var.get(), voice=voice_var.get())
         else:
             status("没取到选中文字,先选中再按 Ctrl+Alt+R")
 
@@ -903,7 +1118,8 @@ def run_gui() -> None:
         log_line(f"inbox new: {len(spoken)} chars: {spoken[:50]!r}")
         text_box.delete("1.0", "end")
         text_box.insert("1.0", spoken)
-        reader.read(spoken, speed_var.get(), tone=tone_var.get())  # 排队读,不打断上一条
+        reader.read(spoken, speed_var.get(), tone=tone_var.get(),
+                    voice=voice_var.get())  # 排队读,不打断上一条
 
     def poll_events() -> None:
         try:
@@ -949,17 +1165,38 @@ def main() -> int:
     ap.add_argument("--speed", type=float, default=1.0)
     ap.add_argument("--tone", choices=list(TONES), default=None,
                     help="语气(默认用窗口里保存的选择)")
+    ap.add_argument("--voice", default=None,
+                    help="音色名(voices.json 里配置,默认用窗口里保存的选择)")
+    ap.add_argument("--start-segment", type=int, default=1,
+                    help="从第几段开始朗读(1 起,段号按拆分预览)")
+    ap.add_argument("--list-voices", action="store_true", help="列出已配置音色")
+    ap.add_argument("--list-segments", action="store_true",
+                    help="只打印拆分后的段落编号,不朗读")
     ap.add_argument("--check", action="store_true", help="只检查 api_v2 和参考音频")
     args = ap.parse_args()
 
+    if args.list_voices:
+        for v in load_voices():
+            print(f"{v['name']}\t参考={v['ref_audio']}"
+                  f"{'✅' if Path(v['ref_audio']).exists() else '❌'}"
+                  f"\tGPT权重={v['gpt_weights'] or '(无)'}"
+                  f"\tSoVITS权重={v['sovits_weights'] or '(无)'}")
+        print(f"配置文件 {VOICES_FILE}"
+              f"{'(存在)' if VOICES_FILE.exists() else '(不存在,用内置默认)'}")
+        return 0
+
     if args.check:
         print(f"{'✅' if api_ready() else '❌'} api_v2 {API_BASE}")
-        print(f"{'✅' if Path(REF_AUDIO).exists() else '❌'} 参考音频 {REF_AUDIO}")
+        for v in load_voices():
+            print(f"{'✅' if Path(v['ref_audio']).exists() else '❌'} "
+                  f"音色「{v['name']}」参考音频 {v['ref_audio']}")
         ffmpeg = find_ffmpeg()
         print(f"{'✅' if ffmpeg else '❌'} ffmpeg {ffmpeg or '(无则合并保存 wav)'}")
         print(f"合并音频输出目录 {OUTPUT_DIR}")
         print(f"可选语气 {'/'.join(TONES)};当前保存 "
               f"{load_settings().get('tone', DEFAULT_TONE)}")
+        print(f"可选音色 {'/'.join(voice_names())};当前保存 "
+              f"{load_settings().get('voice', voice_names()[0])}")
         return 0
 
     text = ""
@@ -973,9 +1210,16 @@ def main() -> int:
         run_gui()
         return 0
 
+    if args.list_segments:
+        for idx, seg in enumerate(segment_text(text), 1):
+            print(f"{idx}. {seg}")
+        return 0
+
     reader = Reader(status=print)
     tone = args.tone or load_settings().get("tone") or DEFAULT_TONE
-    reader.read(text, args.speed, tone=tone if tone in TONES else DEFAULT_TONE)
+    voice = args.voice or load_settings().get("voice")
+    reader.read(text, args.speed, tone=tone if tone in TONES else DEFAULT_TONE,
+                voice=voice, start_segment=args.start_segment)
     reader.join()
     return 0
 
