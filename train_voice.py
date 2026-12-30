@@ -116,7 +116,31 @@ class Pipe:
         self.state[name] = time.strftime("%Y-%m-%d %H:%M:%S")
         self.save_state()
 
+    def merge_parts(self):
+        """prepare 产物带分片后缀(2-name2text-0.txt/6-name2semantic-0.tsv),
+        训练要无后缀合并文件(data_utils assert path2)。WebUI 原本做这步合并。"""
+        if self.a.dry_run or not self.exp_dir.exists():
+            return
+        for pattern, out, header in (
+                ("2-name2text-*.txt", "2-name2text.txt", None),
+                ("6-name2semantic-*.tsv", "6-name2semantic.tsv",
+                 "item_name\tsemantic_audio")):
+            parts = sorted(p for p in self.exp_dir.glob(pattern)
+                           if p.name != out)
+            if not parts:
+                continue
+            lines = []
+            for p in parts:
+                lines += [l for l in p.read_text(encoding="utf-8").splitlines()
+                          if l.strip() and l.strip() != header]
+            if header:
+                lines.insert(0, header)
+            (self.exp_dir / out).write_text("\n".join(lines) + "\n",
+                                           encoding="utf-8")
+            self.log(f"合并分片 {[p.name for p in parts]} -> {out} ({len(lines)}行)")
+
     def prepare(self):
+        self.merge_parts()  # 已有分片先合并, 断点续跑不重跑 prepare
         ds, lst = self.dataset()
         s2g, _, _ = PRETRAINED[self.a.version]
         base = {"inp_text": str(lst), "inp_wav_dir": str(ds / "wavs"),
@@ -141,8 +165,10 @@ class Pipe:
                       {**base, "pretrained_s2G": s2g,
                        "s2config_path": f"GPT_SoVITS/configs/s2{self.a.version}.json"},
                       lambda: (self.exp_dir / "6-name2semantic.tsv").exists())
+        self.merge_parts()
 
     def sovits(self):
+        self.merge_parts()
         s2g, s2d, _ = PRETRAINED[self.a.version]
         cfg = json.loads((FULL / f"GPT_SoVITS/configs/s2{self.a.version}.json")
                          .read_text(encoding="utf-8"))
