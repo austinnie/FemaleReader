@@ -1,24 +1,107 @@
-# FemaleReader — 本地女声朗读工具
+# FemaleReader — 本地多音色朗读工具
 
-用本地 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) 训练好的女声，朗读任意文字的 Windows 小工具。
-选中文字按快捷键就能读，读完自动把整段合并成一个 mp3 保存。
+用本地 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) 训练好的声音（女声 / 男声 / 更多人）朗读任意文字的 Windows 工具。
+电脑上选中文字按快捷键就能读；手机浏览器或壳 APK 也能连电脑合成、边合成边播；读完自动合并成一个 mp3 保存。
 
-> ⚠️ 本仓库只含朗读工具本身，**不含语音模型权重、参考音频和训练数据**。
-> 声音模型需要你自己用 GPT-SoVITS 训练/准备，见下方「前置条件」。
+> ⚠️ 本仓库只含工具本身，**不含语音模型权重、参考音频和训练数据**。
+> 声音模型需要你自己用 GPT-SoVITS 训练/准备，见下方「训练流水线」。请只使用你有权使用的声音。
 
 ## 功能
 
-- **选中即读**：在任何窗口（浏览器、文档、聊天窗口等）选中文字，按快捷键直接朗读
+### 电脑端（female_reader.py / FemaleReader.exe）
+
+- **多音色切换**：`voices.json` 配置多个音色（默认女声、male 男声等），窗口下拉切换，保存设置；切换时自动调用 api_v2 加载对应 GPT / SoVITS 权重
+- **选中即读**：任何窗口选中文字，按快捷键直接朗读
 - **剪贴板朗读**：复制好的文字一键朗读
-- **输入框朗读**：窗口里粘贴长文朗读，自动按句分段（每段 ≤120 字）、边播边预合成下一段，长文不卡顿
-- **语气切换**：正常 / 撒娇 / 生气 / 开心 / 温柔 / 严肃 / 难过
-  （GPT-SoVITS 本身没有情绪参数，这里用语速 + 采样温度 + ffmpeg 变调/音量 + 句末标点风格组合出听感差异）
-- **语速调节**：窗口滑杆调整，语气和语速都会保存，下次打开自动恢复
-- **自动合并 mp3**：每次朗读结束（或中途停止）后，已朗读的各段自动合并成一个 mp3
-  （段间留 250ms 停顿），保存到程序目录 `output/` 下，带时间戳；窗口里可点「打开 / 所在文件夹」
-- **失败自愈**：合成返回 400 时自动降级重试（去语气标点、默认采样参数），仍失败则对半拆分重试，一段失败不影响后面
-- **inbox 自动朗读**（可选）：外部程序把文字写入 `female_reader_inbox.txt`，工具检测到新内容自动朗读
-- **引擎自动拉起**：GPT-SoVITS api_v2 没启动时，程序会自动无窗口启动它
+- **输入框朗读**：粘贴长文朗读，自动按句分段（每段 ≤120 字）、边播边预合成下一段
+- **选段朗读**：长文「拆分预览」显示编号段落，可选从任意一段开始读到结尾
+- **语气切换**：正常 / 撒娇 / 生气 / 开心 / 温柔 / 严肃 / 难过（语速 + 采样温度 + ffmpeg 变调/音量 + 标点风格组合）
+- **语速调节**：滑杆调整，音色 / 语气 / 语速都会保存
+- **自动合并 mp3**：朗读结束或中途停止后，已朗读各段自动合并成 mp3（段间 250ms 停顿）保存到 `output/`
+- **失败自愈**：合成 400 时自动降级重试、拆分重试，一段失败不影响后面
+- **inbox 自动朗读**（可选）：外部程序写入 `female_reader_inbox.txt` 自动朗读
+- **引擎自动拉起**：GPT-SoVITS api_v2（CPUFast，`127.0.0.1:9881`）没启动时自动无窗口启动
+
+### 手机 WebUI（mobile_server.py + mobile_web.html）
+
+电脑跑局域网服务，手机浏览器打开即可用，不用装 App：
+
+```bat
+cd /d E:\SD_OpenVINO\FemaleReader
+python mobile_server.py
+```
+
+- 手机与电脑同一 WiFi，浏览器打开启动日志里的 `http://电脑IP:9882`
+- **音色选择**（从电脑拉取 voices.json）、语气、语速、段落预览与选段朗读
+- **边合成边播**：逐段合成、逐段播放并预取下一段，长文不用等全部合成完；可停止
+- 合成完成后可**保存完整 mp3** 到手机
+- ⚠️ 9882 无鉴权，只限局域网，不要映射到公网
+
+### 壳 APK（android/）
+
+原生 WebView 壳，体积很小（几十 KB），两种模式：
+
+- **电脑合成模式**：连电脑 9882 服务，用克隆音色（女声/男声）朗读，可保存 mp3
+- **手机离线 TTS 模式**：Android 系统中文女声，不连电脑、不耗流量（通用音色，不是克隆音色，不能保存 mp3；需手机已装中文离线语音包）
+
+打包：
+
+```bat
+cd /d E:\SD_OpenVINO\FemaleReader\android
+gradlew.bat assembleDebug
+```
+
+产物 `app\build\outputs\apk\debug\app-debug.apk`，传到手机安装或 `adb install -r`。
+
+> 纯手机克隆音色（模型移植到手机）另见独立项目 MobileVoiceReader；本项目以电脑合成为主。
+
+## 多音色配置 voices.json
+
+```json
+{
+  "voices": [
+    {
+      "name": "默认女声",
+      "ref_audio": "E:\\...\\female-voice-dataset\\wavs\\f_0063.wav",
+      "ref_text": "参考音频对应的文字",
+      "ref_lang": "zh"
+    },
+    {
+      "name": "male",
+      "ref_audio": "E:\\...\\male-voice-dataset\\wavs\\m_0017.wav",
+      "ref_text": "参考音频对应的文字",
+      "ref_lang": "zh",
+      "gpt_weights": "E:\\...\\GPT_weights_v2Pro\\male-e12.ckpt",
+      "sovits_weights": "E:\\...\\SoVITS_weights_v2Pro\\male_e8_s984.pth",
+      "enabled": true
+    }
+  ]
+}
+```
+
+- 默认音色可不写权重（api_v2 启动时已加载）；其他音色写 `gpt_weights` / `sovits_weights`，切换时自动加载
+- `enabled: false` 的条目不显示；相对路径按程序目录解析
+- 参考音频选 3–10 秒干净人声，文本与音频严格对应，否则开头可能串出参考内容
+- `voices.json` 须与 exe 同目录；含本地绝对路径，公开提交前注意
+
+## 训练流水线（新声音）
+
+从一段长录音到可切换的新音色，两条 py 流水线，都在 FemaleReader 目录执行：
+
+```bat
+cd /d E:\SD_OpenVINO\FemaleReader
+:: 1. 切分 + ASR 标注 + 生成数据集（wavs/ + .list）
+python make_voice_dataset.py --input "某人完整版.wav" --out "E:\SD_OpenVINO\GPT-SoVITS\someone-voice-dataset" --speaker someone --prefix s
+:: 2. 数据集格式化 + SoVITS / GPT 训练（断点续跑）
+python train_voice.py check
+python train_voice.py all --dry-run
+python train_voice.py all
+```
+
+- 目录分工：脚本在 `FemaleReader`；数据与训练在 `GPT-SoVITS`（完整包训练）；`GPT-SoVITS-CPUFast` 只推理（9881），不放数据集、不训练
+- 训练产物权重 + 一段参考 wav + 对应文本，填进 `voices.json` 新条目并 `enabled: true`，重启即可切换
+- 本地 CPU 训练较慢（数小时级）；数据越短越快，5 分钟左右通常够用。云端 GPU 更快
+- 细节见 [README-voice-dataset.md](README-voice-dataset.md)；手机端说明见 [README-mobile.md](README-mobile.md)
 
 ## 快捷键（全局，窗口开着时有效）
 
@@ -30,60 +113,36 @@
 
 ## 环境与依赖
 
-### 运行环境
-
 | 项目 | 要求 |
 |---|---|
-| 操作系统 | Windows 10 / 11（用了 `winsound`、ctypes 全局热键、tkinter，仅 Windows） |
-| Python | 3.10 及以上（作者环境 3.14；打包成 exe 后无需 Python） |
-| pip 包 | **无**。`female_reader.py` 只用 Python 标准库，不需要 `pip install` 任何东西 |
-| ffmpeg | 推荐安装并加入 PATH。用于语气变调和合并转 mp3；没有也能跑（跳过变调，合并保存为 wav） |
-| GPT-SoVITS | 本地部署的 GPT-SoVITS（作者用 CPUFast 版），api_v2 监听 `127.0.0.1:9881` |
+| 操作系统 | Windows 10 / 11（winsound、ctypes 全局热键、tkinter） |
+| Python | 3.10 及以上（作者 3.14；exe 无需 Python） |
+| pip 包 | 朗读工具**无**（只用标准库）；数据集脚本需 `faster-whisper`；打包 exe 需 PyInstaller |
+| ffmpeg | 推荐加入 PATH（语气变调、合并 mp3；没有也能跑，合并为 wav） |
+| GPT-SoVITS | CPUFast 版 api_v2 监听 `127.0.0.1:9881`（推理）；训练用完整包 |
+| Android 打包 | JDK 21 + Android SDK（壳 APK 时） |
 
-打包 exe 时额外需要 PyInstaller（`build_exe.py` 会自动 pip 安装）。
-依赖清单见 [requirements.txt](requirements.txt)。
-
-### 前置条件：GPT-SoVITS 语音引擎
-
-本工具通过 HTTP 调用本地 GPT-SoVITS 的 api_v2（`POST http://127.0.0.1:9881/tts`）合成语音，本身不带模型。你需要：
-
-1. 本地部署 GPT-SoVITS（或其 CPUFast 变体），并准备好训练好的 GPT / SoVITS 权重，在其 `tts_infer.yaml` 里配置好；
-2. 一段参考音频（几秒的干净人声 wav）及其对应文本；
-3. 按你的实际路径修改 `female_reader.py` 顶部的配置区：
-
-```python
-API_BASE = "http://127.0.0.1:9881"          # api_v2 地址
-REF_AUDIO = r"E:\...\f_0063.wav"          # 参考音频路径
-REF_TEXT = "参考音频对应的文字"
-GPT_SOVITS_DIR = Path(r"E:\...\GPT-SoVITS-CPUFast")  # 引擎目录（自动拉起用，其 .venv 里需有 python.exe）
-```
-
-引擎没启动时程序会自动无窗口拉起（`api_v2.py -a 127.0.0.1 -p 9881`），首次加载模型约 1–2 分钟。
-
-### ffmpeg 安装（推荐）
-
-从 [ffmpeg.org](https://ffmpeg.org/download.html) 下载 Windows 版，解压后把 `bin` 目录加入系统 PATH；
-或把 `ffmpeg.exe` 直接放到本程序目录下。程序也会自动查找 `C:\Program Files\ffmpeg*\bin\ffmpeg.exe`。
+依赖清单见 [requirements.txt](requirements.txt)。ffmpeg 从 [ffmpeg.org](https://ffmpeg.org/download.html) 下载加入 PATH，或把 `ffmpeg.exe` 放程序目录。
 
 ## 安装与运行
 
 ```bat
 git clone https://github.com/austinnie/FemaleReader.git
 cd FemaleReader
-python female_reader.py --check   :: 检查 api_v2 / 参考音频 / ffmpeg 是否就绪
+python female_reader.py --check   :: 检查 api_v2 / 参考音频 / ffmpeg / 音色
 python female_reader.py           :: 打开窗口
+python mobile_server.py           :: 手机 WebUI 服务（9882）
 ```
 
-命令行用法：
+命令行：
 
 ```bat
-python female_reader.py --text "要读的文字"
+python female_reader.py --text "要读的文字" --voice male
 python female_reader.py --clipboard --tone 撒娇
-python female_reader.py 某个文本文件.txt
+python female_reader.py --list-voices
+python female_reader.py 某个文本文件.txt --start-segment 3
 python female_reader.py --check
 ```
-
-`--tone` 可选：正常 / 撒娇 / 生气 / 开心 / 温柔 / 严肃 / 难过（不指定时用窗口里保存的选择）。
 
 ## 打包成 exe
 
@@ -91,20 +150,24 @@ python female_reader.py --check
 python build_exe.py
 ```
 
-产物 `dist\FemaleReader.exe`，同时复制一份到本目录根下，双击即可运行（目标机器仍需本地 GPT-SoVITS 引擎和 ffmpeg）。
+产物 `dist\FemaleReader.exe` 并复制到根目录，双击运行（仍需本地 GPT-SoVITS 引擎、ffmpeg 和同目录 `voices.json`）。
 
 ## 输出与文件说明
 
 | 文件 / 目录 | 说明 |
 |---|---|
 | `output/female_reader_YYYYMMDD_HHMMSS_mmm.mp3` | 每次朗读合并后的完整音频 |
-| `female_reader_settings.json` | 保存的语气 / 语速 |
-| `female_reader_inbox.txt` | inbox 自动朗读的输入文件 |
-| `female_reader.log` | 运行日志（合成失败时看这里的响应体） |
+| `voices.json` | 多音色配置 |
+| `female_reader_settings.json` | 保存的音色 / 语气 / 语速 |
+| `female_reader_inbox.txt` | inbox 自动朗读输入 |
+| `female_reader.log` | 运行日志 |
+| `mobile_server.py` / `mobile_web.html` | 手机 WebUI 服务与页面 |
+| `android/` | 壳 APK 工程（电脑合成 + 离线 TTS） |
+| `make_voice_dataset.py` / `train_voice.py` | 数据集与训练流水线 |
 
 ## 注意事项
 
-- 语音模型、参考音频不在本仓库内，需自行准备；请只使用你有权使用的声音进行克隆/朗读。
-- 配置区路径（`REF_AUDIO`、`GPT_SOVITS_DIR`、`INBOX`）是作者本机路径，克隆后请改成你自己的。
-- 合成速度取决于本机 CPU 和 GPT-SoVITS 版本；长文会自动分段流水线合成。
-- 中途停止时，合并的 mp3 只包含已经听到的部分（正在播的那段按实际播放时长截断）。
+- 模型权重、参考音频、克隆 mp3 不要提交公开仓库；exe / APK 建议走 GitHub Release 而非 git
+- 配置路径为作者本机路径，克隆后改成自己的
+- 合成速度取决于本机 CPU；长文分段流水线合成
+- 中途停止时合并 mp3 只包含已听到的部分
