@@ -30,6 +30,15 @@
 <h1>🎙️ FemaleReader 手机版</h1>
 
 <div class="card">
+  <label>朗读模式</label>
+  <select id="mode">
+    <option value="pc">电脑合成（克隆音色，需连电脑）</option>
+    <option value="offline">手机离线 TTS（系统中文女声，无需电脑）</option>
+  </select>
+  <div id="modeHint" style="font-size:13px;color:#64748b;margin-top:6px"></div>
+</div>
+
+<div class="card" id="pcCard">
   <div class="row">
     <div style="flex:2"><label>电脑 IP（局域网）</label>
       <input id="ip" placeholder="192.168.1.10" inputmode="decimal"></div>
@@ -51,6 +60,7 @@
       <input id="speed" type="range" min="0.7" max="1.4" step="0.05" value="1"></div>
   </div>
   <button id="readBtn">▶ 朗读</button>
+  <button class="sub" id="stopBtn" style="display:none">⏹ 停止朗读</button>
   <button class="sub" id="saveBtn" disabled>💾 保存 mp3 到手机</button>
   <audio id="player" controls></audio>
   <div id="status"></div>
@@ -66,11 +76,37 @@ const store = {
 $('ip').value = store.get('fr_ip', location.hostname && location.protocol.startsWith('http') ? location.hostname : '');
 $('port').value = store.get('fr_port', location.port || '9882');
 $('tone').value = store.get('fr_tone', '正常');
+$('mode').value = store.get('fr_mode', 'pc');
+function applyMode() {
+  const off = $('mode').value === 'offline';
+  $('pcCard').style.display = off ? 'none' : '';
+  $('tone').disabled = off;
+  $('stopBtn').style.display = off ? '' : 'none';
+  $('saveBtn').disabled = true;
+  $('modeHint').textContent = off
+    ? '用手机系统 TTS 引擎朗读，不连电脑、不耗流量；音色是系统中文女声，不是克隆音色，也不能保存 mp3。若无声，请在手机设置里给 TTS 引擎下载中文离线语音包。'
+    : '电脑端 GPT-SoVITS 克隆音色合成，可保存 mp3；需电脑开着 mobile_server 且同一 WiFi。';
+  store.set('fr_mode', $('mode').value);
+}
+$('mode').onchange = applyMode;
+window.onTtsEvent = (ev, msg) => {
+  if (ev === 'done') say('✅ ' + msg);
+  else if (ev === 'error') say('❌ ' + msg);
+  else if (ev === 'ready' && $('mode').value === 'offline')
+    say('✅ 离线 TTS 就绪' + (msg ? '：' + msg : ''));
+};
+$('stopBtn').onclick = () => {
+  if (window.Android && Android.ttsStop) say(Android.ttsStop());
+  else if (window.speechSynthesis) { speechSynthesis.cancel(); say('⏹ 已停止'); }
+};
 $('speed').oninput = () => $('speedVal').textContent = Number($('speed').value).toFixed(2);
 
 let lastBlob = null, lastName = 'female_reader.mp3';
 const base = () => `http://${$('ip').value.trim()}:${$('port').value.trim() || '9882'}`;
 const say = m => $('status').textContent = m;
+applyMode();
+if ($('mode').value === 'offline' && window.Android && Android.ttsStatus)
+  say('离线 TTS 状态：' + Android.ttsStatus());
 function remember() {
   store.set('fr_ip', $('ip').value.trim()); store.set('fr_port', $('port').value.trim());
   store.set('fr_tone', $('tone').value);
@@ -89,6 +125,21 @@ $('testBtn').onclick = async () => {
 $('readBtn').onclick = async () => {
   const text = $('text').value.trim();
   if (!text) { say('先输入文字'); return; }
+  if ($('mode').value === 'offline') {
+    remember();
+    if (window.Android && Android.ttsSpeak) {
+      say(Android.ttsSpeak(text, Number($('speed').value)));
+    } else if (window.speechSynthesis) {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'zh-CN'; u.rate = Number($('speed').value);
+      const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith('zh'));
+      if (v) u.voice = v;
+      u.onend = () => say('离线朗读完成');
+      speechSynthesis.speak(u); say('离线朗读中');
+    } else say('此环境没有离线 TTS，请在 APK 里使用');
+    return;
+  }
   if (!$('ip').value.trim()) { say('先填电脑 IP'); return; }
   remember();
   $('readBtn').disabled = true; $('saveBtn').disabled = true;
