@@ -8,8 +8,8 @@
     },
     {
       "name": "male",
-      "ref_audio": "E:\\SD_OpenVINO\\GPT-SoVITS\\male-voice-dataset\\wavs\\m_0001.wav",
-      "ref_text": "那就是沒有做過,所以那個交接的時候可以進行你的詳細",
+      "ref_audio": "E:\\SD_OpenVINO\\GPT-SoVITS\\male-voice-dataset\\wavs\\m_0017.wav",
+      "ref_text": "感覺是兩個條件兩個條件都要測試的感覺",
       "ref_lang": "zh",
       "gpt_weights": "E:\\SD_OpenVINO\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_weights_v2Pro\\male-e12.ckpt",
       "sovits_weights": "E:\\SD_OpenVINO\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\SoVITS_weights_v2Pro\\male_e8_s984.pth",
