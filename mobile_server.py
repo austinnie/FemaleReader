@@ -45,9 +45,12 @@ def _cleanup_jobs():
 def _run_job(job: dict):
     """后台逐段合成；每段一好手机就能播，全部好后合并完整 mp3。"""
     pieces, tone, speed = job["pieces"], job["tone"], job["speed"]
+    voice = fr.get_voice(job.get("voice"))
     try:
         if not fr.ensure_api(print):
             raise RuntimeError("api_v2 没启动，看电脑端日志")
+        if not fr.ensure_voice_weights(voice, print):
+            raise RuntimeError(f"音色「{voice['name']}」权重切换失败，看电脑端日志")
         with _synth_lock:
             if job["cancelled"]:
                 job["state"] = "cancelled"; return
@@ -57,7 +60,7 @@ def _run_job(job: dict):
                 if job["cancelled"]:
                     job["state"] = "cancelled"; break
                 seg = job["dir"] / f"seg_{i:03d}.wav"
-                if fr.synth_one(piece, speed, seg, tone=tone):
+                if fr.synth_one(piece, speed, seg, tone=tone, voice=voice):
                     segs.append(seg)
                     job["ready"].append(i)  # 手机可取这一段了
                 else:
@@ -77,15 +80,20 @@ def _run_job(job: dict):
         print(f"任务失败: {e}")
 
 
-def start_job(text: str, tone: str, speed: float) -> dict:
+def start_job(text: str, tone: str, speed: float, voice: str | None = None,
+              start_segment: int = 1) -> dict:
     if tone not in fr.TONES:
         tone = fr.DEFAULT_TONE
     speed = max(0.5, min(1.6, float(speed or 1.0)))
-    pieces = fr.split_text(fr.clean_for_speech(text or ""))
-    if not pieces:
+    all_pieces = fr.segment_text(text or "")
+    if not all_pieces:
         raise ValueError("没有可朗读的文字")
+    start = min(max(1, int(start_segment or 1)), len(all_pieces))
+    pieces = all_pieces[start - 1:]
     _cleanup_jobs()
     job = {"id": secrets.token_hex(8), "pieces": pieces, "tone": tone,
+           "voice": fr.get_voice(voice)["name"], "start_segment": start,
+           "total_all": len(all_pieces),
            "speed": speed, "ready": [], "failed": [], "state": "queued",
            "error": "", "full": None, "cancelled": False,
            "created": time.time(),
@@ -96,9 +104,10 @@ def start_job(text: str, tone: str, speed: float) -> dict:
     return job
 
 
-def synthesize_mp3(text: str, tone: str, speed: float) -> Path:
+def synthesize_mp3(text: str, tone: str, speed: float,
+                   voice: str | None = None, start_segment: int = 1) -> Path:
     """旧接口：等全部合成后返回完整 mp3。"""
-    job = start_job(text, tone, speed)
+    job = start_job(text, tone, speed, voice, start_segment)
     while job["state"] in ("queued", "running"):
         time.sleep(0.5)
     if job["state"] != "done":
@@ -144,13 +153,17 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(200, b"FemaleReader mobile server OK", "text/plain")
         elif u.path == "/health":
             self._json(200, {"ok": True, "api_ready": fr.api_ready(timeout=2),
-                             "tones": list(fr.TONES), "streaming": True})
+                             "tones": list(fr.TONES), "voices": fr.voice_names(),
+                             "streaming": True})
         elif u.path == "/tts/status":
             job = self._job(q)
             if not job:
                 return self._json(404, {"ok": False, "error": "任务不存在或已过期"})
             self._json(200, {"ok": True, "state": job["state"],
                              "total": len(job["pieces"]),
+                             "total_all": job.get("total_all", len(job["pieces"])),
+                             "start_segment": job.get("start_segment", 1),
+                             "voice": job.get("voice", ""),
                              "ready": job["ready"], "failed": job["failed"],
                              "error": job["error"],
                              "full_ready": job["full"] is not None})
@@ -183,11 +196,19 @@ class Handler(BaseHTTPRequestHandler):
         except Exception:
             data = {}
         try:
-            if u.path == "/tts/start":
+            if u.path == "/tts/segments":
+                pieces = fr.segment_text(data.get("text", ""))
+                self._json(200, {"ok": True, "total": len(pieces),
+                                 "segments": pieces})
+            elif u.path == "/tts/start":
                 job = start_job(data.get("text", ""), data.get("tone", "正常"),
-                                data.get("speed", 1.0))
+                                data.get("speed", 1.0), data.get("voice"),
+                                data.get("start_segment", 1))
                 self._json(200, {"ok": True, "job": job["id"],
-                                 "total": len(job["pieces"])})
+                                 "total": len(job["pieces"]),
+                                 "total_all": job["total_all"],
+                                 "start_segment": job["start_segment"],
+                                 "voice": job["voice"]})
             elif u.path == "/tts/cancel":
                 job = self._job(q) or _jobs.get(data.get("job", ""))
                 if job:
@@ -195,7 +216,8 @@ class Handler(BaseHTTPRequestHandler):
                 self._json(200, {"ok": True})
             elif u.path == "/tts":  # 旧整包接口
                 out = synthesize_mp3(data.get("text", ""), data.get("tone", "正常"),
-                                     data.get("speed", 1.0))
+                                     data.get("speed", 1.0), data.get("voice"),
+                                     data.get("start_segment", 1))
                 ctype = "audio/mpeg" if out.suffix.lower() == ".mp3" else "audio/wav"
                 self._send(200, out.read_bytes(), ctype,
                            {"Content-Disposition": f'attachment; filename="{out.name}"'})
