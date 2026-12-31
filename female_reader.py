@@ -89,8 +89,14 @@ VOICES_FILE = APP_DIR / "voices.json"
 # 调 api_v2 的 /set_gpt_weights、/set_sovits_weights 换成该人的模型。
 # voices.json 不存在或为空时,只有下面这个内置默认音色。
 DEFAULT_VOICE = "默认女声"
+FEMALE_GPT_WEIGHTS = (r"E:\SD_OpenVINO\GPT-SoVITS\GPT-SoVITS-v2pro-20250604"
+                      r"\GPT_weights_v2Pro\female-e15.ckpt")
+FEMALE_SOVITS_WEIGHTS = (r"E:\SD_OpenVINO\GPT-SoVITS\GPT-SoVITS-v2pro-20250604"
+                         r"\SoVITS_weights_v2Pro\female_e8_s240.pth")
 _BUILTIN_VOICE = {"name": DEFAULT_VOICE, "ref_audio": REF_AUDIO,
-                  "ref_text": REF_TEXT, "ref_lang": "zh"}
+                  "ref_text": REF_TEXT, "ref_lang": "zh",
+                  "gpt_weights": FEMALE_GPT_WEIGHTS,
+                  "sovits_weights": FEMALE_SOVITS_WEIGHTS}
 
 
 def _resolve_path(value: str) -> str:
@@ -124,9 +130,10 @@ def load_voices() -> list[dict]:
             "ref_lang": str(item.get("ref_lang") or "zh"),
             "gpt_weights": _resolve_path(item.get("gpt_weights") or ""),
             "sovits_weights": _resolve_path(item.get("sovits_weights") or ""),
+            "clone_only": item.get("clone_only") is True,
         })
     if not voices:
-        voices = [dict(_BUILTIN_VOICE, gpt_weights="", sovits_weights="")]
+        voices = [dict(_BUILTIN_VOICE)]
     return voices
 
 
@@ -150,12 +157,22 @@ def ensure_voice_weights(voice: dict, status=lambda msg: None) -> bool:
     """音色带单独权重时调 api_v2 换权重;同一组权重不重复换。
 
     权重文件不存在或接口失败返回 False(不静默用错音色继续)。
-    没填权重的音色不换模型,只换参考音频。
+    已训练音色必须同时填 gpt_weights 与 sovits_weights:缺任一直接报错,
+    避免引擎当前加载的是别的音色模型时,参考音频配错模型合成出极短音频。
+    只有明确标了 "clone_only": true 的纯克隆音色才允许不填权重。
     """
     global _active_weights
     gpt, sovits = voice.get("gpt_weights", ""), voice.get("sovits_weights", "")
-    if not gpt and not sovits:
-        return True
+    if not gpt or not sovits:
+        if not gpt and not sovits and voice.get("clone_only"):
+            return True
+        missing = "gpt_weights" if not gpt else "sovits_weights"
+        if not gpt and not sovits:
+            missing = "gpt_weights/sovits_weights"
+        status(f"音色「{voice['name']}」缺 {missing},已停止合成"
+               "(纯克隆音色请在 voices.json 标 clone_only: true)")
+        log_line(f"voice weights not configured {voice['name']}: {missing}")
+        return False
     with _weights_lock:
         if _active_weights == (gpt, sovits):
             return True
@@ -399,6 +416,43 @@ def _tts_request(payload: dict) -> bytes:
     return data
 
 
+def _validate_wav_bytes(data: bytes, text: str) -> tuple[bool, str]:
+    """合成音频有效性校验:极短/近静音判失败,不入缓存不当成功。
+
+    文本>4字时时长<0.8秒判失败(配错模型时常见极短输出);
+    峰值接近零(近静音)无论文本长短都判失败。
+    """
+    import io
+    try:
+        with wave.open(io.BytesIO(data), "rb") as w:
+            frames, rate = w.getnframes(), w.getframerate() or 1
+            width, channels = w.getsampwidth(), w.getnchannels() or 1
+            raw = w.readframes(frames)
+    except Exception as e:
+        return False, f"wav 解析失败: {e}"
+    duration = frames / float(rate)
+    if len(text.strip()) > 4 and duration < 0.8:
+        return False, f"音频过短({duration:.2f}秒,文本{len(text.strip())}字)"
+    peak = 0.0
+    if width == 2 and len(raw) >= 2:
+        import array
+        samples = array.array("h")
+        samples.frombytes(raw[:len(raw) // 2 * 2])
+        if samples:
+            peak = max(abs(x) for x in samples) / 32768.0
+    elif width == 1 and raw:
+        peak = max(abs(x - 128) for x in raw) / 128.0
+    elif width == 4 and len(raw) >= 4:
+        import array
+        samples = array.array("i")
+        samples.frombytes(raw[:len(raw) // 4 * 4])
+        if samples:
+            peak = max(abs(x) for x in samples) / 2147483648.0
+    if peak < 0.01:
+        return False, f"音频近静音(峰值{peak:.4f},时长{duration:.2f}秒)"
+    return True, f"{duration:.2f}秒"
+
+
 def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
               tone: str = DEFAULT_TONE, voice: dict | str | None = None) -> bool:
     if not isinstance(voice, dict):
@@ -436,19 +490,30 @@ def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
     cache_dir.mkdir(exist_ok=True)
     key = hashlib.sha1(
         f"{voice['name']}|{voice['ref_audio']}|{voice.get('gpt_weights','')}|"
-        f"{voice.get('sovits_weights','')}|{eff_speed:.3f}|{batch}|{tone}|{styled}|v3"
+        f"{voice.get('sovits_weights','')}|{eff_speed:.3f}|{batch}|{tone}|{styled}|v4"
         .encode()).hexdigest()
     cached = cache_dir / f"{key}.wav"
     if cached.exists() and cached.stat().st_size > 1000:
-        shutil.copyfile(cached, out_wav)
-        return True
+        ok, why = _validate_wav_bytes(cached.read_bytes(), plain)
+        if ok:
+            shutil.copyfile(cached, out_wav)
+            return True
+        log_line(f"bad cache dropped ({why}): {plain[:40]!r}")
+        cached.unlink(missing_ok=True)
     data = None
     for payload in attempts:
         try:
-            data = _tts_request(payload)
-            break
+            got = _tts_request(payload)
         except Exception as e:
             print(f"合成请求失败,降级重试: {e}")
+            continue
+        ok, why = _validate_wav_bytes(got, payload.get("text", plain))
+        if ok:
+            data = got
+            break
+        msg = f"合成音频无效({why}),不入缓存,降级重试: {plain[:40]!r}"
+        print(msg)
+        log_line(msg)
     if data is None:
         # 仍失败且文本较长:对半拆分递归合成再拼接,别整段丢弃
         if len(plain) > 40:
@@ -473,6 +538,10 @@ def synth_one(text: str, speed: float, out_wav: Path, batch: bool = False,
                         _concat_wavs(tmp_parts, out_wav)
                     for tmp in tmp_parts:
                         tmp.unlink(missing_ok=True)
+                    ok, why = _validate_wav_bytes(out_wav.read_bytes(), plain)
+                    if not ok:
+                        log_line(f"split synth invalid ({why}): {plain[:40]!r}")
+                        return False
                     shutil.copyfile(out_wav, cached)
                     return True
                 except Exception as e:
