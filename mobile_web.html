@@ -179,6 +179,7 @@ $('readBtn').onclick = async () => {
     })();
 
     const segCache = {};  // i -> Promise<url>，预取下一段
+    let playedOk = 0; const playErrors = [];
     const getSeg = i => segCache[i] || (segCache[i] = fetchSeg(job, i));
     for (let i = 0; i < total && playing; i++) {
       // 等第 i 段合成好（或失败跳过）
@@ -197,12 +198,35 @@ $('readBtn').onclick = async () => {
       }
       say(`▶ 播放第 ${(start_segment || 1) + i}/${total_all || total} 段（已合成 ${status.ready.length} 段）`);
       p.src = url;
-      await p.play().catch(() => {});
-      await new Promise(res => { p.onended = res; p.onerror = res;
-        const chk = setInterval(() => { if (!playing) { clearInterval(chk); res(); } }, 300);
-        p.addEventListener('ended', () => clearInterval(chk), { once: true }); });
+      try {
+        await new Promise((res, rej) => {
+          const chk = setInterval(() => { if (!playing) { cleanup(); res(); } }, 300);
+          const cleanup = () => { clearInterval(chk);
+            p.onended = null; p.onerror = null; p.onloadedmetadata = null; };
+          p.onloadedmetadata = () => {
+            if (!isFinite(p.duration) || p.duration < 0.3) {
+              cleanup(); rej(new Error(`第 ${i + 1} 段音频为空或过短（${p.duration || 0} 秒）`));
+            } };
+          p.onended = () => { cleanup();
+            if (p.currentTime < 0.3) rej(new Error(`第 ${i + 1} 段没有实际播放内容`));
+            else res(); };
+          p.onerror = () => { cleanup();
+            const me = p.error;
+            rej(new Error(`第 ${i + 1} 段播放失败` +
+              (me ? `（code ${me.code}${me.message ? '：' + me.message : ''}）` : ''))); };
+          p.play().catch(e => { cleanup(); rej(e); });
+        });
+        if (playing) playedOk++;
+      } catch (e) {
+        playErrors.push(e.message || String(e));
+        say('❌ ' + playErrors[playErrors.length - 1]);
+      }
     }
-    if (playing) {
+    if (playing && (playedOk === 0 || playErrors.length || status.failed.length)) {
+      const bad = playErrors.length ? playErrors.join('；')
+        : `合成失败 ${status.failed.length} 段`;
+      say(`❌ 没有正常播放（成功 ${playedOk}/${total} 段）：${bad}`);
+    } else if (playing) {
       // 等完整 mp3 合并好
       for (let k = 0; k < 60 && !lastBlob; k++) await sleep(1000);
       say(lastBlob ? `✅ 播放完成，完整 mp3 可保存（${(lastBlob.size / 1024).toFixed(0)} KB）`
