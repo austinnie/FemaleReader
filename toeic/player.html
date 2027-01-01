@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>TOEIC 语音备考</title>
 <style>
 body{font-family:system-ui,"Microsoft YaHei",sans-serif;margin:0;background:#111827;color:#e5e7eb}
@@ -24,7 +24,40 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 #scorebar{background:#111827;padding:8px 16px;font-size:14px;color:#93c5fd}
 #options{white-space:pre-line;background:#1f2937;border-radius:12px;padding:16px;line-height:1.7;margin:14px 0}
 .hidden{display:none}.controls{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
-@media(max-width:760px){main{grid-template-columns:1fr}#list{max-height:240px;border-right:0}#subtitle{font-size:24px}}
+.mobile-only{display:none}
+#listMask{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:900}
+#menuBtn{position:fixed;right:12px;bottom:14px;z-index:1001;background:#2563eb;border-color:#2563eb;border-radius:999px;padding:10px 16px;font-size:14px;box-shadow:0 4px 12px rgba(0,0,0,.45)}
+
+@media(max-width:900px){
+  html,body{height:100%;overflow:hidden}
+  body{display:flex;flex-direction:column;height:100vh;height:100dvh}
+  header{padding:8px 10px;gap:6px;flex:0 0 auto;max-height:32vh;overflow-y:auto;font-size:12px}
+  header h1{font-size:15px;flex:1 0 100%;margin:0}
+  header label{font-size:12px;display:inline-flex;align-items:center;gap:4px}
+  select,button{padding:6px 8px;font-size:13px;border-radius:6px}
+  #scorebar{font-size:11px;padding:5px 10px;flex:0 0 auto;line-height:1.4}
+  main{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;height:auto;min-height:0}
+  #list{
+    position:fixed;top:0;left:0;bottom:0;width:84vw;max-width:340px;
+    background:#111827;border-right:1px solid #374151;
+    z-index:1000;overflow-y:auto;max-height:none;
+    transform:translateX(-100%);transition:transform .22s ease;
+    padding-bottom:20px;
+  }
+  #list.open{transform:translateX(0)}
+  #listMask.show{display:block}
+  #list .item{font-size:14px;padding:10px 12px}
+  #stage{flex:1 1 auto;min-height:0;overflow-y:auto;max-height:none;padding:10px 12px 90px}
+  .mobile-only{display:inline-block}
+  #subtitle{font-size:20px;line-height:1.4;min-height:80px;padding:14px}
+  #subtitle .zh{font-size:15px;margin-top:6px}
+  .controls{gap:6px;margin:10px 0}
+  .controls button{flex:1 1 calc(50% - 6px);min-height:42px;font-size:14px;padding:8px 10px}
+  .choice{font-size:15px;padding:10px 12px}
+  #options{padding:12px;font-size:14px}
+  .seg{padding:8px 10px;font-size:14px}
+  .qstem{font-size:14px}
+}
 </style></head><body>
 <header><h1>TOEIC 语音备考</h1>
 <label>范围 <select id="day"><option value="0">全部</option></select></label>
@@ -35,6 +68,8 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 <label>考试计时 <select id="examtime"><option value="0">关</option><option value="2700">听力45分</option><option value="4500">阅读75分</option><option value="7200">整套120分</option></select></label>
 <button id="startexam">开始计时</button><span id="countdown"></span><span id="status"></span></header>
 <div id="scorebar"></div>
+<button id="menuBtn" class="mobile-only">☰ 目录</button>
+<div id="listMask"></div>
 <main><nav id="list"></nav><section id="stage">
 <h2 id="title">选择左侧题目</h2><img id="photo" style="max-width:100%;border-radius:14px;display:none;margin:10px 0"><div id="scene"></div>
 <div id="subtitle">同步字幕会显示在这里：英文大字，中文翻译在下面，讲到哪段亮哪段。</div>
@@ -90,6 +125,14 @@ function scoreSummary(){
 }
 function saveMarks(){localStorage.setItem('toeic-marks',JSON.stringify(marks))}
 const $=id=>document.getElementById(id);
+const menuBtn=document.getElementById('menuBtn');
+const listEl=document.getElementById('list');
+const listMask=document.getElementById('listMask');
+function openList(){listEl.classList.add('open');listMask.classList.add('show')}
+function closeList(){listEl.classList.remove('open');listMask.classList.remove('show')}
+menuBtn.onclick=()=>{listEl.classList.contains('open')?closeList():openList()};
+listMask.onclick=closeList;
+listEl.addEventListener('click',e=>{if(e.target.closest('.item'))closeList()});
 function enVoice(female){
   const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
   const prefer=female?/(female|zira|aria|jenny|samantha|google us english)/i:/(male|david|guy|christopher|daniel)/i;
