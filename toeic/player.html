@@ -17,6 +17,11 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 .seg{padding:9px 12px;border-radius:9px;cursor:pointer;line-height:1.55}
 .seg.playing{background:#1d4ed8;color:#fff}.seg .zh{color:#93c5fd;font-size:14px;display:block}
 .seg.playing .zh{color:#dbeafe}.explain{color:#fbbf24}
+.choice{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 14px;border-radius:10px;background:#1f2937;color:#e5e7eb;border:2px solid transparent;cursor:pointer;font-size:16px}
+.choice:hover{border-color:#3b82f6}.choice.selected{border-color:#3b82f6;background:#1e3a5f}
+.choice.correct{border-color:#22c55e;background:#14532d}.choice.wrong{border-color:#ef4444;background:#7f1d1d}
+.qstem{margin:14px 0 4px;font-weight:600}
+#scorebar{background:#111827;padding:8px 16px;font-size:14px;color:#93c5fd}
 #options{white-space:pre-line;background:#1f2937;border-radius:12px;padding:16px;line-height:1.7;margin:14px 0}
 .hidden{display:none}.controls{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
 @media(max-width:760px){main{grid-template-columns:1fr}#list{max-height:240px;border-right:0}#subtitle{font-size:24px}}
@@ -26,7 +31,10 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 <label>Part <select id="part"><option value="-1">全部</option><option value="1">Part 1</option><option value="2">Part 2</option><option value="3">Part 3</option><option value="4">Part 4</option><option value="5">Part 5</option><option value="6">Part 6</option><option value="7">Part 7</option><option value="0">词汇</option></select></label>
 <label>模式 <select id="mode"><option value="study">学习模式（全显示）</option><option value="exam">考试模式（听力藏字幕/阅读藏答案）</option></select></label>
 <label>英文语速 <select id="rate"><option>0.8</option><option selected>1</option><option>1.15</option></select></label>
-<span id="status"></span></header>
+<label><input type="checkbox" id="autoplay"> 连播下一题</label><span id="timer"></span>
+<label>考试计时 <select id="examtime"><option value="0">关</option><option value="2700">听力45分</option><option value="4500">阅读75分</option><option value="7200">整套120分</option></select></label>
+<button id="startexam">开始计时</button><span id="countdown"></span><span id="status"></span></header>
+<div id="scorebar"></div>
 <main><nav id="list"></nav><section id="stage">
 <h2 id="title">选择左侧题目</h2><img id="photo" style="max-width:100%;border-radius:14px;display:none;margin:10px 0"><div id="scene"></div>
 <div id="subtitle">同步字幕会显示在这里：英文大字，中文翻译在下面，讲到哪段亮哪段。</div>
@@ -35,11 +43,52 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 <button id="pause">⏸ 暂停/继续</button>
 <button id="stop">⏹ 停止</button>
 <button id="reveal">显示答案与讲解</button>
+<button id="markwrong">✗ 标记错题</button>
+<button id="markdone">✓ 已掌握</button>
+<button id="exportwrong">导出错题包</button>
 </div>
 <div id="options"></div><div id="segs"></div>
 </section></main>
 <script>
-let pack=null,current=null,segIdx=-1,playing=false,audio=new Audio(),zhCache={};
+let pack=null,current=null,segIdx=-1,playing=false,audio=new Audio(),zhCache={},itemStart=0;
+const marks=JSON.parse(localStorage.getItem('toeic-marks')||'{}');
+const myAnswers=JSON.parse(localStorage.getItem('toeic-answers')||'{}');
+function saveAnswers(){localStorage.setItem('toeic-answers',JSON.stringify(myAnswers))}
+function parseAnswer(it){const m={};const a=it.answer||'';
+  const qs=[...a.matchAll(/Q(\d)\s*([A-D])/g)];
+  if(qs.length)qs.forEach(x=>m['Q'+x[1]]=x[2]);
+  else if(/^[A-D]$/.test(a.trim()))m['Q1']=a.trim();
+  return m}
+function parseOptions(it){
+  return (it.options||[]).map((opt,i)=>{
+    const qm=opt.match(/^Q(\d)\.\s*/);
+    const qid=qm?'Q'+qm[1]:'Q1';
+    let rest=qm?opt.slice(qm[0].length):opt;
+    const parts=rest.split(/\s(?=[A-D]\.\s)/);
+    let stem='',choices=[];
+    parts.forEach(part=>{
+      const cm=part.match(/^([A-D])\.\s*(.*)$/s);
+      if(cm)choices.push({letter:cm[1],text:cm[2]});
+      else stem=part;
+    });
+    if(!choices.length&&/^[A-D]\./.test(rest))choices=[{letter:rest[0],text:rest.slice(3)}];
+    return {qid,stem,choices};
+  }).filter(q=>q.choices.length);
+}
+function scoreSummary(){
+  let total=0,answered=0,correct=0;const byPart={};
+  pack.items.forEach(it=>{
+    const ans=parseAnswer(it);const mine=myAnswers[it.id]||{};
+    Object.keys(ans).forEach(q=>{
+      total++;byPart[it.part]=byPart[it.part]||{t:0,a:0,c:0};byPart[it.part].t++;
+      if(mine[q]){answered++;byPart[it.part].a++;if(mine[q]===ans[q]){correct++;byPart[it.part].c++}}
+    });
+  });
+  const rate=answered?Math.round(correct/answered*100):0;
+  const partStr=Object.keys(byPart).sort().map(pt=>{const b=byPart[pt];return 'P'+pt+' '+(b.a?b.c+'/'+b.a:'-')}).join(' · ');
+  $('scorebar').textContent='📊 已答 '+answered+'/'+total+' 题 · 答对 '+correct+' · 正确率 '+rate+'%'+(answered?'（粗估总分约 '+Math.round(10+rate/100*980/5)*5+'，仅供参考）':'')+'　|　'+partStr;
+}
+function saveMarks(){localStorage.setItem('toeic-marks',JSON.stringify(marks))}
 const $=id=>document.getElementById(id);
 function enVoice(female){
   const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
@@ -72,16 +121,41 @@ function renderList(){
 $('day').onchange=renderList;$('part').onchange=renderList;
 function isExam(){return $('mode').value==='exam'}
 function select(it){
-  stop();current=it;segIdx=-1;
+  stop();current=it;segIdx=-1;itemStart=Date.now();
   document.querySelectorAll('.item').forEach(e=>e.classList.toggle('active',e.dataset.id===it.id));
   $('title').textContent=it.title;updateScene();
   renderOptions();renderSegs();
   $('subtitle').innerHTML='点「从头播放」，或点下面任意一段单独听。';
 }
 function renderOptions(){
-  const hide=isExam()&&current.part<=2;
-  $('options').classList.toggle('hidden',hide);
-  $('options').textContent=(current.options||[]).join('\n')+(isExam()?'':'\n\n✅ 答案：'+current.answer);
+  const box=$('options');box.innerHTML='';box.classList.remove('hidden');
+  const questions=parseOptions(current);const ans=parseAnswer(current);
+  const mine=myAnswers[current.id]||{};
+  const hideText=isExam()&&current.part<=2;
+  questions.forEach(q=>{
+    if(q.stem){const h=document.createElement('div');h.className='qstem';h.textContent=(questions.length>1?q.qid+'. ':'')+q.stem;box.appendChild(h)}
+    q.choices.forEach(c=>{
+      const b=document.createElement('button');b.className='choice';
+      b.textContent=c.letter+(hideText?'':'. '+c.text);
+      if(mine[q.qid]===c.letter)b.classList.add('selected');
+      if(!isExam()&&mine[q.qid]){
+        if(ans[q.qid]===c.letter)b.classList.add('correct');
+        else if(mine[q.qid]===c.letter)b.classList.add('wrong');
+      }
+      b.onclick=()=>{
+        myAnswers[current.id]=myAnswers[current.id]||{};
+        myAnswers[current.id][q.qid]=c.letter;saveAnswers();renderOptions();scoreSummary();
+      };
+      box.appendChild(b);
+    });
+  });
+  if(!isExam()&&current.answer){
+    const d=document.createElement('div');d.className='qstem';
+    const mineNow=myAnswers[current.id]||{};
+    const verdict=Object.keys(ans).map(q=>mineNow[q]?(mineNow[q]===ans[q]?'✅ '+q+' 对':'❌ '+q+' 你选 '+mineNow[q]+'，正解 '+ans[q]):q+' 未答').join('　');
+    d.textContent='答案：'+current.answer+(verdict?'　'+verdict:'');
+    box.appendChild(d);
+  }
 }
 function renderSegs(){
   $('segs').innerHTML='';
@@ -93,16 +167,18 @@ function renderSegs(){
     d.innerHTML=hideText?'🔊 （考试模式：先听，播完点显示答案）':
       (hideExplain?'💡 讲解（点显示答案后出现）':
        s.text+(s.zh?'<span class="zh">'+s.zh+'</span>':''));
-    d.onclick=()=>{segIdx=i;playFrom(i)};
+    d.onclick=()=>{if(isExam()&&s.kind==='explain'){$('subtitle').innerHTML='考试模式：先听完做答，再点「显示答案与讲解」。';return}segIdx=i;playFrom(i)};
     $('segs').appendChild(d);
   });
 }
-function updateScene(){if(!current)return;const ph=$('photo');if(current.part===1){ph.src='/images/'+current.id+'.jpg';ph.style.display='block';ph.onerror=()=>{ph.style.display='none'}}else ph.style.display='none';$('scene').textContent=isExam()?'':(current.scene_zh||'')}
+function updateScene(){if(!current)return;const ph=$('photo');if(current.part===1){ph.src='/images/'+current.id+'.jpg';ph.style.display='block';ph.onerror=()=>{ph.style.display='none';$('scene').textContent='🖼️ 本题图片未生成：运行 python gen_part1_images.py 补齐（Day1 已生成）'}}else ph.style.display='none';$('scene').textContent=isExam()?'':(current.scene_zh||'')}
 $('mode').onchange=()=>{if(current){renderOptions();renderSegs();updateScene()}};
 $('reveal').onclick=()=>{$('mode').value='study';renderOptions();renderSegs();updateScene()};
 function highlight(i){
   document.querySelectorAll('.seg').forEach((e,j)=>e.classList.toggle('playing',j===i));
   const s=current.segments[i];
+  if(isExam()&&s.kind==='explain'){$('subtitle').innerHTML='讲解已隐藏，点「显示答案与讲解」后查看。';return}
+  if(isExam()&&current.part<=4){$('subtitle').innerHTML='🔊 听力播放中…（考试模式不显示字幕）';return}
   $('subtitle').innerHTML=s.text+(s.zh?'<span class="zh">'+s.zh+'</span>':'');
   const el=$('seg'+i);if(el)el.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
@@ -125,13 +201,14 @@ function speakEn(s){
 async function playFrom(start){
   stop();playing=true;
   for(let i=start;i<current.segments.length&&playing;i++){
-    segIdx=i;highlight(i);const s=current.segments[i];
+    const s=current.segments[i];if(isExam()&&s.kind==='explain')continue;segIdx=i;highlight(i);
     try{ if(s.speaker==='zh_f')await speakZh(s.text); else await speakEn(s); }
     catch(e){$('status').textContent=e.message;break}
     await new Promise(r=>setTimeout(r,s.kind==='option'?450:650));
   }
   playing=false;
   if(isExam())$('status').textContent='播完了，点「显示答案与讲解」对答案';
+  if($('autoplay').checked&&start===0){const items=[...document.querySelectorAll('.item')];const idx=items.findIndex(e=>e.dataset.id===current.id);if(idx>=0&&idx<items.length-1){items[idx+1].click();playFrom(0)}}
 }
 function stop(){playing=false;speechSynthesis.cancel();audio.pause();}
 $('play').onclick=()=>playFrom(0);
@@ -140,5 +217,38 @@ $('pause').onclick=()=>{
   if(audio.src&&!audio.ended){audio.paused?audio.play():audio.pause();}
   else if(speechSynthesis.speaking){speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause();}
 };
-load();
+$('markwrong').onclick=()=>{if(current){marks[current.id]='wrong';saveMarks();renderList()}};
+$('markdone').onclick=()=>{if(current){marks[current.id]='done';saveMarks();renderList()}};
+$('exportwrong').onclick=()=>{
+  const wrong=pack.items.filter(i=>marks[i.id]==='wrong').map(i=>({...i,id:'review-'+i.id,day:12,title:'错题重练 · '+i.title}));
+  if(!wrong.length){$('status').textContent='还没有标记错题';return}
+  const blob=new Blob([JSON.stringify({pack:'review',items:wrong},null,1)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='pack_review.json';a.click();
+  $('status').textContent='已导出 '+wrong.length+' 道错题，把 pack_review.json 放进 toeic 目录刷新即可重练（范围里选 Day12 即错题重练）';
+};
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return;
+  if(e.code==='Space'){e.preventDefault();playing?$('pause').click():playFrom(0)}
+  if(e.code==='ArrowDown'||e.code==='ArrowUp'){
+    const items=[...document.querySelectorAll('.item')];
+    const idx=items.findIndex(x=>current&&x.dataset.id===current.id);
+    const next=items[idx+(e.code==='ArrowDown'?1:-1)];if(next)next.click();
+  }
+  if(e.key==='r'||e.key==='R')$('reveal').click();
+});
+setInterval(()=>{if(current&&itemStart){const sec=Math.floor((Date.now()-itemStart)/1000);$('timer').textContent='本题 '+Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')}},1000);
+let examEnd=0,examTimer=null;
+$('startexam').onclick=()=>{
+  const sec=parseInt($('examtime').value);
+  if(!sec){$('status').textContent='先选计时时长';return}
+  examEnd=Date.now()+sec*1000;
+  clearInterval(examTimer);
+  examTimer=setInterval(()=>{
+    const left=Math.max(0,Math.round((examEnd-Date.now())/1000));
+    $('countdown').textContent='⏳ '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+    if(left===300)$('status').textContent='还剩 5 分钟';
+    if(left<=0){clearInterval(examTimer);$('countdown').textContent='⏰ 时间到';$('status').textContent='考试时间到，点显示答案对分';stop()}
+  },500);
+};
+load().then(()=>scoreSummary());
 </script></body></html>
