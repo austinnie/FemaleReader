@@ -1,0 +1,4717 @@
+{
+ "pack": "vocab",
+ "items": [
+  {
+   "id": "v1-01",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 1",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "submit. Please submit the expense report by Friday.",
+     "zh": "提交；核心搭配：submit a report / an application"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "approve. The manager approved the travel budget yesterday.",
+     "zh": "批准；核心搭配：approve a request / a budget"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "postpone. We had to postpone the launch until next month.",
+     "zh": "推迟；核心搭配：postpone a meeting until Monday"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "reschedule. She rescheduled the interview for Thursday morning.",
+     "zh": "重新安排时间；核心搭配：reschedule an appointment"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "confirm. Please confirm your attendance by email.",
+     "zh": "确认；核心搭配：confirm a reservation / receipt"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "arrange. He arranged transportation for the visiting clients.",
+     "zh": "安排；核心搭配：arrange a meeting / transportation"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "attend. Over two hundred employees attended the seminar.",
+     "zh": "出席；核心搭配：attend a conference / a workshop"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "participate in. All staff are encouraged to participate in the survey.",
+     "zh": "参加；核心搭配：participate in a survey / training"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "require. This position requires at least three years of experience.",
+     "zh": "需要；要求；核心搭配：require approval / registration"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "request. Customers may request a refund within thirty days.",
+     "zh": "请求；核心搭配：request a refund / an extension"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "会议文件类：submit a report、approve a budget、postpone until、confirm attendance。记动词后跟什么名词，比背中文更重要，Part 5 常只换宾语设陷阱。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-02",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 2",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "provide. The hotel provides free shuttle service to the airport.",
+     "zh": "提供；核心搭配：provide information / support"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "offer. We are pleased to offer you the position.",
+     "zh": "提供；出价；核心搭配：offer a discount / a position"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "deliver. The supplier delivered the equipment ahead of schedule.",
+     "zh": "交付；递送；核心搭配：deliver goods / a presentation"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "distribute. Volunteers distributed brochures at the entrance.",
+     "zh": "分发；核心搭配：distribute brochures / materials"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "maintain. Regular inspections help maintain the machinery.",
+     "zh": "维护；保持；核心搭配：maintain equipment / records"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "repair. A technician will repair the printer this afternoon.",
+     "zh": "修理；核心搭配：repair a machine / a leak"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "replace. We need to replace the worn-out tires.",
+     "zh": "更换；替代；核心搭配：replace a part / a manager"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "install. The new system will be installed over the weekend.",
+     "zh": "安装；核心搭配：install software / equipment"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "operate. Only trained staff may operate this equipment.",
+     "zh": "操作；运营；核心搭配：operate machinery / a business"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "conduct. The firm conducted a survey of customer satisfaction.",
+     "zh": "实施；进行；核心搭配：conduct a survey / an inspection"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "提供交付与设备类：provide information、offer a discount、deliver goods、install software。provide someone with something 是高频句型，务必记牢。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-03",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 3",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "implement. The company implemented a new remote-work policy.",
+     "zh": "实施；核心搭配：implement a policy / a plan"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "launch. They launched the new model in three countries.",
+     "zh": "推出；启动；核心搭配：launch a product / a campaign"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expand. The retailer plans to expand into overseas markets.",
+     "zh": "扩大；核心搭配：expand operations / a business"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "reduce. Automation helped reduce production costs.",
+     "zh": "减少；核心搭配：reduce costs / expenses"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "achieve. The team achieved its quarterly target.",
+     "zh": "实现；核心搭配：achieve a goal / a target"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "acquire. The group acquired a smaller competitor last year.",
+     "zh": "收购；获得；核心搭配：acquire a company / skills"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "merge. The two banks agreed to merge next spring.",
+     "zh": "合并；核心搭配：merge with another company"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "invest in. We invest heavily in employee training.",
+     "zh": "投资于；核心搭配：invest in equipment / training"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "allocate. Funds were allocated to the marketing department.",
+     "zh": "分配；核心搭配：allocate funds / resources"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "estimate. Engineers estimated the repair would take two days.",
+     "zh": "估计；核心搭配：estimate costs / demand"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "经营增长类：implement a policy、launch a product、expand operations、reduce costs、allocate funds。implement 与 allocate 是正式商务词。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-04",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 4",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "evaluate. Managers evaluate performance twice a year.",
+     "zh": "评估；核心搭配：evaluate performance / proposals"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assess. Inspectors assessed the damage to the warehouse.",
+     "zh": "评估；核心搭配：assess risks / damage"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "determine. Tests will determine the cause of the failure.",
+     "zh": "确定；核心搭配：determine the cause / eligibility"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "identify. The audit identified several billing errors.",
+     "zh": "识别；找出；核心搭配：identify a problem / candidates"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "address. The CEO addressed employees' concerns at the meeting.",
+     "zh": "处理；解决；核心搭配：address a concern / an issue"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "resolve. Customer service resolved the complaint quickly.",
+     "zh": "解决；核心搭配：resolve a dispute / a complaint"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "handle. She handles all international orders.",
+     "zh": "处理；核心搭配：handle inquiries / orders"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "process. Applications are processed within five business days.",
+     "zh": "处理；加工；核心搭配：process applications / payments"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "review. Legal will review the contract before signing.",
+     "zh": "审查；回顾；核心搭配：review a contract / applications"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "revise. Please revise the proposal and resend it.",
+     "zh": "修订；核心搭配：revise a proposal / a schedule"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "评估处理类：evaluate performance、assess risks、identify a problem、address a concern。address 在此不是地址而是处理，是熟词生义高频考点。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-05",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 5",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "update. Remember to update your contact information.",
+     "zh": "更新；核心搭配：update records / software"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "monitor. Supervisors monitor progress on a weekly basis.",
+     "zh": "监控；核心搭配：monitor progress / performance"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "inspect. Officials inspected the factory on Tuesday.",
+     "zh": "检查；核心搭配：inspect facilities / products"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "supervise. He supervises a team of twelve engineers.",
+     "zh": "监督；核心搭配：supervise staff / construction"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "coordinate. She coordinates schedules across three departments.",
+     "zh": "协调；核心搭配：coordinate schedules / efforts"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "collaborate. Our designers collaborate closely with clients.",
+     "zh": "合作；核心搭配：collaborate with partners"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "negotiate. They negotiated better terms with the supplier.",
+     "zh": "谈判；核心搭配：negotiate a contract / terms"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consult. Please consult your supervisor before deciding.",
+     "zh": "咨询；核心搭配：consult an expert / a lawyer"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "recommend. We recommend booking tickets in advance.",
+     "zh": "推荐；建议；核心搭配：recommend a product / a course"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "suggest. He suggested an alternative venue for the event.",
+     "zh": "建议；核心搭配：suggest a change / an alternative"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "监督协调与建议类：monitor progress、coordinate schedules、negotiate terms。recommend、suggest 后接动名词或 that 从句，不能直接接 to do。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-06",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 6",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "propose. The committee proposed a new pricing plan.",
+     "zh": "提议；核心搭配：propose a plan / a merger"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consider. We are considering several candidates for the role.",
+     "zh": "考虑；核心搭配：consider an offer / candidates"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "authorize. Only directors can authorize large payments.",
+     "zh": "授权；批准；核心搭配：authorize payment / access"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assign. Each intern was assigned a mentor.",
+     "zh": "分配；指派；核心搭配：assign tasks / a project"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "delegate. Good managers delegate routine tasks.",
+     "zh": "委派；核心搭配：delegate tasks / authority"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "recruit. The hospital is recruiting nurses.",
+     "zh": "招聘；核心搭配：recruit employees / volunteers"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "promote. She was promoted to regional manager.",
+     "zh": "晋升；推广；核心搭配：promote a product / an employee"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "transfer. He was transferred to the Osaka branch.",
+     "zh": "调动；转移；核心搭配：transfer funds / an employee"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "retire. Mr. Lee will retire at the end of March.",
+     "zh": "退休；核心搭配：retire from a company"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "resign. The director resigned for personal reasons.",
+     "zh": "辞职；核心搭配：resign from a position"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "决策人事类：propose a plan、authorize payment、assign tasks、recruit、promote、resign。注意 resign from 的介词，promote 兼表晋升与推广。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-07",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 7",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "announce. The company announced record profits.",
+     "zh": "宣布；核心搭配：announce results / a decision"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "notify. We will notify you when your order ships.",
+     "zh": "通知；核心搭配：notify customers / staff"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "inform. Please inform us of any changes.",
+     "zh": "告知；核心搭配：inform clients of changes"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "remind. This email is to remind you of tomorrow's deadline.",
+     "zh": "提醒；核心搭配：remind staff of a deadline"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "respond to. We respond to all inquiries within a day.",
+     "zh": "回应；核心搭配：respond to inquiries / requests"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "complain about. Several guests complained about the noise.",
+     "zh": "抱怨；核心搭配：complain about service / delays"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "apologize for. We apologize for the delay in delivery.",
+     "zh": "为……道歉；核心搭配：apologize for the inconvenience"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "appreciate. We appreciate your continued support.",
+     "zh": "感激；欣赏；核心搭配：appreciate your patience / support"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "ensure. Checks ensure the quality of every product.",
+     "zh": "确保；核心搭配：ensure quality / safety"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "guarantee. We guarantee delivery within three days.",
+     "zh": "保证；核心搭配：guarantee delivery / satisfaction"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "通知沟通类：announce results、notify customers、inform someone of、remind someone of、respond to inquiries。inform 与 remind 后用 of。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-08",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 8",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "prevent. Regular maintenance prevents breakdowns.",
+     "zh": "防止；核心搭配：prevent accidents / delays"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "avoid. Double-check figures to avoid errors.",
+     "zh": "避免；核心搭配：avoid errors / delays"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "eliminate. The new process eliminates unnecessary steps.",
+     "zh": "消除；核心搭配：eliminate waste / risks"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "minimize. Work at night to minimize disruption.",
+     "zh": "使最小化；核心搭配：minimize costs / disruption"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "maximize. Layout changes maximize warehouse efficiency.",
+     "zh": "使最大化；核心搭配：maximize profits / efficiency"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "enhance. Training enhances employee performance.",
+     "zh": "提升；核心搭配：enhance quality / performance"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "manufacture. The plant manufactures electronic components.",
+     "zh": "制造；核心搭配：manufacture parts / vehicles"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assemble. Workers assemble the units by hand.",
+     "zh": "组装；核心搭配：assemble products / a team"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "package. Items are packaged in recycled materials.",
+     "zh": "包装；核心搭配：package goods / products"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "ship. Orders placed today will ship tomorrow.",
+     "zh": "运输；发货；核心搭配：ship orders / products"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "防止提升与生产类：prevent accidents、avoid errors、enhance performance、ship orders。avoid 后接动名词，prevent someone from doing 是固定结构。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-09",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 9",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "transport. Trucks transport goods across the country.",
+     "zh": "运输；核心搭配：transport goods / passengers"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "store. Supplies are stored in the basement.",
+     "zh": "储存；核心搭配：store data / supplies"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "stock. The store stocks a wide range of tools.",
+     "zh": "备货；库存；核心搭配：stock shelves / products"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "purchase. Tickets can be purchased online.",
+     "zh": "购买；核心搭配：purchase equipment / tickets"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "supply. The firm supplies parts to automakers.",
+     "zh": "供应；核心搭配：supply materials / power"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "export. Japan exports cars worldwide.",
+     "zh": "出口；核心搭配：export goods / products"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "import. We import raw materials from Australia.",
+     "zh": "进口；核心搭配：import materials / machinery"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "advertise. The job was advertised in local newspapers.",
+     "zh": "做广告；核心搭配：advertise a product / a vacancy"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "attract. Low prices attract many customers.",
+     "zh": "吸引；核心搭配：attract customers / investors"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "compete with. Small shops compete with large chains.",
+     "zh": "与……竞争；核心搭配：compete with rivals"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "物流营销类：transport goods、stock shelves、purchase equipment、supply materials、advertise a vacancy、compete with rivals，介词不要丢。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-10",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 10",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "charge. The bank charges a monthly service fee.",
+     "zh": "收费；核心搭配：charge a fee / interest"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "discount. Members receive discounted tickets.",
+     "zh": "打折；核心搭配：discount prices / tickets"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "refund. We will refund the full amount.",
+     "zh": "退款；核心搭配：refund payment / customers"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "bill. Clients are billed at the end of each month.",
+     "zh": "开账单；核心搭配：bill a client / for services"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "borrow. You may borrow equipment from the library.",
+     "zh": "借入；核心搭配：borrow money / equipment"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "lend. Banks lend money to small businesses.",
+     "zh": "借出；核心搭配：lend money / support"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "owe. We owe our success to loyal customers.",
+     "zh": "欠；核心搭配：owe money / an apology"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "afford. Small firms cannot afford the new system.",
+     "zh": "负担得起；核心搭配：afford rent / equipment"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "budget. We budgeted for unexpected repairs.",
+     "zh": "预算；编制预算；核心搭配：budget for expenses"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "forecast. Analysts forecast strong demand next year.",
+     "zh": "预测；核心搭配：forecast sales / demand"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "财务类：charge a fee、refund payment、bill a client、afford rent、forecast demand。borrow from 与 lend to 方向相反，是经典易混点。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-11",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 11",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "exceed. Sales exceeded expectations this year.",
+     "zh": "超过；核心搭配：exceed expectations / a limit"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "decline. Profits declined slightly in June.",
+     "zh": "下降；拒绝；核心搭配：decline an invitation / sales decline"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "fluctuate. Fuel prices fluctuate throughout the year.",
+     "zh": "波动；核心搭配：prices fluctuate"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "stabilize. Measures helped stabilize the market.",
+     "zh": "稳定；核心搭配：stabilize prices / the market"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "recover. The economy is recovering slowly.",
+     "zh": "恢复；核心搭配：recover from losses"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "succeed. Few startups succeed in the first year.",
+     "zh": "成功；核心搭配：succeed in business"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "fail to. They failed to meet the deadline.",
+     "zh": "未能；核心搭配：fail to meet a deadline"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "comply with. All products must comply with safety regulations.",
+     "zh": "遵守；核心搭配：comply with regulations"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "enforce. Managers enforce the dress code.",
+     "zh": "执行；实施；核心搭配：enforce rules / a policy"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "prohibit. Smoking is prohibited in the building.",
+     "zh": "禁止；核心搭配：prohibit smoking / parking"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "变化规则类：exceed expectations、fluctuate、recover from losses、fail to meet a deadline、comply with regulations，必背搭配。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v1-12",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 商务动词搭配 12",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "permit. Visitors are not permitted beyond this point.",
+     "zh": "允许；核心搭配：permit access / parking"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "restrict. Access is restricted to authorized staff.",
+     "zh": "限制；核心搭配：restrict access / use"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expire. Your membership expires next month.",
+     "zh": "到期；核心搭配：a contract expires"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "renew. Please renew your license before it expires.",
+     "zh": "续订；更新；核心搭配：renew a contract / a license"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "extend. The deadline was extended by one week.",
+     "zh": "延长；扩大；核心搭配：extend a deadline / a warranty"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "suspend. Service was suspended due to maintenance.",
+     "zh": "暂停；核心搭配：suspend service / operations"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "resume. Production will resume on Monday.",
+     "zh": "恢复；继续；核心搭配：resume operations / work"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "complete. Please complete the form in black ink.",
+     "zh": "完成；核心搭配：complete a form / a project"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "finalize. We finalized the contract yesterday.",
+     "zh": "最终确定；核心搭配：finalize details / a contract"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "achieve consensus. The committee achieved consensus on the budget.",
+     "zh": "达成共识；核心搭配：achieve consensus on a plan"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "许可期限类：permit access、restrict use、contract expires、renew a license、extend a deadline、finalize a contract，常成对出现。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-01",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 1（会议基础）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "agenda. The budget is the first item on the agenda.",
+     "zh": "议程；搭配：on the agenda 在议程上"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "minutes. Ms. Lee will take the minutes of today's meeting.",
+     "zh": "会议记录；搭配：take the minutes 做会议记录"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "attendee. Attendees must register at the front desk.",
+     "zh": "参会者；搭配：conference attendees 会议参会者"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "chairperson. Mr. Park served as chairperson of the committee.",
+     "zh": "会议主席；搭配：serve as chairperson 担任主席"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "presentation. She gave a presentation on the new product.",
+     "zh": "汇报/演示；搭配：give a presentation 做汇报"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "conference. They attended a conference in Chicago.",
+     "zh": "会议/大会；搭配：attend a conference 参加会议"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "participant. Participants received a free workbook.",
+     "zh": "参与者；搭配：workshop participants 研讨会参与者"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "proposal. Please submit your proposal by Friday.",
+     "zh": "提案；搭配：submit a proposal 提交提案"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "discussion. We had a discussion about the schedule.",
+     "zh": "讨论；搭配：have a discussion 进行讨论"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consensus. The team reached a consensus on the plan.",
+     "zh": "共识；搭配：reach a consensus 达成共识"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是会议场景核心名词。agenda议程、minutes会议记录、attendee参会者最常考；注意minutes不是分钟，take the minutes是固定搭配。proposal提案与consensus共识常出现在会议结论题。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-02",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 2（会议动作）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "postpone. We postponed the meeting until next week.",
+     "zh": "推迟；搭配：postpone a meeting 推迟会议"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "reschedule. Can we reschedule our appointment for Tuesday?",
+     "zh": "改期；搭配：reschedule an appointment 改约"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "cancel. He canceled his flight reservation.",
+     "zh": "取消；搭配：cancel a reservation 取消预订"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "confirm. Please confirm your attendance by email.",
+     "zh": "确认；搭配：confirm attendance 确认出席"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "approve. The manager approved the travel budget.",
+     "zh": "批准；搭配：approve a budget 批准预算"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "review. Let's review the report before the meeting.",
+     "zh": "审查/回顾；搭配：review a report 审查报告"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "distribute. Handouts will be distributed at the door.",
+     "zh": "分发；搭配：distribute materials 分发资料"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "summarize. She summarized the survey results.",
+     "zh": "总结；搭配：summarize the results 总结结果"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "follow up. I will follow up on your request tomorrow.",
+     "zh": "跟进；搭配：follow up on 跟进某事"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "wrap up. Let's wrap up the meeting by noon.",
+     "zh": "结束/收尾；搭配：wrap up a meeting 结束会议"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是会议动作动词。postpone与reschedule都与改期有关，postpone是推迟、reschedule是重新安排时间；wrap up结束、follow up跟进是Part3对话结尾高频短语。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-03",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 3（出差预订）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "itinerary. Your itinerary includes two flights.",
+     "zh": "行程单；搭配：travel itinerary 旅行行程"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "accommodation. Accommodation is included in the package.",
+     "zh": "住宿；搭配：book accommodation 预订住宿"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "reservation. I made a reservation for two nights.",
+     "zh": "预订；搭配：make a reservation 预订"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "departure. The departure time is nine thirty.",
+     "zh": "出发；搭配：departure time 出发时间"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "arrival. A driver will meet you upon arrival.",
+     "zh": "到达；搭配：upon arrival 到达时"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "destination. Tokyo is our final destination.",
+     "zh": "目的地；搭配：final destination 最终目的地"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "boarding pass. Please print your boarding pass in advance.",
+     "zh": "登机牌；搭配：print a boarding pass 打印登机牌"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "baggage. Collect your baggage at baggage claim.",
+     "zh": "行李；搭配：baggage claim 行李提取处"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "customs. We went through customs quickly.",
+     "zh": "海关；搭配：go through customs 过海关"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "passport. Bring a valid passport to the airport.",
+     "zh": "护照；搭配：valid passport 有效护照"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是出差预订词汇。itinerary行程单、accommodation住宿、reservation预订是Part4广播和Part7邮件的常客；departure出发与arrival到达成对记，upon arrival到达时很常用。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-04",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 4（交通出行）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "flight. There is a direct flight to Seattle.",
+     "zh": "航班；搭配：direct flight 直达航班"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "terminal. The bus stops at Terminal Two.",
+     "zh": "航站楼；搭配：airport terminal 机场航站楼"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "gate. Boarding begins at Gate Twelve.",
+     "zh": "登机口；搭配：departure gate 登机口"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "delay. The flight was delayed by bad weather.",
+     "zh": "延误/推迟；搭配：flight delay 航班延误"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "transfer. You will transfer in Denver.",
+     "zh": "换乘/调动；搭配：transfer to another flight 转机"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "shuttle. A free shuttle runs every twenty minutes.",
+     "zh": "接驳车；搭配：airport shuttle 机场接驳车"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "fare. The fare includes a reserved seat.",
+     "zh": "票价；搭配：train fare 火车票价"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "rental car. We reserved a rental car at the airport.",
+     "zh": "租车；搭配：reserve a rental car 预订租车"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "check in. Guests can check in after three o'clock.",
+     "zh": "办理入住/值机；搭配：check in online 在线值机"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "check out. Please check out by eleven a.m.",
+     "zh": "退房；搭配：check out by noon 中午前退房"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是交通出行词汇。terminal航站楼、gate登机口、fare票价是听力定位词；check in与check out方向相反，酒店和机场都考，shuttle接驳车常出现在酒店广告。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-05",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 5（活动场地）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "venue. The venue can hold five hundred people.",
+     "zh": "会场/地点；搭配：event venue 活动场地"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "registration. Pick up your badge at the registration desk.",
+     "zh": "注册/登记；搭配：registration desk 注册台"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "keynote. The keynote speaker is a famous economist.",
+     "zh": "主旨演讲；搭配：keynote speaker 主旨演讲者"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "workshop. The workshop focuses on leadership skills.",
+     "zh": "研讨会/工作坊；搭配：attend a workshop 参加工作坊"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "seminar. A seminar will be held next month.",
+     "zh": "研讨会；搭配：hold a seminar 举办研讨会"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "exhibition. Our company joined the trade exhibition.",
+     "zh": "展览；搭配：trade exhibition 贸易展览"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "booth. Visit our booth near the entrance.",
+     "zh": "展位；搭配：exhibition booth 展览展位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "brochure. Take a brochure for more details.",
+     "zh": "宣传册；搭配：product brochure 产品手册"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "audience. The audience asked many questions.",
+     "zh": "听众；搭配：target audience 目标受众"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "sponsor. The event sponsor provided free lunch.",
+     "zh": "赞助商/赞助；搭配：event sponsor 活动赞助商"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是活动场地词汇。venue会场、keynote主旨演讲、booth展位是展会场景标志词；registration注册、brochure宣传册、sponsor赞助商常在Part7广告题中定位。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-06",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 6（招聘求职）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "applicant. Applicants should apply online.",
+     "zh": "申请人；搭配：job applicant 求职者"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "resume. Submit your resume by June thirtieth.",
+     "zh": "简历；搭配：submit a resume 提交简历"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "interview. Her interview is scheduled for Monday.",
+     "zh": "面试；搭配：job interview 求职面试"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "position. We have an open position in sales.",
+     "zh": "职位；搭配：open position 空缺职位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "vacancy. The vacancy was filled last week.",
+     "zh": "空缺；搭配：fill a vacancy 填补空缺"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "candidate. Three candidates were selected for interviews.",
+     "zh": "候选人；搭配：qualified candidate 合格候选人"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "qualification. List your qualifications on the form.",
+     "zh": "资格；搭配：required qualifications 所需资格"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "experience. Five years of experience is required.",
+     "zh": "经验；搭配：work experience 工作经验"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "reference. Please provide two professional references.",
+     "zh": "推荐人/参考；搭配：provide references 提供推荐人"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "recruit. The firm plans to recruit twenty engineers.",
+     "zh": "招聘；搭配：recruit new staff 招聘新员工"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是招聘求职核心词。applicant申请人、candidate候选人、vacancy空缺、position职位要分清；resume简历、qualification资格、reference推荐人是Part7招聘广告必考项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-07",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 7（人事待遇）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "benefit. Benefits include health insurance.",
+     "zh": "福利；搭配：employee benefits 员工福利"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "promotion. She received a promotion last year.",
+     "zh": "晋升；搭配：get a promotion 获得晋升"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "salary. The annual salary depends on experience.",
+     "zh": "薪资；搭配：annual salary 年薪"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "contract. Both parties signed the contract.",
+     "zh": "合同；搭配：sign a contract 签合同"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "probation. New staff serve a three-month probation.",
+     "zh": "试用期；搭配：probation period 试用期"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "department. He works in the marketing department.",
+     "zh": "部门；搭配：sales department 销售部"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "supervisor. Ask your supervisor for approval.",
+     "zh": "主管；搭配：direct supervisor 直属主管"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "colleague. A former colleague recommended her.",
+     "zh": "同事；搭配：former colleague 前同事"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "resign. He resigned from his position in May.",
+     "zh": "辞职；搭配：resign from a position 辞去职位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "retire. She plans to retire next year.",
+     "zh": "退休；搭配：retire at sixty 六十岁退休"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是人事待遇词汇。benefit福利、promotion晋升、probation试用期是人事通知高频词；resign辞职与retire退休不要混，supervisor主管常是批准流程中的关键人物。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-08",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 8（培训考核）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "training. Training begins on Monday morning.",
+     "zh": "培训；搭配：training session 培训课程"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "orientation. Orientation lasts for two days.",
+     "zh": "入职培训；搭配：orientation program 入职培训项目"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "evaluation. Evaluations are conducted twice a year.",
+     "zh": "评估；搭配：performance evaluation 绩效评估"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "performance. His performance improved greatly.",
+     "zh": "表现/绩效；搭配：job performance 工作表现"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "feedback. Managers give feedback every month.",
+     "zh": "反馈；搭配：give feedback 给反馈"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "skill. Strong communication skills are essential.",
+     "zh": "技能；搭配：communication skills 沟通技能"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "certificate. Participants receive a certificate.",
+     "zh": "证书；搭配：training certificate 培训证书"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "mentor. Each new employee gets a mentor.",
+     "zh": "导师；搭配：assign a mentor 分配导师"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assignment. Finish the assignment by Friday.",
+     "zh": "任务/指派；搭配：complete an assignment 完成任务"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "workload. Her workload increased this month.",
+     "zh": "工作量；搭配：heavy workload 工作量大"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是培训考核词汇。orientation入职培训、evaluation评估、feedback反馈常成组出现；workload工作量、assignment任务、mentor导师是Part3职场对话的常见话题词。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-09",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 9（出差费用）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expense. Keep records of all travel expenses.",
+     "zh": "费用；搭配：travel expenses 差旅费"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "reimbursement. Submit receipts for reimbursement.",
+     "zh": "报销；搭配：request reimbursement 申请报销"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "receipt. Keep every receipt from the trip.",
+     "zh": "收据；搭配：keep a receipt 保存收据"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "budget. The trip stayed within budget.",
+     "zh": "预算；搭配：travel budget 差旅预算"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "allowance. A daily meal allowance is provided.",
+     "zh": "津贴；搭配：meal allowance 餐费津贴"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "invoice. The hotel sent an invoice by email.",
+     "zh": "发票；搭配：send an invoice 发送发票"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "payment. Payment is due within thirty days.",
+     "zh": "付款；搭配：make a payment 付款"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "approval. Get approval before booking flights.",
+     "zh": "批准；搭配：get approval 获得批准"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "policy. Company policy limits hotel costs.",
+     "zh": "政策/规定；搭配：company policy 公司规定"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "claim. Claim your expenses within a week.",
+     "zh": "索赔/申报；搭配：claim expenses 申报费用"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是出差费用词汇。expense费用、reimbursement报销、receipt收据是报销流程三件套；allowance津贴、invoice发票、claim申报常在Part7通知中考细节数字。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v2-10",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 会议出差人事 10（进阶高频）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "delegate. Delegates from ten countries attended.",
+     "zh": "代表/委派；搭配：conference delegate 会议代表"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "negotiate. They negotiated a better price.",
+     "zh": "谈判；搭配：negotiate a deal 谈判交易"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "coordinate. She coordinates meetings for the team.",
+     "zh": "协调；搭配：coordinate schedules 协调日程"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "arrange. We arranged transportation to the venue.",
+     "zh": "安排；搭配：arrange transportation 安排交通"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "notify. Notify your manager of any changes.",
+     "zh": "通知；搭配：notify employees 通知员工"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "submit. Submit the form before the deadline.",
+     "zh": "提交；搭配：submit an application 提交申请"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "require. Travel requires manager approval.",
+     "zh": "要求；搭配：require approval 需要批准"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "available. No seats are available on that flight.",
+     "zh": "可用的/有空的；搭配：available seats 可用座位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "convenient. The hotel is in a convenient location.",
+     "zh": "方便的；搭配：convenient location 便利位置"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "tentative. The tentative schedule may change.",
+     "zh": "暂定的；搭配：tentative schedule 暂定日程"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "本组是进阶高频词。delegate代表、negotiate谈判、coordinate协调提升听力理解；tentative暂定的常暗示日程会变，是推断题信号词，available与convenient是广告题常用形容词。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-01",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 1",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "invoice. Please send the invoice to our accounting department by Friday.",
+     "zh": "发票；账单；搭配：issue/pay an invoice 开具/支付发票"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "budget. The marketing budget was increased for the spring campaign.",
+     "zh": "预算；搭配：annual budget 年度预算；within budget 在预算内"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expense. Travel expenses must be reported within thirty days.",
+     "zh": "开支；费用；搭配：travel expenses 差旅费；reduce expenses 削减开支"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "revenue. Annual revenue rose by eight percent last year.",
+     "zh": "收入；营收；搭配：generate revenue 创收；revenue growth 营收增长"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "discount. Customers receive a ten percent discount when they pay in advance.",
+     "zh": "折扣；搭配：offer a discount 提供折扣；discount rate 折扣率"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "refund. You will receive a full refund if the item is defective.",
+     "zh": "退款；搭配：full refund 全额退款；request a refund 申请退款"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "profit. The company made a profit despite higher shipping costs.",
+     "zh": "利润；搭配：make a profit 盈利；profit margin 利润率"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "loss. The store reported a loss in the first quarter.",
+     "zh": "亏损；搭配：suffer a loss 遭受亏损；net loss 净亏损"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "tax. Sales tax is included in the final price.",
+     "zh": "税；搭配：income tax 所得税；tax rate 税率"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "payment. Payment is due within fourteen days of delivery.",
+     "zh": "付款；搭配：make a payment 付款；payment method 付款方式"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是财务核心词。记住 invoice、budget、expense、revenue 的搭配，Part 5 常考介词和词性，Part 7 常在账单和通知里出现。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-02",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 2",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "deposit. A deposit of fifty dollars is required to reserve the room.",
+     "zh": "押金；存款；搭配：pay a deposit 付押金；bank deposit 银行存款"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "balance. Please check the balance in your account before ordering.",
+     "zh": "余额；平衡；搭配：account balance 账户余额；outstanding balance 未付余额"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "account. You can open an account online in a few minutes.",
+     "zh": "账户；搭配：open an account 开户；savings account 储蓄账户"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "interest. The loan carries an interest rate of three percent.",
+     "zh": "利息；兴趣；搭配：interest rate 利率；pay interest 付利息"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "loan. She applied for a loan to expand her business.",
+     "zh": "贷款；搭配：apply for a loan 申请贷款；bank loan 银行贷款"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "salary. The position offers a competitive salary and benefits.",
+     "zh": "薪资；搭配：annual salary 年薪；salary increase 加薪"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "bonus. Employees received a bonus for exceeding the sales target.",
+     "zh": "奖金；搭配：performance bonus 绩效奖金；annual bonus 年终奖"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "cost. The cost of raw materials has risen sharply.",
+     "zh": "成本；搭配：reduce costs 降低成本；operating costs 运营成本"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "fee. There is no fee for canceling within twenty-four hours.",
+     "zh": "费用；搭配：registration fee 注册费；late fee 滞纳金"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "charge. An extra charge applies for express delivery.",
+     "zh": "收费；搭配：extra charge 额外收费；service charge 服务费"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组财务词重在金额关系：profit 与 loss 相反，interest 是利息，deposit 是押金。看到数字题先找这些词定位。fee 与 charge 都表示费用，前者偏固定收费，后者偏服务收费。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-03",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 3",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "receipt. Keep your receipt in case you need to return the item.",
+     "zh": "收据；搭配：keep a receipt 保留收据；sales receipt 销售收据"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "audit. The annual audit will begin next Monday.",
+     "zh": "审计；搭配：conduct an audit 进行审计；audit report 审计报告"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "investment. The investment is expected to pay off within three years.",
+     "zh": "投资；搭配：make an investment 投资；return on investment 投资回报"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "quarter. Sales improved in the third quarter of the year.",
+     "zh": "季度；搭配：first quarter 第一季度；quarterly report 季报"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "forecast. The sales forecast was revised after the meeting.",
+     "zh": "预测；搭配：sales forecast 销售预测；weather forecast 天气预报"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "shipment. The shipment is scheduled to arrive on Thursday.",
+     "zh": "货物；装运；搭配：receive a shipment 收到货物；shipment delay 发货延迟"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "warehouse. All products are stored in a warehouse near the port.",
+     "zh": "仓库；搭配：warehouse manager 仓库经理；storage warehouse 仓储仓库"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "inventory. We take inventory at the end of every month.",
+     "zh": "库存；盘点；搭配：inventory check 库存盘点；in inventory 有库存"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "supplier. Our main supplier raised prices this year.",
+     "zh": "供应商；搭配：main supplier 主要供应商；supplier contract 供应商合同"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "delivery. Delivery is free for orders over fifty dollars.",
+     "zh": "配送；交付；搭配：express delivery 快递；delivery date 交货日期"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "前半组是财务收尾词 audit、investment、forecast，后半组转入物流：shipment、warehouse、inventory、supplier 是物流四高频，先记牢。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-04",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 4",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "freight. Freight charges depend on the weight of the package.",
+     "zh": "货运；搭配：freight charges 运费；air freight 空运"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "package. The package was damaged during transport.",
+     "zh": "包裹；搭配：deliver a package 送包裹；package tracking 包裹追踪"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "tracking. You can check the tracking number on our website.",
+     "zh": "追踪；搭配：tracking number 追踪号码；tracking system 追踪系统"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "customs. The goods are being inspected by customs.",
+     "zh": "海关；搭配：customs inspection 海关检查；customs duty 关税"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "storage. The company rented extra storage space for the holidays.",
+     "zh": "存储；搭配：storage space 存储空间；storage fee 仓储费"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "distribution. The distribution center handles orders for the whole region.",
+     "zh": "配送；分销；搭配：distribution center 配送中心；distribution network 分销网络"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "transport. Public transport is convenient in this city.",
+     "zh": "交通；运输；搭配：public transport 公共交通；transport costs 运输成本"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "vehicle. Delivery vehicles are inspected every morning.",
+     "zh": "车辆；搭配：company vehicle 公司车辆；vehicle inspection 车辆检查"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "route. Drivers follow a fixed route each day.",
+     "zh": "路线；搭配：delivery route 配送路线；bus route 公交路线"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "schedule. The delivery schedule was changed due to the storm.",
+     "zh": "日程；时刻表；搭配：delivery schedule 配送计划；on schedule 按计划"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是物流流程词，从 customs 海关到 route 路线。Part 3、4 听发货延迟题时，delay、schedule、arrival 最常出现。听的时候抓时间词和原因词，答案通常就在这两处附近。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-05",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 5",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "order. Your order will be processed within two business days.",
+     "zh": "订单；搭配：place an order 下单；process an order 处理订单"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "stock. This model is currently out of stock.",
+     "zh": "库存；股票；搭配：out of stock 缺货；in stock 有货"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "container. The container ship arrived at the port this morning.",
+     "zh": "集装箱；容器；搭配：shipping container 集装箱；container terminal 集装箱码头"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "loading. Loading of the trucks begins at six in the morning.",
+     "zh": "装载；搭配：loading dock 装卸平台；loading area 装载区"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "dispatch. The goods were dispatched from the factory yesterday.",
+     "zh": "发送；派遣；搭配：dispatch goods 发货；dispatch center 调度中心"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "arrival. Please confirm the arrival time of the shipment.",
+     "zh": "到达；搭配：arrival time 到达时间；upon arrival 抵达时"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "departure. The departure was delayed by heavy snow.",
+     "zh": "出发；离开；搭配：departure time 出发时间；departure gate 登机口"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "delay. We apologize for the delay in delivery.",
+     "zh": "延迟；搭配：delivery delay 配送延迟；cause a delay 造成延迟"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "handling. Careful handling is required for fragile items.",
+     "zh": "处理；搬运；搭配：handling fee 手续费；material handling 物料搬运"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "destination. The package reached its destination in three days.",
+     "zh": "目的地；搭配：final destination 最终目的地；destination address 目的地地址"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "物流收尾组：stock 缺货是 out of stock，dispatch 是发货，destination 是目的地。注意 order 既是订单也是顺序。这一组词在 Part 7 的配送通知和 Part 4 广播里反复出现，值得多听两遍。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-06",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 6",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "campaign. The advertising campaign attracted many new customers.",
+     "zh": "活动；宣传；搭配：advertising campaign 广告活动；launch a campaign 发起活动"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "advertisement. The advertisement appeared in several magazines.",
+     "zh": "广告；搭配：place an advertisement 投放广告；online advertisement 网络广告"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "brand. The company is known for its premium brand.",
+     "zh": "品牌；搭配：brand image 品牌形象；brand awareness 品牌知名度"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "promotion. The promotion offers a free gift with every purchase.",
+     "zh": "促销；晋升；搭配：sales promotion 促销活动；promotion period 促销期"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "market. The product was designed for the overseas market.",
+     "zh": "市场；搭配：target market 目标市场；market share 市场份额"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "competitor. Our main competitor lowered its prices last month.",
+     "zh": "竞争对手；搭配：main competitor 主要竞争对手；competitor analysis 竞品分析"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consumer. Consumer demand for electric vehicles is growing.",
+     "zh": "消费者；搭配：consumer demand 消费者需求；consumer survey 消费者调查"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "survey. Customers were asked to complete a short survey.",
+     "zh": "调查；搭配：conduct a survey 进行调查；customer survey 客户调查"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "launch. The product launch is scheduled for next month.",
+     "zh": "发布；推出；搭配：product launch 产品发布；launch a product 推出产品"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "product. The new product sold out within a week.",
+     "zh": "产品；搭配：new product 新产品；product line 产品线"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "营销词核心是 campaign、brand、promotion。注意 promotion 既是促销也是晋升，看上下文判断，Part 5 词义题常考。advertisement 是广告本身，campaign 是整套宣传活动，两者不要混。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-07",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 7",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "sales. Sales increased after the price reduction.",
+     "zh": "销售；搭配：sales figures 销售数据；sales department 销售部"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "target. The team exceeded its sales target this quarter.",
+     "zh": "目标；搭配：sales target 销售目标；target audience 目标受众"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "strategy. The company changed its marketing strategy this year.",
+     "zh": "策略；搭配：marketing strategy 营销策略；business strategy 商业策略"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "brochure. Please pick up a brochure at the front desk.",
+     "zh": "宣传册；搭配：product brochure 产品手册；travel brochure 旅游手册"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "catalog. The new catalog lists over two hundred items.",
+     "zh": "目录；搭配：product catalog 产品目录；online catalog 在线目录"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "exhibition. The company will attend an exhibition in Chicago.",
+     "zh": "展览；搭配：trade exhibition 贸易展；exhibition hall 展厅"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "sponsorship. The festival received sponsorship from local businesses.",
+     "zh": "赞助；搭配：receive sponsorship 获得赞助；sponsorship deal 赞助协议"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "publicity. The event received a lot of publicity in local media.",
+     "zh": "宣传；曝光；搭配：receive publicity 获得曝光；publicity campaign 宣传活动"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "demand. Demand for the service continues to rise.",
+     "zh": "需求；搭配：high demand 高需求；meet demand 满足需求"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "trend. The latest trend is toward online shopping.",
+     "zh": "趋势；搭配：market trend 市场趋势；follow a trend 跟随趋势"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组营销词讲市场分析：competitor、consumer、demand、trend。Part 7 文章里看到这些词，通常对应主旨和推断题。survey 和 research 都与调查有关，前者偏问卷，后者偏研究分析。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-08",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 8",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "research. Market research shows strong interest among young buyers.",
+     "zh": "研究；搭配：market research 市场调研；conduct research 做研究"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "segment. The product appeals to a younger market segment.",
+     "zh": "细分市场；部分；搭配：market segment 细分市场；customer segment 客户群"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "conversion. The website improved its conversion rate after the redesign.",
+     "zh": "转化；搭配：conversion rate 转化率；customer conversion 客户转化"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "engagement. Social media engagement doubled during the campaign.",
+     "zh": "参与度；互动；搭配：customer engagement 客户参与；engagement rate 互动率"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "audience. The advertisement targets a younger audience.",
+     "zh": "受众；搭配：target audience 目标受众；audience feedback 受众反馈"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "customer. Customer satisfaction is our top priority.",
+     "zh": "客户；搭配：customer service 客户服务；regular customer 常客"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "complaint. We received a complaint about the late delivery.",
+     "zh": "投诉；搭配：file a complaint 投诉；handle a complaint 处理投诉"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "warranty. The product comes with a two-year warranty.",
+     "zh": "保修；搭配：under warranty 在保修期内；warranty period 保修期"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "support. Technical support is available twenty-four hours a day.",
+     "zh": "支持；搭配：technical support 技术支持；customer support 客户支持"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "satisfaction. Customer satisfaction scores improved this year.",
+     "zh": "满意度；搭配：customer satisfaction 客户满意度；satisfaction survey 满意度调查"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "前半组是营销进阶词 segment、conversion、engagement，后半组转入客服：customer、complaint、warranty 是投诉场景三核心。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-09",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 9",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "feedback. We welcome feedback from our customers.",
+     "zh": "反馈；搭配：customer feedback 客户反馈；provide feedback 提供反馈"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "inquiry. Please direct your inquiry to the sales department.",
+     "zh": "咨询；询问；搭配：make an inquiry 咨询；inquiry form 咨询表"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "request. Your request will be processed within three days.",
+     "zh": "请求；搭配：make a request 提出请求；request form 申请表"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "replacement. A replacement will be sent free of charge.",
+     "zh": "替换品；搭配：free replacement 免费更换；replacement part 替换零件"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "repair. The repair will take about one week.",
+     "zh": "维修；搭配：repair service 维修服务；repair cost 维修费"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "return. Returns are accepted within thirty days of purchase.",
+     "zh": "退货；返回；搭配：return policy 退货政策；return an item 退货"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "exchange. You may exchange the item for a different size.",
+     "zh": "更换；交换；搭配：exchange policy 换货政策；exchange rate 汇率"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "guarantee. The product is covered by a money-back guarantee.",
+     "zh": "保证；搭配：money-back guarantee 退款保证；quality guarantee 质量保证"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "policy. Please read our refund policy before ordering.",
+     "zh": "政策；保单；搭配：refund policy 退款政策；company policy 公司政策"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "representative. A customer service representative will contact you soon.",
+     "zh": "代表；客服人员；搭配：sales representative 销售代表；service representative 客服代表"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是客服处理词：replacement、repair、return、exchange 四个词容易混，分别是换新、维修、退货、换货。guarantee 与 warranty 都表示保障，前者范围更广，后者专指产品保修。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v3-10",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 财务物流营销客服 10",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assistance. If you need assistance, press the help button.",
+     "zh": "帮助；搭配：need assistance 需要帮助；technical assistance 技术援助"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "solution. We are working on a solution to the problem.",
+     "zh": "解决方案；搭配：find a solution 找到方案；solution provider 方案提供商"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "issue. The issue was resolved within an hour.",
+     "zh": "问题；搭配：resolve an issue 解决问题；technical issue 技术问题"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "resolution. The resolution of the complaint took two days.",
+     "zh": "解决；决议；搭配：complaint resolution 投诉处理；problem resolution 问题解决"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "appointment. Please make an appointment before visiting the office.",
+     "zh": "预约；搭配：make an appointment 预约；appointment schedule 预约安排"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "registration. Registration for the seminar closes on Friday.",
+     "zh": "注册；报名；搭配：registration fee 注册费；online registration 在线报名"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "membership. Membership includes access to all facilities.",
+     "zh": "会员资格；搭配：membership fee 会费；membership card 会员卡"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "loyalty. The loyalty program rewards frequent customers.",
+     "zh": "忠诚度；搭配：loyalty program 忠诚度计划；customer loyalty 客户忠诚度"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "hotline. Call our hotline for urgent assistance.",
+     "zh": "热线；搭配：customer hotline 客户热线；hotline number 热线号码"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "apology. The company issued an apology for the inconvenience.",
+     "zh": "道歉；搭配：issue an apology 发表道歉；letter of apology 道歉信"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "最后一组客服词做自测：遮住中文，只看英文例句说出词义和搭配。说不出的词标记下来，明天复习时优先再听一遍。membership、hotline 是会员通知高频词，先定位优惠条件。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-01",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 1",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "raise. The company will raise prices next month.",
+     "zh": "提高；及物动词，后面必须跟宾语，如 raise prices/salary"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "rise. Prices rose sharply last quarter.",
+     "zh": "上涨；不及物动词，事物自己升，rise-rose-risen"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "affect. The delay will affect our schedule.",
+     "zh": "影响；动词，affect the result"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "effect. The new policy had a positive effect.",
+     "zh": "效果、影响；名词，have an effect on"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "adopt. We adopted a new marketing strategy.",
+     "zh": "采用、收养；adopt a policy/strategy"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "adapt. Employees must adapt to the new system.",
+     "zh": "适应、改编；adapt to 后跟名词或动名词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "access. Staff have access to the database.",
+     "zh": "进入权、访问；have access to，access 也可作动词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "excess. Excess inventory ties up cash.",
+     "zh": "过量的、过剩；excess baggage 超重行李"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "economic. Economic growth slowed this year.",
+     "zh": "经济的（宏观）；economic growth/policy"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "economical. This car is economical to run.",
+     "zh": "节约的、省钱的；指不浪费，an economical choice"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "先分词性：raise 后跟宾语，rise 是自己升；affect 是动词，effect 是名词。economic 指宏观经济，economical 指省钱节约。做题先看空格需要什么词性，再选词，这是第一步。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-02",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 2",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "principal. The principal reason is cost.",
+     "zh": "主要的；形容词，也可指校长、本金"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "principle. Honesty is a basic business principle.",
+     "zh": "原则、原理；名词，on principle 原则上"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "stationary. The train remained stationary.",
+     "zh": "静止的；stationary vehicle 静止车辆"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "stationery. Order more stationery for the office.",
+     "zh": "文具；stationery store 文具店，e 结尾记 envelope 信封"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "later. I will call you later today.",
+     "zh": "稍后；late 的比较级，时间更晚"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "latter. Of the two options, I prefer the latter.",
+     "zh": "后者；the former 前者，the latter 后者"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "beside. Sit beside me during the meeting.",
+     "zh": "在……旁边；介词表位置"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "besides. Besides English, she speaks Japanese.",
+     "zh": "除……之外还；besides 还可作副词表而且"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "personal. This is my personal email address.",
+     "zh": "个人的；personal information 个人信息"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "personnel. The personnel department handles hiring.",
+     "zh": "人事、全体员工；personnel department 人事部"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "principal 是主要，principle 是原则。stationary 静止，stationery 文具。beside 在旁边表位置，besides 除此之外还。personal 个人的，personnel 人事部门。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-03",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 3",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assure. I assure you the goods will arrive.",
+     "zh": "向人保证；assure somebody of something"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "ensure. Please ensure the door is locked.",
+     "zh": "确保；ensure that 从句，保证事情发生"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "insure. We insure all shipments against damage.",
+     "zh": "投保；insure against 为防……投保"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "advice. Thank you for your advice.",
+     "zh": "建议；不可数名词，a piece of advice"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "advise. I advise you to apply early.",
+     "zh": "建议；动词，advise somebody to do"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "device. This device measures air quality.",
+     "zh": "设备、装置；名词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "devise. They devised a new payment system.",
+     "zh": "设计、想出；动词，devise a plan"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "site. The factory site is near the port.",
+     "zh": "地点、工地；construction site 建筑工地"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "cite. She cited recent sales data.",
+     "zh": "引用；cite an example/source"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "sight. The tower is a famous sight.",
+     "zh": "景象、视力；at first sight 乍一看"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "assure 对人保证，ensure 确保事情发生，insure 投保。advice 名词不可数，advise 动词。device 设备名词，devise 设计动词。site 地点、cite 引用、sight 景象靠语境分。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-04",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 4",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "loose. This screw is loose.",
+     "zh": "松的；形容词，loose clothing 宽松衣服"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "lose. We cannot lose this client.",
+     "zh": "失去、输；动词 lose-lost-lost"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "quiet. The library is quiet in the morning.",
+     "zh": "安静的；keep quiet 保持安静"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "quite. The report is quite detailed.",
+     "zh": "相当、完全；quite good 相当好"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "desert. The plant grows in the desert.",
+     "zh": "沙漠；名词重音在前，也可指抛弃"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "dessert. Ice cream is served for dessert.",
+     "zh": "甜点；双 s 记 sweet sweet"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "conscience. He has a clear conscience.",
+     "zh": "良心；guilty conscience 内疚"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "conscious. She is conscious of the risk.",
+     "zh": "意识到的；be conscious of 意识到"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "compliment. He paid her a compliment.",
+     "zh": "称赞；pay a compliment 恭维"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "complement. The wine complements the meal.",
+     "zh": "补充、使完美；complement each other 相辅相成"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "loose 松和 lose 失去差一个 o。quiet 安静，quite 相当。desert 沙漠一个 s，dessert 甜点双 s。compliment 称赞，complement 补充使完整，这对最爱考。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-05",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 5",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "success. The launch was a great success.",
+     "zh": "成功；名词，a success 一次成功的人或事"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "succeed. She succeeded in winning the contract.",
+     "zh": "成功；succeed in doing，succeed 也有继承义"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "successful. It was a successful campaign.",
+     "zh": "成功的；形容词，successful in/at"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "successfully. The project was completed successfully.",
+     "zh": "成功地；副词修饰动词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "decide. We decided to postpone the meeting.",
+     "zh": "决定；decide to do / decide on"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "decision. The decision was made yesterday.",
+     "zh": "决定；名词，make a decision"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "decisive. Decisive action is needed now.",
+     "zh": "果断的、决定性的；decisive factor 决定因素"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "decisively. The manager acted decisively.",
+     "zh": "果断地；副词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "responsible. She is responsible for sales.",
+     "zh": "负责的；be responsible for"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "responsibility. Safety is everyone's responsibility.",
+     "zh": "责任；名词，take responsibility for"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "success 词族按词性排：名词 success，动词 succeed，形容词 successful，副词 successfully。decide 词族同理。冠词后选名词，修饰名词选形容词，修饰动词选副词。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-06",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 6",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "compete. Small firms compete with large chains.",
+     "zh": "竞争；compete with/against, compete for"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "competition. Competition in this market is fierce.",
+     "zh": "竞争、比赛；名词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "competitive. Our prices are very competitive.",
+     "zh": "有竞争力的；competitive advantage"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "competitively. The product is competitively priced.",
+     "zh": "有竞争力地；competitively priced 定价有竞争力"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "competitor. Our main competitor lowered prices.",
+     "zh": "竞争对手；名词指人或公司"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "produce. The factory produces car parts.",
+     "zh": "生产；动词，重音在后"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "product. This product sells well overseas.",
+     "zh": "产品；名词，new product"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "production. Production increased by ten percent.",
+     "zh": "生产、产量；mass production 大规模生产"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "productive. It was a productive meeting.",
+     "zh": "高效的、多产的；productive discussion"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "productivity. Automation improved productivity.",
+     "zh": "生产率；名词"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "compete 和 produce 词族是词性题常客。competitive 修饰名词，competitively 修饰 priced。product 产品，production 生产，productivity 生产率，三者不要混。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-07",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 7",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "employ. The firm employs two hundred people.",
+     "zh": "雇用、使用；employ somebody as"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "employee. Each employee receives training.",
+     "zh": "员工；被雇用者，-ee 结尾"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "employer. Her employer offers health insurance.",
+     "zh": "雇主；雇用者，-er 结尾"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "employment. Employment rose in the service sector.",
+     "zh": "就业、雇用；employment agency 职业介绍所"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "unemployed. He has been unemployed for months.",
+     "zh": "失业的；形容词，the unemployed 失业者"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "apply. You can apply online for the job.",
+     "zh": "申请、应用；apply for 申请，apply to 适用于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "applicant. Each applicant must submit a resume.",
+     "zh": "申请人；名词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "application. Send your application by Friday.",
+     "zh": "申请、应用；application form 申请表"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "applicable. This rule is applicable to all staff.",
+     "zh": "适用的；be applicable to"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "applied. Applied science focuses on practical use.",
+     "zh": "应用的；applied linguistics 应用语言学"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "employ 词族 employee 员工、employer 雇主，ee 是被动一方。apply for 申请，apply to 适用于。applicant 申请人，application 申请，applicable 适用的。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-08",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 8",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "manage. She manages a team of ten.",
+     "zh": "管理、设法做到；manage to do 设法做成"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "management. Management approved the budget.",
+     "zh": "管理层、管理；senior management 高层"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "manager. Ask your manager for approval.",
+     "zh": "经理；名词指人"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "manageable. The workload is manageable.",
+     "zh": "可应付的；manageable size 可控规模"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "managerial. He has strong managerial skills.",
+     "zh": "管理上的；managerial position 管理岗位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "create. The policy will create new jobs.",
+     "zh": "创造、创建；create an account"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "creation. Job creation is a priority.",
+     "zh": "创造；名词，job creation 创造就业"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "creative. We need a creative solution.",
+     "zh": "有创意的；creative thinking"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "creatively. Think creatively about the problem.",
+     "zh": "创造性地；副词"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "creator. She is the creator of the program.",
+     "zh": "创造者；名词指人"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "manage 词族 manageable 可应付的，managerial 管理岗位的。create 词族 creation 名词，creative 修饰名词，creatively 修饰动词。先判断缺什么词性再下手。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-09",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 9",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "develop. We are developing a new app.",
+     "zh": "开发、发展；develop skills 培养技能"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "development. The area saw rapid development.",
+     "zh": "发展、开发；business development 业务拓展"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "developer. The developer fixed the bug.",
+     "zh": "开发者；software developer 软件工程师"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "developed. Japan is a developed country.",
+     "zh": "发达的；developed country 发达国家"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "developing. Sales are growing in developing markets.",
+     "zh": "发展中的；developing country 发展中国家"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consider. Please consider our proposal.",
+     "zh": "考虑、认为；consider doing 考虑做某事"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consideration. The plan is under consideration.",
+     "zh": "考虑；take into consideration 考虑到"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "considerable. We saved a considerable amount.",
+     "zh": "相当大的；considerable progress 显著进展"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "considerate. He is considerate of his colleagues.",
+     "zh": "体贴的；be considerate of 体谅"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "considerably. Costs have fallen considerably.",
+     "zh": "相当地、大幅；副词修饰动词或形容词"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "develop 词族 developed 发达的，developing 发展中的。consider 词族 considerable 相当大的，considerate 体贴人的。considerably 是副词，常修饰动词。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v4-10",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 易混词与词性家族 10",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "finance. The bank will finance the project.",
+     "zh": "提供资金；动词，finance a purchase"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "financial. We need financial advice.",
+     "zh": "财务的、金融的；financial report 财务报告"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "financially. The firm is financially stable.",
+     "zh": "财务上；financially independent 经济独立"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "financing. Financing was arranged through a loan.",
+     "zh": "融资；名词，arrange financing"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "financier. A local financier backed the startup.",
+     "zh": "金融家、投资人；名词指人"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expand. The company plans to expand overseas.",
+     "zh": "扩张、扩大；expand into new markets"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expansion. Overseas expansion requires capital.",
+     "zh": "扩张；名词，business expansion"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expanded. The expanded office seats fifty people.",
+     "zh": "扩大的；expanded version 扩充版"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expanding. Demand is expanding rapidly.",
+     "zh": "不断扩大的；expanding market"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "expansive. He has expansive knowledge of history.",
+     "zh": "广阔的、广泛的；expansive view 开阔视野"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "finance 词族 financial 修饰名词，financially 修饰形容词。expand 词族 expansion 扩张名词，expanding 正在扩大的，expansive 广阔广泛。词族题先看词性排除一半。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-01",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 1",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "purchase. Please purchase your tickets online in advance.",
+     "zh": "购买；同义替换：purchase = buy"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "approximately. The meeting will last approximately two hours.",
+     "zh": "大约；同义替换：approximately = about"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "require. This position requires three years of experience.",
+     "zh": "需要；要求；同义替换：require = need"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "inform. Please inform us of any changes to your schedule.",
+     "zh": "通知；告知；同义替换：inform = tell"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "regarding. I have a question regarding my reservation.",
+     "zh": "关于；同义替换：regarding = about"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "prior to. Please arrive prior to the start of the seminar.",
+     "zh": "在……之前；同义替换：prior to = before"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in charge of. Ms. Lee is in charge of the marketing team.",
+     "zh": "负责；同义替换：in charge of = responsible for"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "due to. The flight was delayed due to bad weather.",
+     "zh": "由于；同义替换：due to = because of"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "assist. Our staff will assist you with your luggage.",
+     "zh": "帮助；同义替换：assist = help"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "receive. You will receive a confirmation email shortly.",
+     "zh": "收到；同义替换：receive = get"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是阅读同义替换的核心：原文用正式词，题干和选项常换成简单词。做题时不要找原词，要找意思相同的表达。purchase对应buy，require对应need，prior to对应before，先把这十对记牢，定位速度会明显提升。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-02",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 2",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "complete. Please complete the form before Friday.",
+     "zh": "完成；同义替换：complete = finish"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "sufficient. We have sufficient time to review the report.",
+     "zh": "足够的；同义替换：sufficient = enough"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "additional. An additional fee applies for late registration.",
+     "zh": "额外的；同义替换：additional = extra"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "select. Please select one of the following options.",
+     "zh": "选择；同义替换：select = choose"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "request. Guests may request extra towels at the front desk.",
+     "zh": "请求；要求；同义替换：request = ask for"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "provide. The hotel provides free parking for guests.",
+     "zh": "提供；同义替换：provide = give"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "attend. All managers must attend the training session.",
+     "zh": "参加；出席；同义替换：attend = go to"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "depart. The train will depart from platform three.",
+     "zh": "出发；离开；同义替换：depart = leave"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "arrive at. We should arrive at the airport by noon.",
+     "zh": "到达；同义替换：arrive at = reach"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "postpone. They decided to postpone the launch until May.",
+     "zh": "推迟；同义替换：postpone = delay"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组多是动作和数量词。sufficient就是enough，additional就是extra，postpone就是delay。听力和阅读都爱换词不换意，听到正式说法时，脑子里立刻翻成简单词，再去选项里找，干扰项往往是原词复现但意思不对。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-03",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 3",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "submit. Please submit your application by June first.",
+     "zh": "提交；同义替换：submit = send in"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "confirm. Call us to confirm your appointment.",
+     "zh": "确认；核实；同义替换：confirm = check"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "available. The meeting room is available after three.",
+     "zh": "可用的；有空的；同义替换：available = ready to use"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "schedule. We need to schedule a follow-up meeting.",
+     "zh": "安排；排期；同义替换：schedule = plan"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "deadline. The deadline for submissions is next Monday.",
+     "zh": "截止日期；同义替换：deadline = due date"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "approve. The board approved the new budget.",
+     "zh": "批准；同意；同义替换：approve = agree to"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "cancel. The outdoor event was canceled because of rain.",
+     "zh": "取消；同义替换：cancel = call off"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "increase. Sales increased by ten percent last quarter.",
+     "zh": "增加；上升；同义替换：increase = go up"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "decrease. Costs decreased after the system upgrade.",
+     "zh": "减少；下降；同义替换：decrease = go down"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "maintain. Please maintain a safe distance from the machine.",
+     "zh": "保持；维护；同义替换：maintain = keep"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是办公场景高频词。submit是send in，deadline是due date，approve是agree to。注意increase和decrease方向相反，题目常把上升说成下降来设陷阱。记词要连方向和搭配一起记。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-04",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 4",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "ensure. Ensure that all doors are locked before leaving.",
+     "zh": "确保；同义替换：ensure = make sure"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "avoid. Avoid parking in front of the entrance.",
+     "zh": "避免；同义替换：avoid = stay away from"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consider. We are considering a new office location.",
+     "zh": "考虑；同义替换：consider = think about"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "suggest. I suggest booking a table in advance.",
+     "zh": "建议；同义替换：suggest = recommend"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "mention. Did she mention the new policy in the meeting?",
+     "zh": "提及；同义替换：mention = say"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "notice. I noticed an error in the invoice.",
+     "zh": "注意到；同义替换：notice = see"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "explain. Please explain the procedure to new employees.",
+     "zh": "解释；同义替换：explain = make clear"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "prepare. We need to prepare for the client visit.",
+     "zh": "准备；同义替换：prepare = get ready"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "repair. A technician will repair the printer tomorrow.",
+     "zh": "修理；同义替换：repair = fix"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "replace. Please replace the old batteries with new ones.",
+     "zh": "更换；替换；同义替换：replace = change"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是动词替换。ensure等于make sure，avoid是stay away from，repair就是fix。Part7里作者换动词是常态，题干问做了什么时，答案选项往往不用原文动词。平时读句子时主动把动词换成简单说法练一遍。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-05",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 5",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "complimentary. Guests receive a complimentary breakfast.",
+     "zh": "免费的；同义替换：complimentary = free"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "mandatory. Safety training is mandatory for all staff.",
+     "zh": "强制的；必需的；同义替换：mandatory = required"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "eligible. Only full-time employees are eligible for the bonus.",
+     "zh": "有资格的；同义替换：eligible = qualified"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "vacant. There are two vacant seats near the window.",
+     "zh": "空着的；同义替换：vacant = empty"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "occupied. The conference room is occupied until noon.",
+     "zh": "被占用的；同义替换：occupied = in use"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "convenient. Online payment is convenient for customers.",
+     "zh": "方便的；同义替换：convenient = easy"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "frequently. She frequently travels for business.",
+     "zh": "经常；同义替换：frequently = often"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "recently. The company recently opened a new branch.",
+     "zh": "最近；同义替换：recently = lately"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "immediately. Please contact us immediately if problems occur.",
+     "zh": "立即；同义替换：immediately = right away"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "currently. The store is currently closed for renovation.",
+     "zh": "目前；现在；同义替换：currently = now"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是形容词和副词替换，阅读里最容易被忽略。complimentary是free，mandatory是required，currently是now。看到生词别慌，先看它修饰什么，再用上下文猜意思，很多题靠这一步就能排除两个选项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-06",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 6",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "however. The plan is good. However, it may cost too much.",
+     "zh": "然而；听力信号：转折，后面常是真实态度或答案所在"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "nevertheless. It was raining. Nevertheless, the event continued.",
+     "zh": "尽管如此；听力信号：转折，预示事情仍会发生"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "although. Although the hotel was expensive, we stayed there.",
+     "zh": "虽然；听力信号：让步，主句信息更重要"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "despite. Despite the delay, we arrived on time.",
+     "zh": "尽管；听力信号：让步，后面是障碍，主句是结果"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "instead. The room was full, so we met online instead.",
+     "zh": "代替；反而；听力信号：替代方案出现，常考下一步做什么"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "on the other hand. The job pays well. On the other hand, it requires travel.",
+     "zh": "另一方面；听力信号：对比两面，题目常问优缺点"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in contrast. Sales rose in Asia. In contrast, they fell in Europe.",
+     "zh": "相比之下；听力信号：强烈对比，注意主语别混淆"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "yet. The task is simple, yet it takes a long time.",
+     "zh": "然而；听力信号：轻转折，后半句是重点"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "actually. I thought it was closed, but actually it is open.",
+     "zh": "实际上；听力信号：纠正前面的误解，后面是事实"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in fact. The project is going well. In fact, we finished early.",
+     "zh": "事实上；听力信号：强调补充，常给出关键细节"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "信号词第一组是转折。however、although、despite一出现，后面的信息通常比前面重要，正确答案也多藏在转折之后。听力里听到转折词要立刻集中，前面说的可能是铺垫甚至误导，真正的决定和态度在后面。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-07",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 7",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "therefore. The road is closed. Therefore, take another route.",
+     "zh": "因此；听力信号：结果或决定，紧跟行动要求"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "as a result. Demand increased. As a result, prices went up.",
+     "zh": "结果；听力信号：因果结果，考原因题的反向定位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "consequently. He missed the train. Consequently, he was late.",
+     "zh": "因此；听力信号：正式的结果信号"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "because. We stayed inside because it was snowing.",
+     "zh": "因为；听力信号：原因直接出现，why题定位点"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "since. Since the office is closed, work from home today.",
+     "zh": "由于；听力信号：句首since多表原因而非时间"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "so. The printer is broken, so use the one upstairs.",
+     "zh": "所以；听力信号：口语结果，后面常是解决办法"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "thus. Costs were reduced, thus increasing profits.",
+     "zh": "从而；听力信号：结果，书面和广播中常见"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "for this reason. The hall is small. For this reason, tickets are limited.",
+     "zh": "因此；听力信号：原因回指，结果在后面"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in order to. Arrive early in order to get a good seat.",
+     "zh": "为了；听力信号：目的信号，考目的题定位点"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "thanks to. Thanks to your help, we finished on time.",
+     "zh": "多亏；由于；听力信号：正面原因，注意语气是感谢"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是因果信号。therefore和as a result后面是结果或决定，because和since后面是原因。题目问为什么，就往原因信号后面找；问接下来做什么，就盯结果信号后面的行动。因果方向别弄反，这是常见陷阱。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-08",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 8",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "first of all. First of all, let me introduce our speaker.",
+     "zh": "首先；听力信号：流程开始，预示后面还有步骤"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "then. Check in first, then go to gate twelve.",
+     "zh": "然后；听力信号：顺序信号，考先后次序"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "next. Next, we will hear from the sales manager.",
+     "zh": "接下来；听力信号：议程推进，预示新话题"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "after that. Finish the form. After that, submit it online.",
+     "zh": "之后；听力信号：顺序，动作先后别颠倒"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "meanwhile. I will book the room. Meanwhile, please call the client.",
+     "zh": "同时；听力信号：两事并行，常考谁做什么"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "at the same time. She manages sales and, at the same time, trains staff.",
+     "zh": "同时；听力信号：并行职责或同时发生"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "finally. Finally, please sign the document.",
+     "zh": "最后；听力信号：流程结尾，最后一步常被考"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "eventually. After many delays, the flight eventually departed.",
+     "zh": "最终；听力信号：经历过程后的结果"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "beforehand. Please register beforehand to save time.",
+     "zh": "事先；听力信号：提前动作，考要求和期限"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "afterwards. We had lunch and went shopping afterwards.",
+     "zh": "之后；听力信号：事后动作，顺序题定位"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是顺序信号。first、then、next、finally把流程串起来，题目常问先做什么、最后做什么。meanwhile表示两件事同时进行，要分清谁负责哪件。听到顺序词就在脑子里排队，后面信息按序对号入座。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-09",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 9",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in addition. In addition, the job offers free parking.",
+     "zh": "此外；听力信号：追加信息，常是第二项福利或要求"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "also. The hotel also has a fitness center.",
+     "zh": "也；听力信号：补充细节，NOT题要核对"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "besides. Besides English, she speaks French.",
+     "zh": "除……之外还；听力信号：追加能力或物品"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "furthermore. The software is fast. Furthermore, it is easy to use.",
+     "zh": "而且；听力信号：正式追加优点"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "for instance. Some cities, for instance Tokyo, have high rents.",
+     "zh": "例如；听力信号：举例，例子本身通常不是答案主干"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "for example. For example, you can pay by credit card.",
+     "zh": "例如；听力信号：举例，帮助理解前面的概括"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "such as. Bring documents such as your passport.",
+     "zh": "例如；听力信号：列举，考物品清单"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "including. The price includes tax, including service fees.",
+     "zh": "包括；听力信号：包含关系，注意是否另收费"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "especially. I like the design, especially the bright colors.",
+     "zh": "尤其；听力信号：突出重点，常考最喜欢或最重要"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in particular. We need help in particular with marketing.",
+     "zh": "特别；听力信号：聚焦某一项，答案常在此"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是追加和举例。in addition后面是第二项信息，福利、要求、优点都爱藏在这里。for example后面的例子只是帮助理解，答案主干在例子前面的概括句。especially和in particular则直接指向重点。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v5-10",
+   "day": 11,
+   "part": 0,
+   "title": "词汇 · 同义替换与信号词 10",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "otherwise. Hurry up; otherwise, we will miss the train.",
+     "zh": "否则；听力信号：警告后果，考不做会怎样"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "unless. Unless it rains, the picnic will be held outside.",
+     "zh": "除非；听力信号：条件例外，注意肯定否定反转"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in case. Take an umbrella in case it rains.",
+     "zh": "以防；听力信号：预防措施，考目的"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "as long as. You can borrow it as long as you return it tomorrow.",
+     "zh": "只要；听力信号：条件限制，后面是要求"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "provided that. The discount applies provided that you pay in cash.",
+     "zh": "假如；条件是；听力信号：正式条件，优惠适用条件常考"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in other words. He resigned. In other words, he quit his job.",
+     "zh": "换句话说；听力信号：同义重述，答案常换说法出现"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "that is. The fee is waived, that is, you do not have to pay.",
+     "zh": "也就是说；听力信号：解释说明，帮助确认意思"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "overall. Overall, customers were satisfied with the service.",
+     "zh": "总的来说；听力信号：总结评价，主旨题定位"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "in summary. In summary, sales grew in every region.",
+     "zh": "总之；听力信号：总结信号，前面细节归纳成结论"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "by the way. By the way, the meeting room has changed.",
+     "zh": "顺便说一下；听力信号：话题插入，常藏关键变更信息"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "最后一组是条件和总结。otherwise预示不做的后果，unless表示除非，条件一变答案就反转，要听清肯定否定。in other words后面是同义重述，overall和in summary是主旨句。by the way常藏变更通知。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-01",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 1（目的与时间）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We hired extra staff in order to finish the project on time.",
+     "zh": "我们增聘了员工，以便按时完成项目。；句型点：in order to + 动词原形：为了"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please save the file so that others can access it later.",
+     "zh": "请保存文件，以便其他人之后能访问。；句型点：so that + 从句：以便"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Call me as soon as you arrive at the airport.",
+     "zh": "你一到机场就给我打电话。；句型点：as soon as：一……就……"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Applications must be submitted no later than Friday.",
+     "zh": "申请必须在周五之前提交。；句型点：no later than：不迟于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please book the meeting room in advance.",
+     "zh": "请提前预订会议室。；句型点：in advance：提前"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "By the time the manager returned, the report was ready.",
+     "zh": "经理回来时，报告已经准备好了。；句型点：by the time：到……时"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The office will remain closed until Monday.",
+     "zh": "办公室将关闭到周一。；句型点：until：直到"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "While you are away, I will handle your calls.",
+     "zh": "你不在时，我来处理你的电话。；句型点：while：在……期间"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Check the figures before you send the invoice.",
+     "zh": "发送发票前先核对数字。；句型点：before：在……之前"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "After the meeting, we will tour the new factory.",
+     "zh": "会议后我们将参观新工厂。；句型点：after：在……之后"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是目的和时间句型。in order to 后面接动词原形，so that 后面接完整从句；as soon as 表示一发生就立刻做，no later than 是截止日期的正式说法。听力和阅读里看到这些词，先判断动作的先后和目的。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-02",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 2（义务与可能性）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Employees are supposed to wear ID badges at all times.",
+     "zh": "员工应随时佩戴身份证件。；句型点：be supposed to：应该、理应"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Sales are likely to increase next quarter.",
+     "zh": "下季度销售额很可能增长。；句型点：be likely to：很可能"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Visitors are required to sign in at the front desk.",
+     "zh": "访客必须在前台登记。；句型点：be required to：被要求"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Staff are allowed to work from home on Fridays.",
+     "zh": "员工周五可以在家办公。；句型点：be allowed to：被允许"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "You have to submit the form by noon.",
+     "zh": "你必须在中午前提交表格。；句型点：have to：必须"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We need to replace the old printer soon.",
+     "zh": "我们需要尽快更换旧打印机。；句型点：need to：需要"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Passengers should keep their tickets until the end of the trip.",
+     "zh": "乘客应保留车票到旅程结束。；句型点：should：应该"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "All drivers must obey the speed limit.",
+     "zh": "所有司机必须遵守限速。；句型点：must：必须"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The new system is able to process orders faster.",
+     "zh": "新系统能够更快处理订单。；句型点：be able to：能够"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "She is willing to work overtime this weekend.",
+     "zh": "她愿意本周末加班。；句型点：be willing to：愿意"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组讲义务和可能性。be supposed to 是按规定应该，be required to 更强制，be allowed to 是允许。be likely to 表示很可能，阅读推断题常用。注意这些短语后面都接动词原形。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-03",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 3（礼貌表达）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I would like to schedule a meeting for Tuesday.",
+     "zh": "我想把会议安排在周二。；句型点：would like to：想要（礼貌）"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We look forward to seeing you at the conference.",
+     "zh": "我们期待在会议上见到您。；句型点：look forward to doing：期待做某事"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Could you send me the updated price list?",
+     "zh": "您能把最新价目表发给我吗？；句型点：Could you...?：礼貌请求"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please make sure the door is locked.",
+     "zh": "请确保门已锁好。；句型点：make sure：确保"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Feel free to contact us if you need help.",
+     "zh": "如需帮助，请随时联系我们。；句型点：feel free to：请随意"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Do not hesitate to ask questions during the training.",
+     "zh": "培训中有问题请尽管问。；句型点：do not hesitate to：请尽管"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We would be glad to arrange a tour for you.",
+     "zh": "我们很乐意为您安排参观。；句型点：be glad to：乐意"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We appreciate your patience during the renovation.",
+     "zh": "感谢您在装修期间的耐心。；句型点：appreciate：感谢、感激"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Thank you for attending today's workshop.",
+     "zh": "感谢您参加今天的研讨会。；句型点：thank you for doing：感谢做某事"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please let us know if your plans change.",
+     "zh": "如果您的计划有变，请告知我们。；句型点：let us know：请告知我们"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是商务礼貌句型。look forward to 后面接动名词，这是最常考的陷阱；thank you for 后面也接动名词。would like to 比 want 更礼貌，邮件和听力请求题里到处都是。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-04",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 4（参与与负责）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "More than fifty employees took part in the workshop.",
+     "zh": "五十多名员工参加了研讨会。；句型点：take part in：参加"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Ms. Lee is in charge of the marketing department.",
+     "zh": "李女士负责市场部。；句型点：be in charge of：负责"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The team is responsible for quality control.",
+     "zh": "该团队负责质量控制。；句型点：be responsible for：对……负责"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I am speaking on behalf of the entire department.",
+     "zh": "我代表整个部门发言。；句型点：on behalf of：代表"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Engineers are working on a new design.",
+     "zh": "工程师们正在做新设计。；句型点：work on：从事、致力于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Customer service deals with complaints every day.",
+     "zh": "客服每天处理投诉。；句型点：deal with：处理"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "She can handle several tasks at the same time.",
+     "zh": "她能同时处理多项任务。；句型点：handle：处理、应对"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please take care of the guests while I am out.",
+     "zh": "我外出时请照顾好客人。；句型点：take care of：照顾、处理"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Your ideas will contribute to the project's success.",
+     "zh": "你的想法将有助于项目成功。；句型点：contribute to：有助于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "All managers are expected to participate in the survey.",
+     "zh": "所有经理都应参加这项调查。；句型点：participate in：参加（正式）"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组讲参与和负责。take part in 和 participate in 都表示参加，后者更正式。be in charge of 是主管负责，on behalf of 是代表某人或组织，会议开场白常用。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-05",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 5（数量与比较）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The position requires at least three years of experience.",
+     "zh": "该职位要求至少三年经验。；句型点：at least：至少"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The hall can hold up to two hundred people.",
+     "zh": "大厅最多可容纳两百人。；句型点：up to：多达、至多"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The package includes breakfast as well as dinner.",
+     "zh": "套餐包括早餐和晚餐。；句型点：as well as：以及、和"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We took the train instead of driving.",
+     "zh": "我们坐火车而不是开车。；句型点：instead of：代替、而不是"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I would rather stay late than miss the deadline.",
+     "zh": "我宁愿加班也不愿错过截止日期。；句型点：rather than：宁愿……也不"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "This year's sales are higher than last year's.",
+     "zh": "今年的销售额比去年高。；句型点：higher than：比……高"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The new model uses less energy than the old one.",
+     "zh": "新型号比旧型号更省电。；句型点：less...than：比……少"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "As many as one hundred people applied for the job.",
+     "zh": "多达一百人申请了这份工作。；句型点：as many as：多达"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "A total of thirty employees attended the seminar.",
+     "zh": "共有三十名员工参加了研讨会。；句型点：a total of：总共"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "In addition to salary, the job offers free parking.",
+     "zh": "除工资外，这份工作还提供免费停车。；句型点：in addition to：除……之外还"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是数量和比较。at least 是至少，up to 是至多，两者方向相反别弄混。instead of 后面接名词或动名词，rather than 接动词原形。as well as 连接并列成分，谓语跟前面的主语一致。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-06",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 6（原因与转折）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Thanks to the new software, orders are processed faster.",
+     "zh": "多亏新软件，订单处理更快了。；句型点：thanks to：多亏、由于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "According to the report, profits rose in June.",
+     "zh": "根据报告，六月利润上升了。；句型点：according to：根据"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The flight was delayed due to heavy snow.",
+     "zh": "航班因大雪延误。；句型点：due to：由于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The event was canceled because of the storm.",
+     "zh": "活动因暴风雨取消。；句型点：because of：因为"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "As a result, the company hired more staff.",
+     "zh": "因此，公司增聘了员工。；句型点：as a result：因此、结果"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The road was icy; therefore, drivers slowed down.",
+     "zh": "路面结冰，因此司机们减速了。；句型点：therefore：因此"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The hotel is expensive; however, its location is excellent.",
+     "zh": "酒店很贵，然而位置极佳。；句型点：however：然而"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Although it was raining, the tour continued.",
+     "zh": "尽管下雨，参观仍继续。；句型点：although：尽管"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Despite the high price, the product sold well.",
+     "zh": "尽管价格高，产品仍卖得很好。；句型点：despite：尽管（接名词）"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Take an umbrella in case it rains.",
+     "zh": "带把伞，以防下雨。；句型点：in case：以防、万一"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组讲原因和转折。due to 和 because of 后面接名词，because 后面接从句。although 接从句，despite 接名词，这是 Part 5 的经典对比。in case 表示以防万一，后面接现在时。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-07",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 7（商务操作）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The meeting is scheduled for three o'clock.",
+     "zh": "会议定于三点举行。；句型点：be scheduled for：定于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We had to postpone the launch until September.",
+     "zh": "我们不得不把发布推迟到九月。；句型点：postpone...until：推迟到"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please submit your expense report by Friday.",
+     "zh": "请在周五前提交费用报告。；句型点：submit：提交"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The budget was approved by the board.",
+     "zh": "预算已获董事会批准。；句型点：be approved by：被批准"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please confirm your reservation by email.",
+     "zh": "请通过邮件确认您的预订。；句型点：confirm：确认"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We will arrange transportation for the guests.",
+     "zh": "我们将为客人安排交通。；句型点：arrange：安排"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The hotel provides free Wi-Fi in every room.",
+     "zh": "酒店每个房间都提供免费无线网络。；句型点：provide：提供"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The store offers a discount to members.",
+     "zh": "该店为会员提供折扣。；句型点：offer：提供、给予"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The price includes tax and delivery.",
+     "zh": "价格包含税费和配送费。；句型点：include：包括"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "This job requires attention to detail.",
+     "zh": "这份工作要求注重细节。；句型点：require：要求、需要"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是商务高频动词句型。be scheduled for 表示定于某时，postpone 后面接动名词。submit、confirm、arrange、provide 都是邮件和通知里的核心动词，看到它们就能猜出文章类型。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-08",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 8（邮件与通知）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I am writing to inquire about the vacant position.",
+     "zh": "我写信是想咨询空缺职位。；句型点：I am writing to：我写信是为了"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Attached please find the invoice for June.",
+     "zh": "附件是六月的发票，请查收。；句型点：attached please find：附件请查收"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "This email is regarding your recent order.",
+     "zh": "这封邮件是关于您最近的订单。；句型点：regarding：关于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "In response to your request, we have updated the schedule.",
+     "zh": "根据您的要求，我们已更新日程。；句型点：in response to：回应"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "With reference to your letter, we agree to the terms.",
+     "zh": "关于您的来信，我们同意这些条款。；句型点：with reference to：关于、参照"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please note that the office will close early on Friday.",
+     "zh": "请注意，办公室周五提前关闭。；句型点：please note that：请注意"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We regret to inform you that the event is canceled.",
+     "zh": "很遗憾通知您，活动已取消。；句型点：regret to inform：遗憾地通知"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We are pleased to announce the opening of our new branch.",
+     "zh": "我们很高兴宣布新分店开业。；句型点：be pleased to announce：高兴地宣布"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "If you have any questions, please contact our office.",
+     "zh": "如有任何问题，请联系我们办公室。；句型点：if you have any questions：如有问题"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "You may visit our showroom at your convenience.",
+     "zh": "您可以方便时参观我们的展厅。；句型点：at your convenience：在您方便时"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是邮件通知套话。regarding 表示关于，in response to 是回应对方。regret to inform 是坏消息的固定开头，pleased to announce 是好消息，看到就能判断文章目的。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-09",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 9（出行与场所）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Guests can check in after two o'clock.",
+     "zh": "客人两点后可以办理入住。；句型点：check in：办理入住/登记"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please check out before eleven in the morning.",
+     "zh": "请在上午十一点前退房。；句型点：check out：退房、结账"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I would like to make a reservation for two nights.",
+     "zh": "我想预订两晚。；句型点：make a reservation：预订"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The museum is located near the central station.",
+     "zh": "博物馆位于中央车站附近。；句型点：be located：位于"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Breakfast is complimentary for all guests.",
+     "zh": "所有客人均享免费早餐。；句型点：complimentary：免费赠送的"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Repairs are free of charge during the warranty period.",
+     "zh": "保修期内维修免费。；句型点：free of charge：免费"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The elevator is out of order today.",
+     "zh": "电梯今天故障停用。；句型点：out of order：故障、不能用"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The road is under construction this month.",
+     "zh": "这条路本月正在施工。；句型点：under construction：施工中"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The new bus route is now in service.",
+     "zh": "新公交线路现已投入使用。；句型点：in service：投入使用"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The train arrived on schedule despite the rain.",
+     "zh": "尽管下雨，火车仍准时到达。；句型点：on schedule：准时、按计划"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是出行场所表达。complimentary 和 free of charge 都表示免费，Part 7 广告题常考同义替换。out of order 是设备故障，under construction 是施工中，广播通知里经常出现。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "v6-10",
+   "day": 11,
+   "part": 0,
+   "title": "句型 · 常用句子与短语 10（职场短语动词）",
+   "options": [],
+   "answer": "",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Keep in mind that the deadline is approaching.",
+     "zh": "记住截止日期快到了。；句型点：keep in mind：记住、牢记"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We must take the cost into account.",
+     "zh": "我们必须考虑成本。；句型点：take into account：考虑"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "She came up with a great idea for the campaign.",
+     "zh": "她为活动想出了一个好主意。；句型点：come up with：想出"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The team carried out the plan successfully.",
+     "zh": "团队成功执行了计划。；句型点：carry out：执行、实施"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "We need to set up a meeting with the client.",
+     "zh": "我们需要与客户安排一次会议。；句型点：set up：安排、建立"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please follow up with the supplier tomorrow.",
+     "zh": "请明天跟进供应商那边。；句型点：follow up：跟进"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "He turned down the job offer in another city.",
+     "zh": "他拒绝了另一座城市的工作邀约。；句型点：turn down：拒绝"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Do not put off the repair any longer.",
+     "zh": "不要再推迟维修了。；句型点：put off：推迟"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The printer has run out of paper.",
+     "zh": "打印机没纸了。；句型点：run out of：用完"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please get in touch with me when you arrive.",
+     "zh": "你到达后请与我联系。；句型点：get in touch with：与……联系"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "这一组是职场短语动词。put off 等于 postpone，turn down 是拒绝，come up with 是想出主意。短语动词在 Part 3 对话和 Part 7 邮件里都很常见，整块记住比逐词翻译快得多。",
+     "zh": ""
+    }
+   ]
+  }
+ ]
+}
