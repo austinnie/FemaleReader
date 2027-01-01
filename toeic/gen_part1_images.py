@@ -6,12 +6,15 @@ gen_part1_images.py — 批量生成 Part 1 看图照片（复用 ArtForge 的 A
 设计原则（按真实 TOEIC Part 1 出题逻辑）：
 - 主动作 = 正确选项那一句，人物动作占画面中心、清晰可辨
 - 干扰选项提到的物品可以出现在背景里，但人物没有在做那个动作（陷阱成立）
+- scene_zh 是完整的场景描述，比 options 更精确，必须写进 prompt
 - 写实照片、无文字无水印、背景简单、自然光
 
 用法（在 toeic 目录）:
-  python gen_part1_images.py              # 生成全部缺失的图（9天54张+题库）
-  python gen_part1_images.py --day 1      # 只生成 Day1 的 6 张先验证
-  python gen_part1_images.py --force      # 已有的也重生成
+  python gen_part1_images.py                  # 生成全部缺失的图
+  python gen_part1_images.py --day 1          # 只生成 Day1
+  python gen_part1_images.py --pack bank      # 只生成 pack_bank.json
+  python gen_part1_images.py --pack hard1 --pack hard3  # 可多次指定
+  python gen_part1_images.py --force          # 已有的也重生成
 图片存 toeic/images/{题id}.jpg，播放器自动显示；已生成的跳过，可中断续跑。
 """
 from __future__ import annotations
@@ -40,10 +43,19 @@ def load_env() -> None:
         os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
 
-def part1_items(day: int | None) -> list[dict]:
+def part1_items(day: int | None, packs: list[str] | None) -> list[dict]:
     items = []
-    for pack in sorted(APP_DIR.glob("pack_*.json")):
-        data = json.loads(pack.read_text(encoding="utf-8"))
+    pack_files = sorted(APP_DIR.glob("pack_*.json"))
+    if packs:
+        # --pack bank 匹配 pack_bank.json；也允许直接写文件名
+        wanted = {p if p.endswith(".json") else f"pack_{p}.json" for p in packs}
+        pack_files = [p for p in pack_files if p.name in wanted]
+    for pack in pack_files:
+        try:
+            data = json.loads(pack.read_text(encoding="utf-8"))
+        except Exception as e:
+            print(f"[warn] 跳过损坏题包 {pack.name}: {e}")
+            continue
         for it in data.get("items", []):
             if it.get("part") == 1 and (day is None or it.get("day") == day):
                 items.append(it)
@@ -59,23 +71,33 @@ def build_prompt(it: dict) -> str:
             correct = text.strip()
         else:
             distractors.append(text.strip())
-    return (
-        "Photorealistic candid photo for an English listening test. "
-        f"Main action, clearly visible in the center: {correct} "
+    scene = (it.get("scene_zh") or "").strip()
+    parts = [
+        "Photorealistic candid photo for an English listening test.",
+    ]
+    if scene:
+        parts.append(f"Scene: {scene}")
+    parts.append(f"Main action, clearly visible in the center: {correct}")
+    parts.append(
         "The people are NOT doing these other actions, though related objects "
-        f"may appear in the background: {'; '.join(distractors)}. "
+        f"may appear in the background: {'; '.join(distractors)}."
+    )
+    parts.append(
         "Natural light, simple uncluttered background, sharp focus on the "
         "people and their action, no text, no watermark, no signs with words."
     )
+    return " ".join(parts)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="生成 Part 1 照片")
-    ap.add_argument("--day", type=int, default=None, help="只生成某天（1-9，10=题库）")
+    ap.add_argument("--day", type=int, default=None, help="只生成某天（1-9，10=题库，13-15=难题）")
+    ap.add_argument("--pack", action="append", default=None,
+                    help="只生成指定包，可重复，如 --pack bank --pack hard1")
     ap.add_argument("--force", action="store_true", help="已有的也重生成")
     args = ap.parse_args()
 
-    items = part1_items(args.day)
+    items = part1_items(args.day, args.pack)
     todo = [it for it in items
             if args.force or not (IMG_DIR / f"{it['id']}.jpg").exists()]
     print(f"Part 1 共 {len(items)} 题，待生成 {len(todo)} 张")
@@ -91,7 +113,7 @@ def main() -> int:
         if os.environ.get(name):
             api_key = os.environ[name]
             break
-    if not api_key:  # 兜底：.env 里第一个名字含 AGNES 和 KEY 的变量
+    if not api_key:
         for name, value in os.environ.items():
             if "AGNES" in name.upper() and "KEY" in name.upper() and value:
                 api_key = value
