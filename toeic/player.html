@@ -22,12 +22,13 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 @media(max-width:760px){main{grid-template-columns:1fr}#list{max-height:240px;border-right:0}#subtitle{font-size:24px}}
 </style></head><body>
 <header><h1>TOEIC 语音备考</h1>
-<label>天 <select id="day"><option value="0">全部</option><option value="1">Day1</option><option value="2">Day2</option><option value="3">Day3</option><option value="4">Day4</option><option value="5">Day5</option><option value="6">Day6</option><option value="7">Day7</option><option value="8">Day8</option><option value="9">Day9</option></select></label>
+<label>范围 <select id="day"><option value="0">全部</option></select></label>
+<label>Part <select id="part"><option value="-1">全部</option><option value="1">Part 1</option><option value="2">Part 2</option><option value="3">Part 3</option><option value="4">Part 4</option><option value="5">Part 5</option><option value="6">Part 6</option><option value="7">Part 7</option><option value="0">词汇</option></select></label>
 <label>模式 <select id="mode"><option value="study">学习模式（全显示）</option><option value="exam">考试模式（听力藏字幕/阅读藏答案）</option></select></label>
 <label>英文语速 <select id="rate"><option>0.8</option><option selected>1</option><option>1.15</option></select></label>
 <span id="status"></span></header>
 <main><nav id="list"></nav><section id="stage">
-<h2 id="title">选择左侧题目</h2><div id="scene"></div>
+<h2 id="title">选择左侧题目</h2><img id="photo" style="max-width:100%;border-radius:14px;display:none;margin:10px 0"><div id="scene"></div>
 <div id="subtitle">同步字幕会显示在这里：英文大字，中文翻译在下面，讲到哪段亮哪段。</div>
 <div class="controls">
 <button class="primary" id="play">▶ 从头播放</button>
@@ -48,17 +49,19 @@ function enVoice(female){
 speechSynthesis.onvoiceschanged=()=>{};
 async function load(){
   pack=await (await fetch('/pack.json')).json();
+const days=[...new Set(pack.items.map(i=>i.day).filter(d=>d))].sort((a,b)=>a-b);
+$('day').innerHTML='<option value="0">全部</option>'+days.map(d=>'<option value="'+d+'">'+(d===10?'强化题库':d===11?'词汇短语':'Day'+d)+'</option>').join('');
   renderList();
 }
 function renderList(){
   const day=parseInt($('day').value);
-  const items=pack.items.filter(it=>!day||it.day===day);
+  const part=parseInt($('part').value);const items=pack.items.filter(it=>(!day||it.day===day)&&(part<0||it.part===part));
   $('list').innerHTML='';let lastKey='';
   items.forEach(it=>{
     const key=(it.day||0)+'-'+it.part;
     if(key!==lastKey){lastKey=key;
       const h=document.createElement('div');h.className='item';
-      h.innerHTML='<b>'+(it.day?'Day'+it.day+' · ':'样题 · ')+(it.part<=4?'🎧':'📖')+' Part '+it.part+'</b>';
+      h.innerHTML='<b>'+(it.day===10?'强化题库':it.day===11?'词汇短语':it.day?'Day'+it.day:'样题')+' · '+(it.part===0?'📚 词汇':(it.part<=4?'🎧':'📖')+' Part '+it.part)+'</b>';
       $('list').appendChild(h);}
     const d=document.createElement('div');d.className='item';d.dataset.id=it.id;
     d.innerHTML=it.title+(it.grammar?'<br><small>'+it.grammar+'</small>':'');
@@ -66,12 +69,12 @@ function renderList(){
   });
   if(items.length)select(items[0]);
 }
-$('day').onchange=renderList;
+$('day').onchange=renderList;$('part').onchange=renderList;
 function isExam(){return $('mode').value==='exam'}
 function select(it){
   stop();current=it;segIdx=-1;
   document.querySelectorAll('.item').forEach(e=>e.classList.toggle('active',e.dataset.id===it.id));
-  $('title').textContent=it.title;$('scene').textContent=it.scene_zh||'';
+  $('title').textContent=it.title;updateScene();
   renderOptions();renderSegs();
   $('subtitle').innerHTML='点「从头播放」，或点下面任意一段单独听。';
 }
@@ -94,8 +97,9 @@ function renderSegs(){
     $('segs').appendChild(d);
   });
 }
-$('mode').onchange=()=>{if(current){renderOptions();renderSegs()}};
-$('reveal').onclick=()=>{$('mode').value='study';renderOptions();renderSegs()};
+function updateScene(){if(!current)return;const ph=$('photo');if(current.part===1){ph.src='/images/'+current.id+'.jpg';ph.style.display='block';ph.onerror=()=>{ph.style.display='none'}}else ph.style.display='none';$('scene').textContent=isExam()?'':(current.scene_zh||'')}
+$('mode').onchange=()=>{if(current){renderOptions();renderSegs();updateScene()}};
+$('reveal').onclick=()=>{$('mode').value='study';renderOptions();renderSegs();updateScene()};
 function highlight(i){
   document.querySelectorAll('.seg').forEach((e,j)=>e.classList.toggle('playing',j===i));
   const s=current.segments[i];

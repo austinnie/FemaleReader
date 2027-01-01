@@ -63,6 +63,14 @@ class Handler(BaseHTTPRequestHandler):
             body = json.dumps({"title": title, "items": items},
                               ensure_ascii=False).encode("utf-8")
             self._send(200, body, "application/json; charset=utf-8")
+        elif self.path.startswith("/images/"):
+            name = Path(self.path).name  # 只取文件名，防目录穿越
+            f = APP_DIR / "images" / name
+            if f.exists() and f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+                ctype = "image/png" if f.suffix.lower() == ".png" else "image/jpeg"
+                self._send(200, f.read_bytes(), ctype)
+            else:
+                self._send(404, b"no image", "text/plain")
         elif self.path == "/health":
             body = json.dumps({"ok": True, "api_ready": fr.api_ready(timeout=2)},
                               ensure_ascii=False).encode("utf-8")
