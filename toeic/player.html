@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOEIC 语音备考</title>
+<style>
+body{font-family:system-ui,"Microsoft YaHei",sans-serif;margin:0;background:#111827;color:#e5e7eb}
+header{padding:14px 18px;background:#1f2937;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+h1{font-size:19px;margin:0} select,button{background:#374151;color:#fff;border:1px solid #4b5563;border-radius:8px;padding:7px 12px;font-size:15px}
+button.primary{background:#2563eb;border-color:#2563eb}
+main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
+#list{border-right:1px solid #374151;overflow:auto;max-height:calc(100vh - 60px)}
+.item{padding:11px 14px;cursor:pointer;border-bottom:1px solid #1f2937}
+.item:hover,.item.active{background:#1f2937}.item small{color:#9ca3af}
+#stage{padding:22px;overflow:auto;max-height:calc(100vh - 60px)}
+#subtitle{font-size:30px;line-height:1.45;min-height:130px;background:#1f2937;border-radius:14px;padding:22px}
+#subtitle .zh{display:block;font-size:19px;color:#93c5fd;margin-top:10px}
+.seg{padding:9px 12px;border-radius:9px;cursor:pointer;line-height:1.55}
+.seg.playing{background:#1d4ed8;color:#fff}.seg .zh{color:#93c5fd;font-size:14px;display:block}
+.seg.playing .zh{color:#dbeafe}.explain{color:#fbbf24}
+#options{white-space:pre-line;background:#1f2937;border-radius:12px;padding:16px;line-height:1.7;margin:14px 0}
+.hidden{display:none}.controls{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+@media(max-width:760px){main{grid-template-columns:1fr}#list{max-height:240px;border-right:0}#subtitle{font-size:24px}}
+</style></head><body>
+<header><h1>TOEIC 语音备考</h1>
+<label>天 <select id="day"><option value="0">全部</option><option value="1">Day1</option><option value="2">Day2</option><option value="3">Day3</option><option value="4">Day4</option><option value="5">Day5</option><option value="6">Day6</option><option value="7">Day7</option><option value="8">Day8</option><option value="9">Day9</option></select></label>
+<label>模式 <select id="mode"><option value="study">学习模式（全显示）</option><option value="exam">考试模式（听力藏字幕/阅读藏答案）</option></select></label>
+<label>英文语速 <select id="rate"><option>0.8</option><option selected>1</option><option>1.15</option></select></label>
+<span id="status"></span></header>
+<main><nav id="list"></nav><section id="stage">
+<h2 id="title">选择左侧题目</h2><div id="scene"></div>
+<div id="subtitle">同步字幕会显示在这里：英文大字，中文翻译在下面，讲到哪段亮哪段。</div>
+<div class="controls">
+<button class="primary" id="play">▶ 从头播放</button>
+<button id="pause">⏸ 暂停/继续</button>
+<button id="stop">⏹ 停止</button>
+<button id="reveal">显示答案与讲解</button>
+</div>
+<div id="options"></div><div id="segs"></div>
+</section></main>
+<script>
+let pack=null,current=null,segIdx=-1,playing=false,audio=new Audio(),zhCache={};
+const $=id=>document.getElementById(id);
+function enVoice(female){
+  const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
+  const prefer=female?/(female|zira|aria|jenny|samantha|google us english)/i:/(male|david|guy|christopher|daniel)/i;
+  return vs.find(v=>prefer.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs[0];
+}
+speechSynthesis.onvoiceschanged=()=>{};
+async function load(){
+  pack=await (await fetch('/pack.json')).json();
+  renderList();
+}
+function renderList(){
+  const day=parseInt($('day').value);
+  const items=pack.items.filter(it=>!day||it.day===day);
+  $('list').innerHTML='';let lastKey='';
+  items.forEach(it=>{
+    const key=(it.day||0)+'-'+it.part;
+    if(key!==lastKey){lastKey=key;
+      const h=document.createElement('div');h.className='item';
+      h.innerHTML='<b>'+(it.day?'Day'+it.day+' · ':'样题 · ')+(it.part<=4?'🎧':'📖')+' Part '+it.part+'</b>';
+      $('list').appendChild(h);}
+    const d=document.createElement('div');d.className='item';d.dataset.id=it.id;
+    d.innerHTML=it.title+(it.grammar?'<br><small>'+it.grammar+'</small>':'');
+    d.onclick=()=>select(it);$('list').appendChild(d);
+  });
+  if(items.length)select(items[0]);
+}
+$('day').onchange=renderList;
+function isExam(){return $('mode').value==='exam'}
+function select(it){
+  stop();current=it;segIdx=-1;
+  document.querySelectorAll('.item').forEach(e=>e.classList.toggle('active',e.dataset.id===it.id));
+  $('title').textContent=it.title;$('scene').textContent=it.scene_zh||'';
+  renderOptions();renderSegs();
+  $('subtitle').innerHTML='点「从头播放」，或点下面任意一段单独听。';
+}
+function renderOptions(){
+  const hide=isExam()&&current.part<=2;
+  $('options').classList.toggle('hidden',hide);
+  $('options').textContent=(current.options||[]).join('\n')+(isExam()?'':'\n\n✅ 答案：'+current.answer);
+}
+function renderSegs(){
+  $('segs').innerHTML='';
+  current.segments.forEach((s,i)=>{
+    const d=document.createElement('div');
+    d.className='seg'+(s.kind==='explain'?' explain':'');d.id='seg'+i;
+    const hideText=isExam()&&current.part<=4&&s.kind!=='explain';
+    const hideExplain=isExam()&&s.kind==='explain';
+    d.innerHTML=hideText?'🔊 （考试模式：先听，播完点显示答案）':
+      (hideExplain?'💡 讲解（点显示答案后出现）':
+       s.text+(s.zh?'<span class="zh">'+s.zh+'</span>':''));
+    d.onclick=()=>{segIdx=i;playFrom(i)};
+    $('segs').appendChild(d);
+  });
+}
+$('mode').onchange=()=>{if(current){renderOptions();renderSegs()}};
+$('reveal').onclick=()=>{$('mode').value='study';renderOptions();renderSegs()};
+function highlight(i){
+  document.querySelectorAll('.seg').forEach((e,j)=>e.classList.toggle('playing',j===i));
+  const s=current.segments[i];
+  $('subtitle').innerHTML=s.text+(s.zh?'<span class="zh">'+s.zh+'</span>':'');
+  const el=$('seg'+i);if(el)el.scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+async function speakZh(text){
+  if(!zhCache[text]){
+    $('status').textContent='女声合成讲解中…';
+    const r=await fetch('/zh_tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})});
+    if(!r.ok)throw new Error('中文讲解合成失败：'+await r.text());
+    zhCache[text]=URL.createObjectURL(await r.blob());$('status').textContent='';
+  }
+  return new Promise((res,rej)=>{audio.src=zhCache[text];audio.onended=res;audio.onerror=rej;audio.play()});
+}
+function speakEn(s){
+  return new Promise(res=>{
+    const u=new SpeechSynthesisUtterance(s.text.replace(/^[A-D]\.\s*/,''));
+    u.lang='en-US';u.voice=enVoice(s.speaker!=='en_m');u.rate=parseFloat($('rate').value);
+    u.onend=res;u.onerror=res;speechSynthesis.speak(u);
+  });
+}
+async function playFrom(start){
+  stop();playing=true;
+  for(let i=start;i<current.segments.length&&playing;i++){
+    segIdx=i;highlight(i);const s=current.segments[i];
+    try{ if(s.speaker==='zh_f')await speakZh(s.text); else await speakEn(s); }
+    catch(e){$('status').textContent=e.message;break}
+    await new Promise(r=>setTimeout(r,s.kind==='option'?450:650));
+  }
+  playing=false;
+  if(isExam())$('status').textContent='播完了，点「显示答案与讲解」对答案';
+}
+function stop(){playing=false;speechSynthesis.cancel();audio.pause();}
+$('play').onclick=()=>playFrom(0);
+$('stop').onclick=stop;
+$('pause').onclick=()=>{
+  if(audio.src&&!audio.ended){audio.paused?audio.play():audio.pause();}
+  else if(speechSynthesis.speaking){speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause();}
+};
+load();
+</script></body></html>
