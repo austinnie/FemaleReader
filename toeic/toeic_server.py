@@ -57,7 +57,12 @@ class Handler(BaseHTTPRequestHandler):
             # 多个 pack_*.json 时合并 items，方便按天加题包
             items, title = [], ""
             for p in sorted(APP_DIR.glob("pack_*.json")):
-                data = json.loads(p.read_text(encoding="utf-8"))
+                try:
+                    data = json.loads(p.read_text(encoding="utf-8"))
+                except Exception as e:
+                    print(f"[warn] 跳过损坏题包 {p.name}: {e}")
+                    continue            
+
                 title = title or data.get("title", "")
                 items += data.get("items", [])
             body = json.dumps({"title": title, "items": items},
