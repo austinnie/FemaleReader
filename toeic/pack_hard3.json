@@ -1,0 +1,4854 @@
+{
+ "pack": "hard3",
+ "items": [
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p1-01",
+   "options": [
+    "A. Some boxes are being loaded onto a truck.",
+    "B. A man is scanning a label on a box.",
+    "C. A man is pushing a cart down an aisle.",
+    "D. Some shelves are being assembled in a warehouse."
+   ],
+   "part": 1,
+   "scene_zh": "照片：仓库里纸箱整齐堆叠成排，一名男子站在货架旁，手持扫描器对着一个纸箱上的标签，旁边停着一辆手推车。",
+   "segments": [
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. Some boxes are being loaded onto a truck.",
+     "zh": "一些纸箱正被装上卡车。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. A man is scanning a label on a box.",
+     "zh": "一名男子正在扫描纸箱上的标签。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. A man is pushing a cart down an aisle.",
+     "zh": "一名男子正推着手推车穿过过道。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "D. Some shelves are being assembled in a warehouse.",
+     "zh": "仓库里一些货架正在被组装。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。他手持扫描器对着标签，是scanning。手推车只是停在旁边，并未在推，C错；没有卡车，也没人在组装货架，A、D是借仓库物品编造的被动动作。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 1 · 仓库扫码"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p1-02",
+   "options": [
+    "A. A woman is watering some plants on a balcony.",
+    "B. A woman is climbing over a railing.",
+    "C. A woman is leaning on a railing and looking down.",
+    "D. A woman is carrying a tray onto a balcony."
+   ],
+   "part": 1,
+   "scene_zh": "照片：一名女子双臂搭在阳台栏杆上，身体前倾俯瞰下方街道，手里拿着一杯饮料，脚边放着盆栽。",
+   "segments": [
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. A woman is watering some plants on a balcony.",
+     "zh": "一名女子正在阳台上给盆栽浇水。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. A woman is climbing over a railing.",
+     "zh": "一名女子正在翻越栏杆。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. A woman is leaning on a railing and looking down.",
+     "zh": "一名女子倚靠着栏杆向下看。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "D. A woman is carrying a tray onto a balcony.",
+     "zh": "一名女子正端着托盘走上阳台。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。lean on是倚靠，身体前倾俯瞰。盆栽只是背景，并未浇水，A错；leaning与climbing over意思完全不同，B是相似场景陷阱。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 1 · 阳台俯瞰"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p1-03",
+   "options": [
+    "A. Chairs have been arranged in rows facing a stage.",
+    "B. People are taking their seats in a hall.",
+    "C. A speaker is standing behind a podium.",
+    "D. A screen is being lowered from the ceiling."
+   ],
+   "part": 1,
+   "scene_zh": "照片：空无一人的会议厅里，椅子整齐排列成行，面向前方舞台，舞台上放着讲台和一块空白投影幕。",
+   "segments": [
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. Chairs have been arranged in rows facing a stage.",
+     "zh": "椅子已被排列成行，面向舞台。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. People are taking their seats in a hall.",
+     "zh": "人们正在大厅里就座。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. A speaker is standing behind a podium.",
+     "zh": "一位演讲者正站在讲台后面。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "D. A screen is being lowered from the ceiling.",
+     "zh": "一块投影幕正从天花板降下。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。无人场景常用被动完成式have been arranged in rows。厅里没有人，B、C错；投影幕静止悬挂，没有正在降下的动作，D错。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 1 · 会场座椅"
+  },
+  {
+   "answer": "D",
+   "day": 15,
+   "id": "hard3-p1-04",
+   "options": [
+    "A. A man is reading a book on a ladder.",
+    "B. A man is pushing a ladder along a shelf.",
+    "C. A man is returning a book to a counter.",
+    "D. A man is reaching for a book on a high shelf."
+   ],
+   "part": 1,
+   "scene_zh": "照片：图书馆里一名男子站在一架滑动梯子上，伸手去够高层书架上的一本书，另一只手扶着书架。",
+   "segments": [
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. A man is reading a book on a ladder.",
+     "zh": "一名男子站在梯子上看书。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. A man is pushing a ladder along a shelf.",
+     "zh": "一名男子正沿着书架推梯子。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. A man is returning a book to a counter.",
+     "zh": "一名男子正在柜台还书。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "D. A man is reaching for a book on a high shelf.",
+     "zh": "一名男子正伸手去够高层书架上的一本书。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案D。reach for是伸手去够，尚未拿到。梯子静止、他也没在读书，A、B错；画面里没有柜台，C错。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 1 · 图书馆取书"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p1-05",
+   "options": [
+    "A. A woman is riding a bicycle along a fence.",
+    "B. Some bicycles are parked against a fence.",
+    "C. A woman is putting on a helmet.",
+    "D. Some bicycles are being repaired outdoors."
+   ],
+   "part": 1,
+   "scene_zh": "照片：几辆自行车并排靠在围栏边停放，一名女子弯腰解开其中一辆的车锁，头盔挂在车把上。",
+   "segments": [
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. A woman is riding a bicycle along a fence.",
+     "zh": "一名女子正沿着围栏骑自行车。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. Some bicycles are parked against a fence.",
+     "zh": "几辆自行车靠在围栏边停放着。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. A woman is putting on a helmet.",
+     "zh": "一名女子正在戴头盔。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "D. Some bicycles are being repaired outdoors.",
+     "zh": "几辆自行车正在户外被修理。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。parked against是靠着停放的位置关系。头盔挂在车把上并未戴，C错；解车锁不等于骑行或修理，A、D错。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 1 · 自行车停放"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p1-06",
+   "options": [
+    "A. Some documents are spread out on a table.",
+    "B. A man is typing on a laptop computer.",
+    "C. Some people are drinking water at a table.",
+    "D. A chart is being hung on a wall."
+   ],
+   "part": 1,
+   "scene_zh": "照片：会议桌上摊开着文件和一张图表，两人的手伸向图表，一人手指点在图表的柱状图上，桌边放着笔记本电脑和水杯。",
+   "segments": [
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. Some documents are spread out on a table.",
+     "zh": "一些文件摊开在桌子上。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. A man is typing on a laptop computer.",
+     "zh": "一名男子正在笔记本电脑上打字。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. Some people are drinking water at a table.",
+     "zh": "一些人正在桌边喝水。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "D. A chart is being hung on a wall.",
+     "zh": "一张图表正被挂到墙上。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。spread out是摊开，描述文件状态。电脑和水杯只是背景物品，无人打字或喝水，B、C错；图表在桌上不在墙上，D错。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 1 · 桌上文件"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-01",
+   "options": [
+    "A. The room seats thirty people.",
+    "B. Half the team is still at the client site.",
+    "C. Yes, the agenda was sent yesterday."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Should we move this afternoon's meeting to tomorrow?",
+     "zh": "我们要把今天下午的会议改到明天吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The room seats thirty people.",
+     "zh": "这间会议室能坐三十人。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. Half the team is still at the client site.",
+     "zh": "团队一半人还在客户现场。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. Yes, the agenda was sent yesterday.",
+     "zh": "是的，议程昨天已经发了。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：一半人不在，人凑不齐，所以应该改期。A答非所问，C的yes对应的是议程而非改期问题。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 会议改期"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-02",
+   "options": [
+    "A. It ran out of paper again this morning.",
+    "B. The print shop is on the second floor.",
+    "C. I printed twenty copies of the report."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Why is everyone using the printer on the third floor today?",
+     "zh": "为什么今天大家都用三楼的打印机？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. It ran out of paper again this morning.",
+     "zh": "它今天早上又没纸了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. The print shop is on the second floor.",
+     "zh": "打印店在二楼。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. I printed twenty copies of the report.",
+     "zh": "我打印了二十份报告。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。言外之意：本层打印机没纸用不了，大家才去三楼。B、C只是含print相关词的陷阱，没回答原因。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 打印机故障"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-03",
+   "options": [
+    "A. The budget covers travel expenses.",
+    "B. Ms. Lee is in charge of accounting.",
+    "C. Finance hasn't signed off on it yet."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Can we start ordering the new equipment this week?",
+     "zh": "我们这周能开始订购新设备吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The budget covers travel expenses.",
+     "zh": "预算涵盖差旅费用。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. Ms. Lee is in charge of accounting.",
+     "zh": "李女士负责会计工作。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. Finance hasn't signed off on it yet.",
+     "zh": "财务部门还没批准。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。sign off on是批准，言外之意：没批准就不能订。A、B只沾budget、accounting的边，没回答能不能开始。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 预算审批"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-04",
+   "options": [
+    "A. The menu changes every season.",
+    "B. Friday evenings are usually fully booked.",
+    "C. It's about ten minutes from the station."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Do you think we can get a table for six this Friday night?",
+     "zh": "你觉得我们这周五晚上能订到六人桌吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The menu changes every season.",
+     "zh": "菜单每季都换。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. Friday evenings are usually fully booked.",
+     "zh": "周五晚上通常都订满了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. It's about ten minutes from the station.",
+     "zh": "离车站大约十分钟。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：周五通常订满，恐怕订不到。A、C是餐厅相关信息，但与能否订到位无关。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 餐厅订位"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-05",
+   "options": [
+    "A. I'm still waiting for the sales figures.",
+    "B. The report was due last Friday.",
+    "C. She writes very detailed reports."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Have you finished the quarterly report yet?",
+     "zh": "季度报告你写完了吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. I'm still waiting for the sales figures.",
+     "zh": "我还在等销售数据。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. The report was due last Friday.",
+     "zh": "报告上周五就到期了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. She writes very detailed reports.",
+     "zh": "她写的报告很详细。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。言外之意：数据还没到，所以没写完。B只说截止日期，C主语都换了人，均未回答进度。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 报告进度"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-06",
+   "options": [
+    "A. The window was repaired last week.",
+    "B. It was installed two years ago.",
+    "C. Half the office is wearing sweaters."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Is it just me, or is it cold in here?",
+     "zh": "是我一个人觉得，还是这里真的冷？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The window was repaired last week.",
+     "zh": "窗户上周修好了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. It was installed two years ago.",
+     "zh": "它是两年前安装的。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. Half the office is wearing sweaters.",
+     "zh": "办公室一半人都穿着毛衣。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。言外之意：大家都穿毛衣，说明确实冷，不只是你觉得。A、B是借cold联想的无关信息。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 空调温度"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-07",
+   "options": [
+    "A. The hotel has a fitness center.",
+    "B. My flight lands after midnight.",
+    "C. I packed my suitcase last night."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Will you be able to join the dinner with the clients on Monday?",
+     "zh": "周一和客户的晚餐你能参加吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The hotel has a fitness center.",
+     "zh": "酒店有健身中心。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. My flight lands after midnight.",
+     "zh": "我的航班午夜后才落地。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. I packed my suitcase last night.",
+     "zh": "我昨晚收拾好行李箱了。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：半夜才到，赶不上晚餐。A、C是出差相关词陷阱，没回答能否参加。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 出差行程"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-08",
+   "options": [
+    "A. She starts her training next Monday.",
+    "B. The office is on the fifth floor.",
+    "C. He interviewed three candidates."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "When does the new marketing manager start?",
+     "zh": "新任市场经理什么时候入职？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. She starts her training next Monday.",
+     "zh": "她下周一开始培训。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. The office is on the fifth floor.",
+     "zh": "办公室在五楼。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. He interviewed three candidates.",
+     "zh": "他面试了三位候选人。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。用开始培训的时间间接回答入职时间。B答地点，C答面试人数，都不是when的问题。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 新员工"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-09",
+   "options": [
+    "A. The software company is based in Seattle.",
+    "B. My computer is three years old.",
+    "C. The last update deleted everyone's saved files."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Should we upgrade to the new version right away?",
+     "zh": "我们应该马上升级到新版本吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The software company is based in Seattle.",
+     "zh": "这家软件公司总部在西雅图。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. My computer is three years old.",
+     "zh": "我的电脑用了三年了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. The last update deleted everyone's saved files.",
+     "zh": "上次更新把大家保存的文件都删了。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。言外之意：上次升级出过事故，先别急着升。A、B与是否升级无关。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 软件升级"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-10",
+   "options": [
+    "A. The meeting lasted two hours.",
+    "B. Someone's already reserved it for that time.",
+    "C. It's the largest room we have."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Can I book the conference room for Thursday morning?",
+     "zh": "我能订周四上午的会议室吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The meeting lasted two hours.",
+     "zh": "会议持续了两小时。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. Someone's already reserved it for that time.",
+     "zh": "那个时间已经有人预订了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. It's the largest room we have.",
+     "zh": "这是我们最大的会议室。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：已被订走，你订不了。A、C只描述会议和房间，没回答预订问题。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 会议室预订"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-11",
+   "options": [
+    "A. The warehouse closes at six.",
+    "B. I ordered it in blue, not black.",
+    "C. There was a storm on the delivery route."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Why hasn't the shipment arrived yet?",
+     "zh": "货物为什么还没到？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The warehouse closes at six.",
+     "zh": "仓库六点关门。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. I ordered it in blue, not black.",
+     "zh": "我订的是蓝色，不是黑色。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. There was a storm on the delivery route.",
+     "zh": "配送路线上遇到了暴风雨。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。用暴风雨间接解释延误原因。A、B是物流相关信息，但解释不了为什么没到。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 快递延误"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-12",
+   "options": [
+    "A. Only two seats were left, and both are taken.",
+    "B. The trainer has ten years of experience.",
+    "C. It takes place in the main auditorium."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Is there still room in next week's training session?",
+     "zh": "下周的培训还有名额吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. Only two seats were left, and both are taken.",
+     "zh": "只剩两个名额，而且都被占了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. The trainer has ten years of experience.",
+     "zh": "培训师有十年经验。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. It takes place in the main auditorium.",
+     "zh": "培训在主礼堂举行。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。言外之意：名额已满。room在这里指名额而非房间，B、C答非所问。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 培训名额"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-13",
+   "options": [
+    "A. The client is based in Chicago.",
+    "B. They asked for a second presentation.",
+    "C. The presentation slides were colorful."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "How did the client respond to our proposal?",
+     "zh": "客户对我们的提案反应如何？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The client is based in Chicago.",
+     "zh": "客户总部在芝加哥。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. They asked for a second presentation.",
+     "zh": "他们要求再做一次演示。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. The presentation slides were colorful.",
+     "zh": "演示幻灯片色彩丰富。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。要求再演示说明客户有兴趣、反应积极。A答地点，C评价幻灯片，都不是客户的反应。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 客户反馈"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-14",
+   "options": [
+    "A. The deadline was moved up to Friday.",
+    "B. He works in the sales department.",
+    "C. Overtime pay is calculated monthly."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Why is the design team staying so late this week?",
+     "zh": "设计团队这周为什么留这么晚？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The deadline was moved up to Friday.",
+     "zh": "截止日期提前到了周五。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. He works in the sales department.",
+     "zh": "他在销售部门工作。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. Overtime pay is calculated monthly.",
+     "zh": "加班费按月计算。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。move up是提前，截止提前所以加班赶工。B、C与加班原因无关。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 加班"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-15",
+   "options": [
+    "A. My car is parked near the entrance.",
+    "B. The lot fills up before eight every morning.",
+    "C. Parking permits cost fifty dollars."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Will I have trouble finding parking if I arrive at nine?",
+     "zh": "如果我九点到，停车会困难吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. My car is parked near the entrance.",
+     "zh": "我的车停在入口附近。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. The lot fills up before eight every morning.",
+     "zh": "停车场每天早上八点前就停满了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. Parking permits cost fifty dollars.",
+     "zh": "停车证要五十美元。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：八点前就满，九点到肯定没位。A、C是停车相关陷阱信息。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 停车位"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-16",
+   "options": [
+    "A. The contract is twenty pages long.",
+    "B. Our lawyer is on vacation until Monday.",
+    "C. They signed a similar deal last year."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Can we get the contract signed by tomorrow?",
+     "zh": "合同能赶在明天前签好吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The contract is twenty pages long.",
+     "zh": "合同有二十页。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. Our lawyer is on vacation until Monday.",
+     "zh": "我们的律师休假到周一。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. They signed a similar deal last year.",
+     "zh": "他们去年签过类似的协议。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：律师不在，明天签不了。A、C含contract、signed等词但不回答时间问题。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 合同签署"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-17",
+   "options": [
+    "A. I take mine with sugar.",
+    "B. The cafe downstairs opens at seven.",
+    "C. Someone forgot to refill the water tank."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Why isn't the coffee machine working?",
+     "zh": "咖啡机为什么不工作？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. I take mine with sugar.",
+     "zh": "我喝咖啡加糖。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. The cafe downstairs opens at seven.",
+     "zh": "楼下咖啡馆七点开门。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. Someone forgot to refill the water tank.",
+     "zh": "有人忘了给水箱加水。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。没水是机器不工作的原因。A、B是coffee联想陷阱。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 咖啡机"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-18",
+   "options": [
+    "A. She gave the same talk last year.",
+    "B. The auditorium holds five hundred people.",
+    "C. Her flight was delayed by three hours."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Why did the keynote speech start so late?",
+     "zh": "主题演讲为什么开始得这么晚？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. She gave the same talk last year.",
+     "zh": "她去年做过同样的演讲。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. The auditorium holds five hundred people.",
+     "zh": "礼堂能容纳五百人。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. Her flight was delayed by three hours.",
+     "zh": "她的航班延误了三小时。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。嘉宾航班延误解释了演讲推迟。A、B与迟到原因无关。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 演讲嘉宾"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-19",
+   "options": [
+    "A. The new office has a larger kitchen.",
+    "B. Half our boxes are still unpacked.",
+    "C. We signed the lease in January."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Are you all settled into the new office?",
+     "zh": "你们在新办公室都安顿好了吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The new office has a larger kitchen.",
+     "zh": "新办公室的厨房更大。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. Half our boxes are still unpacked.",
+     "zh": "我们一半的箱子还没拆。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. We signed the lease in January.",
+     "zh": "我们一月份签的租约。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。箱子没拆完，言外之意还没安顿好。A、C是办公室相关信息，不回答状态。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 办公室搬迁"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-20",
+   "options": [
+    "A. The website was redesigned in March.",
+    "B. Our server is located overseas.",
+    "C. The advertisement ran during the Super Bowl."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "What caused the sudden jump in website traffic?",
+     "zh": "网站流量突然激增是什么原因？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The website was redesigned in March.",
+     "zh": "网站三月份改版了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. Our server is located overseas.",
+     "zh": "我们的服务器在海外。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. The advertisement ran during the Super Bowl.",
+     "zh": "广告在超级碗期间播出了。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。超级碗广告带来流量激增。A、B是网站相关信息，解释不了突然增长。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 网站流量"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-21",
+   "options": [
+    "A. She's been coughing all morning.",
+    "B. Her desk is next to the window.",
+    "C. She joined the company in April."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Do you know why Maria left early today?",
+     "zh": "你知道玛丽亚今天为什么提前走了吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. She's been coughing all morning.",
+     "zh": "她整个上午都在咳嗽。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. Her desk is next to the window.",
+     "zh": "她的桌子在窗边。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. She joined the company in April.",
+     "zh": "她四月份加入公司。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。一直咳嗽暗示身体不适，所以提前离开。B、C与原因无关。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 请假"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-22",
+   "options": [
+    "A. The product comes in three colors.",
+    "B. Marketing wants another month of testing.",
+    "C. It was designed by our Tokyo team."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Is the product launch still scheduled for June?",
+     "zh": "产品发布还定在六月吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. The product comes in three colors.",
+     "zh": "这款产品有三种颜色。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. Marketing wants another month of testing.",
+     "zh": "市场部想再多测试一个月。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. It was designed by our Tokyo team.",
+     "zh": "它由我们的东京团队设计。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：还要多测一个月，六月发布恐怕要推迟。A、C不涉及时间安排。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 产品发布"
+  },
+  {
+   "answer": "C",
+   "day": 15,
+   "id": "hard3-p2-23",
+   "options": [
+    "A. The meeting room was booked all day.",
+    "B. I took notes on my laptop.",
+    "C. Check your inbox — I sent them an hour ago."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Has anyone shared the minutes from yesterday's meeting?",
+     "zh": "有人分享昨天会议的纪要了吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The meeting room was booked all day.",
+     "zh": "会议室被订了一整天。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. I took notes on my laptop.",
+     "zh": "我在笔记本电脑上记了笔记。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. Check your inbox — I sent them an hour ago.",
+     "zh": "看一下收件箱，我一小时前发了。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案C。言外之意：已经发了，去邮箱看。minutes在这里是会议纪要，A、B是相关词陷阱。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 会议纪要"
+  },
+  {
+   "answer": "A",
+   "day": 15,
+   "id": "hard3-p2-24",
+   "options": [
+    "A. Our supplier raised their prices in May.",
+    "B. The store opens at nine.",
+    "C. Customers prefer the larger size."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Why did we increase the price of this model?",
+     "zh": "我们为什么提高了这款型号的价格？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "A. Our supplier raised their prices in May.",
+     "zh": "我们的供应商五月份涨价了。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "B. The store opens at nine.",
+     "zh": "商店九点开门。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_f",
+     "text": "C. Customers prefer the larger size.",
+     "zh": "顾客更喜欢大号。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案A。供应商涨价是售价上涨的原因。B、C与涨价原因无关。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 涨价"
+  },
+  {
+   "answer": "B",
+   "day": 15,
+   "id": "hard3-p2-25",
+   "options": [
+    "A. The office is closed on Sundays.",
+    "B. The client moved the deadline to Monday morning.",
+    "C. I usually spend weekends with my family."
+   ],
+   "part": 2,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Will we need to come in this weekend?",
+     "zh": "我们这周末需要来上班吗？"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "A. The office is closed on Sundays.",
+     "zh": "办公室周日关门。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "B. The client moved the deadline to Monday morning.",
+     "zh": "客户把截止日期改到了周一上午。"
+    },
+    {
+     "kind": "option",
+     "speaker": "en_m",
+     "text": "C. I usually spend weekends with my family.",
+     "zh": "我通常周末陪家人。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "答案B。言外之意：周一上午就到期，周末得来赶工。A、C没回答是否需要来。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part 2 · 周末加班"
+  },
+  {
+   "id": "hard3-p3-01",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 三人会议改期与预算",
+   "options": [
+    "Q1. Why was the brochure deadline changed? A. The budget was increased B. A staff member resigned C. The printer closed early D. The launch was moved earlier",
+    "Q2. What does Priya offer to do? A. Deliver the proofs B. Proofread the specifications C. Contact the courier D. Design the insert",
+    "Q3. What will they do with the money saved? A. Pay for courier delivery B. Extend the deadline C. Print in color D. Hire a designer"
+   ],
+   "answer": "Q1 D / Q2 B / Q3 A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Thanks for joining, Mark and Priya. The client moved the product launch from May 12 to May 5, so our brochure deadline is now April 28, not May 1.",
+     "zh": "谢谢参加，Mark和Priya。客户把产品发布从5月12日提前到5月5日，所以宣传册截止日改为4月28日，不是5月1日。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "That leaves us short-staffed. I can finish the layout, but I won't have time to proofread the technical specs.",
+     "zh": "这样人手不够。我能完成排版，但没时间校对技术规格。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'm Priya — I can proofread if we drop the four-page insert. Printing it would cost 900 dollars, and the budget only has 650 left.",
+     "zh": "我是Priya——如果取消四页插页我可以校对。印插页要900美元，预算只剩650。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Alternatively, we print the insert in black and white for 400. It looks less impressive, though.",
+     "zh": "或者用400美元黑白印插页，不过效果差些。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The client cares more about accuracy than gloss. Let's drop the insert and use the savings for a courier to deliver proofs on April 27.",
+     "zh": "客户更看重准确而非光鲜。取消插页，省下的钱用来4月27日快递校样。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Agreed. I'll send the revised schedule today, and Priya, please flag any spec errors by Thursday.",
+     "zh": "同意。我今天发修订日程，Priya请周四前标出规格错误。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题发布由5月12提前到5月5，截止日随之提前，选D。第二题Priya提出取消插页后校对技术规格，选B，注意Mark负责排版。第三题省下费用用于快递校样，选A；黑白印刷只是被否决的备选方案。三人对话要靠名字区分两位女声，数字650与900是预算不足的依据。听三人对话时先记下每人的任务分工，再听最后拍板的方案，避免把提议当决定。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-02",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 图表题 季度销售比较",
+   "options": [
+    "Q1. What is true about third-quarter sales? A. Both were equal B. Retail exceeded online C. Online led retail by 100 thousand D. Online fell below 1 million",
+    "Q2. Why did online sales dip? A. Stores closed B. A website outage occurred C. Prices rose D. Advertising stopped",
+    "Q3. What will the woman do next? A. Repair the website B. Draft part of a report C. Call the finance team D. Visit retail stores"
+   ],
+   "answer": "Q1 C / Q2 B / Q3 B",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Looking at the chart, online sales were 1.2 million in the first quarter, 1.5 in the second, and 1.35 in the third.",
+     "zh": "看图表，线上销售一季度120万，二季度150万，三季度135万。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "And retail stores went from 900 thousand to 1.1 million, then 1.25 million. So retail overtook online in which quarter?",
+     "zh": "零售店从90万到110万，再到125万。那么零售在哪个季度超过线上？"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Not yet, actually. In the third quarter online was still ahead by 100 thousand. But if the trend continues, retail may pass it next quarter.",
+     "zh": "其实还没有。三季度线上仍领先10万。但趋势持续的话，下季度零售可能超过。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The dip online was mainly the website outage in August. We lost about two weeks of orders.",
+     "zh": "线上回落主要是8月网站故障，损失约两周订单。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Right. For the report, let's highlight retail growth of roughly 39 percent from quarter one to three, rather than the online decline.",
+     "zh": "对。报告中强调零售从一到三季度约增长39%，而非线上下降。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'll draft that section and send it to finance by Friday.",
+     "zh": "我起草那部分，周五前发给财务。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题三季度线上135万、零售125万，线上领先10万，选C，女子提问带有误导。第二题8月网站故障损失两周订单，选B。第三题女子负责起草报告章节并发给财务，选B。图表题须逐项核对数字，39%是零售90万到125万的增幅，不能误认为线上增长率。做图表题先在草稿上列季度与数值，听到比较词时立即核对，避免被提问方式带偏。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-03",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 言外之意 办公室空调",
+   "options": [
+    "Q1. What is the problem? A. Heating is unreliable B. The training room is booked C. Windows are broken D. The workshop was canceled",
+    "Q2. What does the woman imply about previous repairs? A. They replaced the thermostat B. They were expensive C. They did not solve the problem D. They happened on Friday",
+    "Q3. What will the man do? A. Buy a fan B. Call facilities again C. Repair the thermostat D. Book another room and notify people"
+   ],
+   "answer": "Q1 A / Q2 C / Q3 D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "It's the third time this week the air conditioner has stopped. I brought a sweater yesterday and a fan today.",
+     "zh": "这周空调第三次停了。我昨天带毛衣，今天带风扇。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Facilities said a technician came on Tuesday. Apparently the problem is the thermostat on the fourth floor, not our unit.",
+     "zh": "设施部说周二技师来过。问题似乎在四楼恒温器，不是我们的机器。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Well, whatever they fixed, we're still opening windows in November.",
+     "zh": "不管他们修了什么，我们11月还在开窗。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I take it you don't think another repair request will help.",
+     "zh": "看来你觉得再报修也没用。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Not unless they replace the thermostat. In the meantime, could we move the afternoon workshop to the training room? It has its own system.",
+     "zh": "除非换恒温器。同时，下午研讨会能搬到培训室吗？它有独立系统。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Good idea. I'll book it and email the participants before lunch.",
+     "zh": "好主意。我来预订，午餐前邮件通知参加者。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题空调反复停止、11月开窗，说明供暖制冷不可靠，选A。第二题女子说不管修了什么仍开窗，言外之意是维修没解决问题，选C。第三题男子预订培训室并邮件通知，选D。imply题不找原句，要从语气和事实推断态度，恒温器尚未更换是关键。这类题的答案常藏在抱怨和反问里，要把情绪线索与具体行动分开记录。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-04",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 酒店三人投诉处理",
+   "options": [
+    "Q1. What is the guests' complaint? A. The pool is closed B. The tour leaves early C. Their room is noisy D. Parking is unavailable",
+    "Q2. Why don't they move to the partner hotel? A. It lacks a pool B. It costs more C. It is far away D. It is full",
+    "Q3. What does the staff member promise? A. A refund for the tour B. A room transfer tomorrow C. A late checkout D. Free breakfast"
+   ],
+   "answer": "Q1 C / Q2 A / Q3 B",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Excuse me, I'm Daniel. Our room faces the construction site, and the noise starts at six. We booked a quiet room.",
+     "zh": "打扰，我是Daniel。我们房间对着工地，六点就吵。我们订的是安静房。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'm sorry, sir. The hotel is full tonight, but a garden-view room opens tomorrow after eleven.",
+     "zh": "抱歉先生。今晚客满，但明天11点后有花园景房。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'm his wife, Laura. Tomorrow we leave for a tour at eight, so moving then doesn't help much.",
+     "zh": "我是他妻子Laura。明天八点出发游览，那时搬房帮助不大。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "We could offer earplugs and waive tonight's parking fee, or move you to our partner hotel two blocks away at the same rate.",
+     "zh": "我们可以提供耳塞并免今晚停车费，或以同价转到两街区外的合作酒店。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The partner hotel has no pool, which our kids were promised. We'll stay, but please move us tomorrow before we return at five.",
+     "zh": "合作酒店没泳池，孩子们期待。我们留下，但请明天五点回来前搬好。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Certainly. I'll note the transfer and remove the parking charge now.",
+     "zh": "当然。我备注搬房，并现在免除停车费。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题房间面对工地、清晨噪音，与预订的安静房不符，选C。第二题合作酒店没有孩子期待的泳池，选A，价格相同且距离不远。第三题员工承诺明天搬到花园景房并免停车费，选B。三人中两位女性靠自我介绍区分，时间八点出发、五点返回决定搬房安排。酒店场景常给出多个补偿方案，必须听完客人最终接受哪一个再作答。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-05",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 改写定位 招聘流程",
+   "options": [
+    "Q1. How many applicants are qualified? A. Thirty B. Eighty C. Six D. Twelve",
+    "Q2. Why does the woman oppose extending the posting? A. No one applied B. It costs too much C. It would delay training D. The manager objects",
+    "Q3. When can interviews begin? A. Monday B. Tuesday C. Thursday D. Wednesday"
+   ],
+   "answer": "Q1 D / Q2 C / Q3 C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "We received eighty applications, but only twelve candidates meet the certification requirement.",
+     "zh": "我们收到80份申请，但只有12人符合证书要求。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "That's fewer than expected. Should we extend the posting another week?",
+     "zh": "比预期少。要延长发布一周吗？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The position has been vacant since March. Extending it delays training, which takes six weeks.",
+     "zh": "该职位三月起空缺。延长会推迟为期六周的培训。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Then let's interview all twelve this week and keep the posting open as a backup.",
+     "zh": "那本周面试全部12人，发布保留作后备。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Agreed, but the hiring manager is traveling until Wednesday, so panels can start Thursday.",
+     "zh": "同意，但招聘经理出差到周三，面试组周四开始。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I'll schedule thirty-minute slots and send candidates the assessment link tonight.",
+     "zh": "我安排每人30分钟，今晚发评估链接。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题80人申请、12人符合证书要求，选D。第二题职位长期空缺，延长发布会推迟六周培训，选C。第三题经理周三回来，面试周四开始，选C。注意keep posting open只是后备，并非正式延长；数字80、12、6、30各对应不同信息，听力中要给数字贴标签。招聘对话中人数、期限和日期密集出现，逐个标注含义能有效排除数字干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-06",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 图表题 培训课程报名",
+   "options": [
+    "Q1. Which course has the most registrations? A. Data analysis B. Public speaking C. Leadership D. Project management",
+    "Q2. What problem do they discuss? A. Classroom capacity B. A broken projector in July C. Too few registrations D. No instructor in July",
+    "Q3. What solution do they choose? A. Cancel a session B. Move online C. Postpone until July D. Use a larger hall"
+   ],
+   "answer": "Q1 A / Q2 A / Q3 D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The chart shows 45 people signed up for data analysis, 30 for project management, and 18 for public speaking.",
+     "zh": "图表显示数据分析45人报名，项目管理30人，公众演讲18人。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Each classroom holds 25, so data analysis needs two sessions. The others fit in one.",
+     "zh": "每间教室容25人，所以数据分析需两场，其他一间即可。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "But only one data instructor is available in June. The second session would have to wait until July.",
+     "zh": "但六月只有一位数据讲师，第二场要等到七月。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Could we use the lecture hall for 50 and run it once? The projector there is being replaced until June 10.",
+     "zh": "能用容50人的报告厅一次开完吗？那里投影仪更换到6月10日。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The course starts June 17, so that works. I'll reserve the hall and notify participants.",
+     "zh": "课程6月17日开始，可以。我预订报告厅并通知学员。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Great. That also frees a classroom for the waiting list in project management.",
+     "zh": "太好了，也能空出教室给项目管理候补名单。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题数据分析45人最多，选A。第二题教室只能容25人，45人需两场但讲师不足，核心是容量问题，选A。第三题改用50人报告厅一次完成，选D；投影仪6月10日修好、课程17日开始，时间不冲突。图表题要把人数与容量、日期结合判断。容量题要同时算人数、座位和日期，任一条件不满足，方案就不能成立。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-07",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 推断下一步 供应商延误",
+   "options": [
+    "Q1. What caused the schedule problem? A. A delayed shipment B. A client request C. Staff absence D. A machine failure",
+    "Q2. What does the man imply about the client? A. The relationship is valuable B. The client will cancel C. The client agreed to pay D. The client is new",
+    "Q3. What will the man most likely do next? A. Cancel the order B. Ask the supplier to share overtime costs C. Hire weekend workers immediately D. Pay the penalty"
+   ],
+   "answer": "Q1 A / Q2 A / Q3 B",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "The supplier just emailed: the steel shipment will arrive Friday instead of Tuesday.",
+     "zh": "供应商刚邮件说钢材周五到，不是周二。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "That pushes assembly to the following Monday. The client expects delivery on the 20th.",
+     "zh": "组装推到下周一。客户期望20日交付。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "If we add a weekend shift, we can still meet the 20th, but overtime will cost about 4,000 dollars.",
+     "zh": "加周末班仍能赶上20日，但加班费约4000美元。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The contract penalty for late delivery is 1,000 dollars per day. Even two days late costs less than overtime.",
+     "zh": "合同迟交罚金每天1000美元。晚两天也比加班便宜。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "True, but this client renewed twice. I'd rather protect the relationship and ask the supplier to cover half the overtime.",
+     "zh": "没错，但客户续约两次。我宁愿维护关系，并让供应商承担一半加班费。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Send them that proposal today. If they refuse, we'll decide tomorrow whether to absorb the full cost.",
+     "zh": "今天发提案。若拒绝，明天决定是否全额承担。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题钢材由周二延至周五，选A。第二题客户已续约两次，男子愿维护关系，推断客户价值高，选A。第三题下一步向供应商提案承担一半加班费，选B，尚未决定全额承担。数字比较显示罚金更便宜，但决策还考虑长期关系，这是推断题的考点。商务决策题除了算钱，还要听关系、声誉等软性理由，它们常决定最终选择。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-08",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 三人讨论远程办公政策",
+   "options": [
+    "Q1. What did the survey show? A. Productivity fell B. Managers oppose remote work C. Most staff want two remote days D. New hires prefer remote work",
+    "Q2. What concern does Ana raise? A. Laptop shortages B. Meeting costs C. Mentoring new employees D. Survey accuracy",
+    "Q3. What compromise is proposed? A. One remote day monthly B. Managers work remotely C. Remote work only in summer D. Fixed remote days, new hires on-site first"
+   ],
+   "answer": "Q1 C / Q2 C / Q3 D",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I'm Ken. The survey shows 70 percent of staff want two remote days a week.",
+     "zh": "我是Ken。调查显示70%员工希望每周远程两天。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'm Ana from HR. Managers worry about onboarding new hires, who need in-person mentoring.",
+     "zh": "我是人事Ana。经理担心新员工需要面对面指导。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I'm Luis. My team tried one remote day and productivity rose, but meetings multiplied.",
+     "zh": "我是Luis。我的团队试过远程一天，效率上升但会议变多。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "What if remote days are Tuesday and Thursday, and new hires stay on-site for their first month?",
+     "zh": "如果远程日定周二周四，新员工首月到岗呢？"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "That protects mentoring. Ken, can IT confirm everyone has a laptop by next month?",
+     "zh": "这样保障指导。Ken，IT能确认下月前人人有笔记本吗？"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Twenty laptops arrive next week, enough for the remaining staff. I'll draft the policy for Friday's meeting.",
+     "zh": "下周到20台，够剩余员工。我起草政策供周五会议。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题70%员工希望每周远程两天，选C。第二题Ana担心新员工面对面指导，选C。第三题固定周二周四远程、新员工首月到岗，选D。两位男声Ken与Luis靠名字和职责区分；Luis的试验结果是效率升、会议多，并非反对远程。政策讨论要区分调查结果、担忧和折中方案，三者分别对应不同题目的答案。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-09",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 图表题 广告渠道效果",
+   "options": [
+    "Q1. Which channel had cheaper clicks? A. Social media B. Email C. Television D. Search ads",
+    "Q2. Which channel had cheaper cost per purchase? A. Neither B. Search ads C. Both equal D. Social media",
+    "Q3. What change will they make? A. Double total budget B. Stop search ads C. Move some budget to social media D. Cancel social media"
+   ],
+   "answer": "Q1 D / Q2 D / Q3 C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Our ad chart: social media cost 2,000 dollars and brought 400 clicks; search ads cost 3,000 and brought 900 clicks.",
+     "zh": "广告图表：社交媒体花2000美元带来400点击；搜索广告花3000带来900点击。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "So search is cheaper per click, about 3.33 dollars versus 5. But social media produced more purchases?",
+     "zh": "搜索单次点击更便宜，约3.33对5美元。但社交带来更多购买？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Yes, 80 purchases from social, 90 from search. Per purchase, social is 25 dollars, search about 33.",
+     "zh": "是的，社交80单，搜索90单。每单成本社交25美元，搜索约33。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Interesting. Clicks mislead us; purchases matter. Should we shift budget to social?",
+     "zh": "有意思。点击误导我们，购买才重要。要把预算转到社交吗？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Shift 1,000 from search to social next month, but keep search for brand keywords.",
+     "zh": "下月从搜索转1000到社交，但保留品牌关键词搜索。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I'll update the plan and report results after two weeks.",
+     "zh": "我更新计划，两周后汇报结果。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题搜索单次点击3.33美元低于社交5美元，选D。第二题每单成本社交25美元低于搜索33美元，选D，指标不同结论相反。第三题转移1000美元预算到社交但保留品牌搜索，选C。图表计算题要分清click与purchase两个分母。比较渠道效果时先确认题目问的是点击还是购买，分母不同，结论可能完全相反。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-10",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 言外之意 餐厅预订",
+   "options": [
+    "Q1. Why is the man making a reservation? A. An anniversary B. A business dinner C. A wedding D. A birthday",
+    "Q2. What does the man imply about 9:15? A. It is cheaper B. It is too late for his parents C. It is his preference D. The restaurant closes then",
+    "Q3. What does he decide? A. Book 5:30 B. Book the private room C. Cancel the dinner D. Reduce the party size"
+   ],
+   "answer": "Q1 A / Q2 B / Q3 B",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I'd like a table for eight on Saturday at seven. It's my parents' anniversary.",
+     "zh": "想订周六七点八人桌，是父母纪念日。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "We have a table at five-thirty or nine-fifteen. Seven is fully booked.",
+     "zh": "有五点半或九点一刻，七点订满了。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "My parents go to bed at nine, so nine-fifteen is, well, optimistic.",
+     "zh": "父母九点睡觉，九点一刻嘛，太乐观了。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I understand. The private room is free at seven, but it has a minimum spend of 400 dollars.",
+     "zh": "理解。包间七点有空，但最低消费400美元。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "For eight people with wine, we'd probably reach that anyway. Let's take the private room.",
+     "zh": "八个人加酒大概也会达到。订包间吧。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Wonderful. I'll need a credit card to hold it, and you can cancel free until Friday noon.",
+     "zh": "太好了。需要信用卡保留，周五中午前可免费取消。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题父母纪念日，选A。第二题父母九点睡觉，称九点一刻乐观是委婉表示太晚，选B。第三题接受最低消费400美元的包间，选B。imply题常以幽默或委婉表达否定，optimistic在此不是积极评价，而是暗示不现实。委婉拒绝常不说no，而用玩笑或夸张说法，听到后要立刻判断真实态度。这是高分题常见陷阱。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-11",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 改写定位 图书馆活动",
+   "options": [
+    "Q1. What problem do they face? A. Registration is full B. No sponsor was found C. The hall is unavailable D. The author canceled",
+    "Q2. Why can't they add a Sunday session with the author? A. The library closes B. Children are busy C. Filming is banned D. The author leaves town",
+    "Q3. What will the man do? A. Reduce seats B. Contact the community hall C. Record the session D. Ask for sponsorship"
+   ],
+   "answer": "Q1 A / Q2 D / Q3 B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The children's reading program filled all forty seats in two days.",
+     "zh": "儿童阅读活动两天报满40个座位。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Could we add a second session on Sunday? The author is only in town Saturday, though.",
+     "zh": "能周日加场吗？不过作者只周六在城里。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "We could record Saturday's session, but the author hasn't agreed to filming.",
+     "zh": "可录周六场，但作者未同意拍摄。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "What about moving to the community hall? It seats eighty, double our room.",
+     "zh": "搬到社区礼堂呢？容80人，是我们房间两倍。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "The hall charges 150 dollars, but our sponsor offered to cover venue costs this month.",
+     "zh": "礼堂收费150美元，但赞助商愿承担本月场地费。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Then I'll contact the hall and reopen registration for forty more children.",
+     "zh": "那我联系礼堂，重新开放40个名额。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题40座两天报满，选A。第二题作者只周六在城里，周日无法加场，选D。第三题联系80人礼堂并增开40名额，选B。录像方案因作者未同意被排除，场地费由赞助商承担，两个障碍分别被处理。方案筛选题要逐个排除受限选项，录像、加场都不可行后，剩下的才是答案。注意赞助商承担费用这一关键条件。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-12",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 推断身份 机场改签",
+   "options": [
+    "Q1. Why is the man's itinerary a problem? A. The resort canceled B. His luggage is lost C. His passport expired D. A delay causes a missed connection",
+    "Q2. What does the man choose? A. A refund B. A train C. A route through Chicago D. A hotel and morning flight",
+    "Q3. What will the woman do? A. Call the resort B. Cancel his presentation C. Retag his luggage D. Drive him to Aspen"
+   ],
+   "answer": "Q1 D / Q2 C / Q3 C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Your flight to Denver is delayed three hours, which means you'll miss the last connection to Aspen.",
+     "zh": "您去丹佛航班延误三小时，会错过最后一班去阿斯彭的转机。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I have a presentation at the ski resort tomorrow at nine. Is there a train tonight?",
+     "zh": "我明天九点在滑雪度假村演讲。今晚有火车吗？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "No train, but we can route you through Chicago, arriving in Aspen at midnight, or provide a hotel here and the first flight tomorrow.",
+     "zh": "没火车，但可经芝加哥午夜到阿斯彭，或提供酒店和明天首班机。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Midnight is fine if my luggage follows. The presentation materials are in my checked bag.",
+     "zh": "午夜可以，只要行李跟上。演讲材料在托运行李里。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'll retag your bag for Chicago and print the new boarding passes. Keep the meal voucher for the layover.",
+     "zh": "我给行李改签芝加哥并打印新登机牌，餐券留转机用。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "Thanks. I'll message the resort that I'll arrive late but the session is unchanged.",
+     "zh": "谢谢。我通知度假村晚到但演讲不变。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题延误三小时导致错过末班转机，选D。第二题选择经芝加哥午夜抵达，选C，拒绝酒店加首班机。第三题工作人员改行李标签并打印登机牌，选C。男子身份可推断为演讲者，但题目问行动时要分清双方职责。改签对话要抓住原计划、备选方案和最终选择三步，行李细节常是第三题考点。餐券和登机牌都是细节干扰。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p3-13",
+   "day": 15,
+   "part": 3,
+   "title": "难题3 Part3 · 三人图表 办公室能耗",
+   "options": [
+    "Q1. What happened to electricity use in May? A. It doubled B. It rose 15 percent C. It stayed flat D. It fell 10 percent",
+    "Q2. What does Ben imply about replacing bulbs? A. It will have little effect B. It increases cooling C. It is too expensive D. It is already done",
+    "Q3. What solution is proposed? A. Work from home B. Adjust cooling and consolidate servers C. Close the server room D. Replace all lighting"
+   ],
+   "answer": "Q1 B / Q2 A / Q3 B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'm Marta. The energy chart shows electricity use fell 10 percent in April but rose 15 percent in May.",
+     "zh": "我是Marta。能耗图表显示用电四月降10%，五月升15%。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "I'm Ben. May was hotter, and the new server room runs all night.",
+     "zh": "我是Ben。五月更热，新服务器机房整夜运行。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'm Yuki. Lighting is only 20 percent of use; cooling and servers are 65 percent combined.",
+     "zh": "我是Yuki。照明只占20%，制冷和服务器合计65%。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "stem",
+     "text": "So replacing light bulbs, our original plan, won't move the needle much.",
+     "zh": "所以原计划换灯泡作用不大。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "Right. Raising the thermostat two degrees and consolidating servers could cut 12 percent.",
+     "zh": "对。恒温器调高两度、整合服务器可降12%。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "stem",
+     "text": "I'll present that to management, and Ben, please get quotes for server consolidation.",
+     "zh": "我向管理层汇报，Ben请询价服务器整合。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "第一题五月用电上升15%，选B，四月下降是干扰。第二题照明仅占20%，换灯泡作用有限，选A。第三题调高恒温器并整合服务器，预计降12%，选B。三人靠名字区分两位女声，百分比要对应月份与用途，不能混加。能耗题先看各部分占比，占比小的项目即使改善，整体效果也有限，这正是言外之意。最后行动也要分清汇报人与询价人。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "answer": "Q1 C / Q2 A / Q3 B",
+   "day": 15,
+   "id": "hard3-p4-01",
+   "options": [
+    "Q1. What is the new boarding time for flight NH212? A. 6:40 p.m. B. 7:15 p.m. C. 7:35 p.m. D. 8:10 p.m.",
+    "Q2. Why was the flight delayed? A. A mechanical inspection B. Bad weather at the destination C. A late incoming aircraft D. A shortage of crew members",
+    "Q3. What can passengers with connections in Singapore do? A. Collect a hotel voucher at Gate 12 B. Rebook at the transfer desk without a fee C. Board an earlier flight to Singapore D. Receive a full refund at the counter"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Attention, passengers traveling on flight NH212 to Singapore, originally scheduled to depart at 7:15 this evening.",
+     "zh": "请注意，乘坐今晚原定7点15分出发前往新加坡的NH212航班的旅客。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Due to an additional mechanical inspection of the aircraft, departure has been postponed by fifty-five minutes.",
+     "zh": "由于飞机需要额外机械检查，出发时间推迟55分钟。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Boarding will now begin at 7:35 at Gate 12, thirty-five minutes before the revised departure time.",
+     "zh": "登机将于7点35分在12号登机口开始，即修订出发时间前35分钟。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Passengers who were planning to connect to another flight in Singapore may rebook their onward journey at the transfer desk at no additional charge.",
+     "zh": "计划在新加坡转机的旅客可在转机柜台免费改订后续行程。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Meal vouchers worth fifteen dollars are available at the information counter for anyone who has not yet collected one.",
+     "zh": "尚未领取的旅客可在问讯柜台领取15美元餐券。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "We sincerely apologize for the inconvenience and will provide another update at 7:00.",
+     "zh": "我们对造成的不便深表歉意，并将于7点再次通报。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题需计算：原出发7:15推迟55分变为8:10，登机提前35分即7:35，选C，8:10是新出发时间非登机。 第二题延误原因是额外机械检查，选A。 第三题转机旅客可在转机柜台免费改订，选B；餐券在问讯柜台而非12号口，A错。听广播要分清出发、登机两个时间。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 机场航班延误广播"
+  },
+  {
+   "answer": "Q1 A / Q2 C / Q3 D",
+   "day": 15,
+   "id": "hard3-p4-02",
+   "options": [
+    "Q1. How much does the basic model cost during the launch promotion? A. 240 dollars B. 300 dollars C. 360 dollars D. 400 dollars",
+    "Q2. What is included with the premium model? A. A two-year warranty B. A free carrying case C. One year of cloud storage D. A spare battery",
+    "Q3. What does the speaker imply about orders placed after Friday? A. They will arrive sooner. B. They cannot be returned. C. They must be paid for in cash. D. They will not receive the discount."
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Thank you all for joining us for the launch of the AeroNote tablet, our lightest model to date at just 420 grams.",
+     "zh": "感谢大家参加AeroNote平板发布会，这是我们迄今最轻的机型，仅420克。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "The basic model normally retails for 300 dollars, but orders placed by this Friday will receive a twenty percent launch discount.",
+     "zh": "基础款正常售价300美元，但本周五前下单可享八折首发优惠。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "The premium model, at 400 dollars before the discount, doubles the storage to 256 gigabytes.",
+     "zh": "高级款折扣前400美元，存储翻倍至256GB。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "It also comes with one year of cloud storage at no extra cost, although the extended warranty remains an optional purchase.",
+     "zh": "它还附赠一年云存储，延保则仍需另购。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Both models will begin shipping next Monday, and early orders should arrive within three business days.",
+     "zh": "两款机型下周一开始发货，早期订单应在三个工作日内送达。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "After Friday, of course, prices return to their regular levels, so we encourage you to act soon.",
+     "zh": "当然，周五后价格恢复原价，建议尽早下单。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题计算：基础款300美元八折为240美元，选A。 第二题高级款附赠一年云存储，选C；延保需另购，A错。 第三题言外之意：周五后恢复原价，即不再享折扣，选D。数字题先记原价与折扣率再算。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 产品发布价格介绍"
+  },
+  {
+   "answer": "Q1 D / Q2 A / Q3 C",
+   "day": 15,
+   "id": "hard3-p4-03",
+   "options": [
+    "Q1. What change has been made to the charity run? A. It has been canceled. B. Its route has been shortened. C. It will be held indoors. D. It will start two hours later.",
+    "Q2. What does the speaker imply about the rain? A. It should stop before the event. B. It will continue all day. C. It has already caused flooding. D. It will make the ground unsafe.",
+    "Q3. What should participants bring? A. A printed registration form B. Cash for the entry fee C. Their race numbers D. A change of clothes"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Good morning, and thank you for registering for Saturday's riverside charity run.",
+     "zh": "早上好，感谢报名周六的河畔慈善跑。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Because heavy rain is forecast until about eight o'clock, we have decided to move the start from nine to eleven.",
+     "zh": "因预报大雨持续到约8点，我们决定将出发时间从9点推迟到11点。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "The route itself remains unchanged, although volunteers will be checking the riverside path once the rain clears.",
+     "zh": "路线不变，不过雨停后志愿者会检查河畔小径。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Please remember to bring the race number that was mailed to you last week, as replacements cannot be issued on the day.",
+     "zh": "请带上上周寄给您的号码布，当天无法补发。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Registration desks will open at ten, an hour before the new start time.",
+     "zh": "签到台10点开放，即新出发时间前一小时。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题出发由9点推迟到11点，即晚两小时，选D；路线不变排除B。 第二题雨预报到8点、之后检查路面，暗示雨会在活动前停，选A。 第三题须带寄到的号码布且当天不补发，选C。注意imply题要从时间安排推断。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 户外活动天气通知"
+  },
+  {
+   "answer": "Q1 A / Q2 C / Q3 A",
+   "day": 15,
+   "id": "hard3-p4-04",
+   "options": [
+    "Q1. Who most likely is the speaker? A. A museum guide B. An art historian C. A security officer D. A visiting artist",
+    "Q2. How old is the oldest item in the exhibition? A. About 200 years B. About 400 years C. About 600 years D. About 800 years",
+    "Q3. What are visitors asked not to do? A. Take photographs with flash B. Touch the glass cases C. Use mobile phones D. Enter the next room alone"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Welcome, everyone. If you could gather around this first display case, we'll begin our tour of the maritime exhibition.",
+     "zh": "欢迎大家。请聚到第一个展柜旁，我们开始参观海事展览。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "The compass in front of you dates from the early fifteenth century, making it roughly six hundred years old.",
+     "zh": "你们面前的罗盘可追溯到15世纪初，约有600年历史。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "It is, in fact, the oldest object in the entire exhibition, older even than the ship models in the next room.",
+     "zh": "事实上它是整个展览最古老的展品，比隔壁房间的船模还要老。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Feel free to take photographs throughout the tour, but please switch off your flash, as bright light can damage the old maps.",
+     "zh": "参观中可拍照，但请关闭闪光灯，强光会损坏古地图。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "We'll spend about twenty minutes in this room before moving on to the navigation instruments.",
+     "zh": "我们将在这个房间停留约20分钟，然后前往导航仪器区。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题身份推断：带领参观、讲解展品的是博物馆导游，选A。 第二题15世纪初约600年且为最古老展品，选C。 第三题可拍照但须关闪光灯，选A；并非禁止拍照本身。身份题抓we'll begin our tour等线索。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 博物馆导览介绍"
+  },
+  {
+   "answer": "Q1 C / Q2 D / Q3 B",
+   "day": 15,
+   "id": "hard3-p4-05",
+   "options": [
+    "Q1. When will the meeting take place? A. Tuesday at 2 p.m. B. Wednesday at 10 a.m. C. Wednesday at 2 p.m. D. Thursday at 10 a.m.",
+    "Q2. Why was the meeting moved? A. The client requested a change. B. The meeting room was unavailable. C. The speaker has a conflicting appointment. D. Several participants are traveling.",
+    "Q3. What does the speaker ask the listener to do? A. Prepare a revised budget B. Confirm attendance by email C. Book a larger room D. Send the presentation in advance"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Hi, David, this is Karen from the planning department, calling about Thursday's budget meeting.",
+     "zh": "你好David，我是企划部的Karen，关于周四的预算会议。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "It was originally set for ten on Thursday morning, but three of the six participants will still be traveling that day.",
+     "zh": "原定周四上午10点，但六名参会者中有三人那天仍在出差。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "So we've brought it forward to Wednesday afternoon at two, in the same room as before.",
+     "zh": "所以我们提前到周三下午2点，地点不变。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "The agenda hasn't changed, and the figures you prepared last week are still the ones we'll be using.",
+     "zh": "议程不变，仍使用你上周准备的数据。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Could you just reply to my email to confirm you can make the new time? Thanks very much.",
+     "zh": "能回复邮件确认新时间可以参加吗？非常感谢。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题会议由周四10点提前到周三下午2点，选C；bring forward是提前的难点表达。 第二题原因是三名参会者在出差，选D。 第三题请回复邮件确认，选B；数据不变排除A。留言题注意原时间与新时间的混淆陷阱。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 会议改期语音留言"
+  },
+  {
+   "answer": "Q1 C / Q2 A / Q3 B",
+   "day": 15,
+   "id": "hard3-p4-06",
+   "options": [
+    "Q1. How long is the express train delayed? A. 15 minutes B. 25 minutes C. 40 minutes D. 55 minutes",
+    "Q2. What is the cause of the disruption? A. Signal problems B. Track maintenance C. A level-crossing accident D. Overcrowding at the station",
+    "Q3. What does the announcer suggest commuters do? A. Take a bus from the station B. Use the local train instead C. Wait on the platform D. Travel after the rush hour"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Here's the latest travel update for commuters heading into the city this morning.",
+     "zh": "以下是今早进城通勤者的最新交通信息。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Signal problems near Central Station mean express trains are running about forty minutes behind schedule.",
+     "zh": "中央站附近信号故障导致特快列车晚点约40分钟。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Local trains, however, are using a different track and are running normally every fifteen minutes.",
+     "zh": "不过普通列车使用另一条轨道，每15分钟正常运行。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "For most passengers, switching to a local train will actually get you into the city sooner than waiting for the express.",
+     "zh": "对多数乘客来说，换乘普通列车反而比等特快更早进城。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Engineers expect the signals to be repaired by nine, well after the morning rush.",
+     "zh": "工程师预计信号9点修复，已过早高峰。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题特快晚点40分钟选C，15分钟是普通列车班次间隔。 第二题原因是信号故障选A。 第三题建议换乘普通列车，选B。数字密集时要把每个数字绑定对象：延误时长与发车间隔不同。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 交通广播列车延误"
+  },
+  {
+   "answer": "Q1 D / Q2 C / Q3 B",
+   "day": 15,
+   "id": "hard3-p4-07",
+   "options": [
+    "Q1. How much does a one-year membership cost with the promotion? A. 480 dollars B. 720 dollars C. 600 dollars D. 540 dollars",
+    "Q2. What does the speaker imply about the joining fee? A. It is higher than usual. B. It will be charged later. C. It is waived this month. D. It applies only to students.",
+    "Q3. When does the new pool open? A. This weekend B. Next month C. In three months D. Next year"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Thinking about getting fit this year? At Pulse Fitness, our annual membership is normally sixty dollars a month.",
+     "zh": "今年想健身吗？Pulse健身房年卡通常每月60美元。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Sign up in January, though, and you'll pay for just nine months while getting the full twelve.",
+     "zh": "但1月报名，只需付9个月费用即可享12个月。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "We're also dropping the usual fifty-dollar joining fee for everyone who registers this month.",
+     "zh": "本月报名者还免除通常50美元的入会费。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "And from next month, members will also have access to our brand-new twenty-five-meter pool.",
+     "zh": "从下个月起，会员还可使用全新的25米泳池。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Visit our website to book a free trial session this weekend.",
+     "zh": "访问网站预订本周末的免费体验课。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题计算：每月60美元付9个月共540美元，选D。 第二题drop the joining fee意为免除入会费，选C。 第三题泳池下个月开放选B，本周末是免费体验课。促销题注意付费月数与使用月数不同。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 健身房会员促销"
+  },
+  {
+   "answer": "Q1 C / Q2 B / Q3 D",
+   "day": 15,
+   "id": "hard3-p4-08",
+   "options": [
+    "Q1. How long will the reading room be closed? A. Two weeks B. One month C. Six weeks D. Two months",
+    "Q2. What does the speaker imply about borrowing books? A. It will stop completely. B. It will continue in another area. C. It will be limited to students. D. It will require a fee.",
+    "Q3. What will be new after the renovation? A. A café B. Longer opening hours C. A children's section D. Group study rooms"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "We would like to inform library users that the main reading room will close for renovation from Monday.",
+     "zh": "通知图书馆用户，主阅览室周一起关闭装修。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "The work is expected to take six weeks, during which the room's lighting and seating will be completely replaced.",
+     "zh": "工程预计六周，期间更换全部照明和座椅。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Borrowing and returns will continue as usual at the desk in the entrance hall, so there is no need to stock up on books.",
+     "zh": "借还书在入口大厅服务台照常进行，无需囤书。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "When the room reopens, it will include four soundproof group study rooms that can be booked online.",
+     "zh": "重新开放后将新增四间隔音小组学习室，可在线预订。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "We appreciate your patience while we improve the facilities.",
+     "zh": "感谢您在设施改善期间的耐心。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题装修六周选C。 第二题借还书在入口大厅照常，暗示借书在其他区域继续，选B。 第三题新增四间隔音小组学习室，选D。imply题常以so there is no need等句暗示服务未中断。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 图书馆装修通知"
+  },
+  {
+   "answer": "Q1 A / Q2 B / Q3 D",
+   "day": 15,
+   "id": "hard3-p4-09",
+   "options": [
+    "Q1. Who most likely is the speaker? A. The conference organizer B. A journalist C. The keynote speaker D. A sponsor representative",
+    "Q2. What is Dr. Lee known for? A. Founding a software company B. Research on battery technology C. Writing a best-selling novel D. Designing electric vehicles",
+    "Q3. What will happen after the speech? A. A book signing B. A panel discussion C. A networking lunch D. A question-and-answer session"
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Good morning, and welcome to the second day of the Clean Energy Summit.",
+     "zh": "早上好，欢迎参加清洁能源峰会第二天议程。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "It is my great pleasure to introduce our keynote speaker, Dr. Sarah Lee of the National Energy Institute.",
+     "zh": "非常荣幸介绍主旨演讲嘉宾，国家能源研究所的Sarah Lee博士。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Dr. Lee's research on solid-state batteries has been cited more than ten thousand times and earned her last year's Innovation Prize.",
+     "zh": "Lee博士的固态电池研究被引用一万多次，并获去年创新奖。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "She will speak for about forty minutes, after which we will open the floor to your questions.",
+     "zh": "她将演讲约40分钟，之后开放提问。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_f",
+     "text": "Please join me in giving her a warm welcome.",
+     "zh": "请与我一起热烈欢迎她。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题身份推断：主持欢迎并介绍嘉宾的是会议组织者，选A。 第二题她以固态电池研究闻名，选B。 第三题演讲后open the floor to questions即问答环节，选D。注意introduce的对象不是说话人本人。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 会议主旨演讲介绍"
+  },
+  {
+   "answer": "Q1 D / Q2 A / Q3 B",
+   "day": 15,
+   "id": "hard3-p4-10",
+   "options": [
+    "Q1. Until what time is breakfast served on weekends? A. 9:30 B. 10:00 C. 10:30 D. 11:00",
+    "Q2. Why is the fitness center closed? A. Equipment is being replaced. B. It is being painted. C. A private event is being held. D. Staff are on strike.",
+    "Q3. What does the speaker imply about the pool? A. It is larger than the fitness center. B. It can be used instead of the gym. C. It will close next week. D. It requires a reservation."
+   ],
+   "part": 4,
+   "segments": [
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Good evening, and welcome to the Harbor View Hotel. A few notices for our guests.",
+     "zh": "晚上好，欢迎入住海景酒店。以下通知请留意。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Breakfast is served in the ground-floor restaurant from six thirty until nine thirty on weekdays.",
+     "zh": "早餐在底楼餐厅供应，工作日6点半到9点半。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "On Saturdays and Sundays, we extend that by ninety minutes for those who prefer a slower start.",
+     "zh": "周六周日延长90分钟，方便想晚起的客人。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "Please note that the fitness center is closed this week while new equipment is installed.",
+     "zh": "请注意健身中心本周关闭，正在安装新设备。"
+    },
+    {
+     "kind": "stem",
+     "speaker": "en_m",
+     "text": "In the meantime, the pool on the third floor remains open until ten each evening.",
+     "zh": "在此期间，三楼泳池每晚开放至10点。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题计算：工作日到9:30，周末延长90分钟即到11:00，选D。 第二题健身中心因安装新设备关闭，选A。 第三题in the meantime泳池照常开放，暗示可替代健身，选B。时间计算题先锚定基准再加延长量。",
+     "zh": ""
+    }
+   ],
+   "title": "难题3 Part4 · 酒店早餐与设施通知"
+  },
+  {
+   "id": "hard3-p5-01",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 合规要求",
+   "grammar": "固定搭配 comply with",
+   "options": [
+    "A. comply",
+    "B. conform",
+    "C. adhere",
+    "D. abide"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "All contractors must comply with the safety regulations issued by the city.",
+     "zh": "所有承包商必须遵守市政府发布的安全规定。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "comply with 是固定搭配，意为遵守；conform 多接 to，adhere 接 to，abide 接 by，三者都不能直接接 with，故选 A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-02",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 预算审批",
+   "grammar": "被动语态",
+   "options": [
+    "A. approving",
+    "B. approved",
+    "C. approve",
+    "D. approval"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The revised budget was approved by the board after a lengthy discussion.",
+     "zh": "修订后的预算经董事会长时间讨论后获得批准。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "主语 budget 与 approve 是被动关系，且有 was 和 by 短语，需过去分词 approved；approving 为主动，approve 为原形，approval 为名词，故选 B。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-03",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 截止期限",
+   "grammar": "介词 no later than",
+   "options": [
+    "A. until",
+    "B. by",
+    "C. no later than",
+    "D. within"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Applications must be submitted no later than March 15 to be considered.",
+     "zh": "申请必须在3月15日之前提交才会被考虑。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "no later than 意为不迟于，强调截止点；until 表持续到某时，by 虽可表期限但不如 no later than 精确对应 must 语境，within 需接时间段，故选 C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-04",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 产品发布",
+   "grammar": "词义辨析 postpone",
+   "options": [
+    "A. cancel",
+    "B. delay",
+    "C. suspend",
+    "D. postpone"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The company decided to postpone the product launch until the software is fully tested.",
+     "zh": "公司决定推迟产品发布，直到软件完成全面测试。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "postpone 指推迟到以后再做；cancel 是取消，delay 强调延误造成迟到，suspend 是暂停，语境为改期发布，故选 D，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-05",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 员工培训",
+   "grammar": "不定式作目的",
+   "options": [
+    "A. improving",
+    "B. to improve",
+    "C. improved",
+    "D. improve"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The firm offers workshops to improve employees' communication skills.",
+     "zh": "公司举办研讨会以提高员工的沟通技巧。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "此处表目的，用不定式 to improve；improving 需介词或作定语，improved 为分词，improve 原形不能直接作目的状语，故选 B。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-06",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 销售增长",
+   "grammar": "比较级",
+   "options": [
+    "A. higher",
+    "B. more higher",
+    "C. highest",
+    "D. highly"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Sales this quarter were significantly higher than those of the previous quarter.",
+     "zh": "本季度销售额明显高于上一季度。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "句中有 than，需比较级 higher；more higher 重复比较错误，highest 为最高级需 the，highly 为副词，故选 A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-07",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 合同条款",
+   "grammar": "关系代词 which",
+   "options": [
+    "A. who",
+    "B. whose",
+    "C. whom",
+    "D. which"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The contract, which was signed last month, includes a confidentiality clause.",
+     "zh": "上个月签署的合同包含保密条款。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "先行词 contract 是物，关系代词用 which；who/whom 指人，whose 表所属，后接名词，故选 D，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-08",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 会议安排",
+   "grammar": "虚拟语气 suggest",
+   "options": [
+    "A. attends",
+    "B. attended",
+    "C. attend",
+    "D. attending"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The manager suggested that everyone attend the briefing on Friday.",
+     "zh": "经理建议所有人参加周五的简报会。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "suggest 后 that 从句用虚拟语气，动词原形 attend，everyone 虽为单数也不加 s；attends/attended/attending 均不符合，故选 C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-09",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 库存管理",
+   "grammar": "量词 few/little",
+   "options": [
+    "A. few",
+    "B. little",
+    "C. a few",
+    "D. much"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Few items remain in stock, so a new order should be placed soon.",
+     "zh": "库存所剩无几，应尽快下新订单。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "items 可数复数，用 few 表很少几乎没有；little 修饰不可数，a few 表有一些语气肯定，much 修饰不可数，故选 A，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-10",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 客户满意",
+   "grammar": "词性选择 satisfaction",
+   "options": [
+    "A. satisfy",
+    "B. satisfaction",
+    "C. satisfied",
+    "D. satisfying"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Customer satisfaction is the top priority for our service team.",
+     "zh": "客户满意度是我们服务团队的首要任务。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "句首需名词作主语，satisfaction 为名词；satisfy 动词，satisfied/satisfying 形容词，均不能作主语中心词，故选 B。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-11",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 出差报销",
+   "grammar": "介词 in accordance with",
+   "options": [
+    "A. according",
+    "B. accordance",
+    "C. in accordance with",
+    "D. accordance with"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Travel expenses will be reimbursed in accordance with company policy.",
+     "zh": "差旅费将按照公司政策报销。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "in accordance with 是固定短语意为按照；according 需加 to，accordance 单独或 accordance with 均不完整，故选 C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-12",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 项目进度",
+   "grammar": "现在完成时",
+   "options": [
+    "A. completes",
+    "B. completed",
+    "C. complete",
+    "D. has completed"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The team has completed the first phase ahead of schedule.",
+     "zh": "团队已提前完成第一阶段。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "强调已完成且与现在相关，用现在完成时 has completed；completes 为一般现在，completed 缺助动词，complete 原形不对，故选 D。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-13",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 价格调整",
+   "grammar": "副词修饰形容词",
+   "options": [
+    "A. slight",
+    "B. slightly",
+    "C. slightness",
+    "D. more slight"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Prices will be slightly higher starting next month.",
+     "zh": "从下个月起价格将略有上涨。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "修饰比较级 higher 需副词 slightly；slight 形容词，slightness 名词，more slight 不能修饰 higher，故选 B。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-14",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 新员工",
+   "grammar": "介词 responsible for",
+   "options": [
+    "A. responsible for",
+    "B. responsible to",
+    "C. responsible of",
+    "D. responsible with"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "She is responsible for training new employees in the department.",
+     "zh": "她负责培训部门的新员工。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "be responsible for 是固定搭配意为负责；responsible to 指对某人负责，of/with 搭配错误，故选 A，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-15",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 设备维护",
+   "grammar": "使役动词 have",
+   "options": [
+    "A. repair",
+    "B. repairing",
+    "C. to repair",
+    "D. repaired"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "We had the printer repaired by a technician yesterday.",
+     "zh": "我们昨天请技术人员修理了打印机。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "have something done 表请人做某事，printer 与 repair 被动，用过去分词 repaired；其余形式不符合该结构，故选 D。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-16",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 市场调研",
+   "grammar": "连接词 although",
+   "options": [
+    "A. Despite",
+    "B. Because",
+    "C. Although",
+    "D. Unless"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Although the survey was brief, it revealed useful insights.",
+     "zh": "尽管调查简短，却揭示了有用见解。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "后接完整句子表让步用 Although；Despite 后接名词或动名词，Because 表原因，Unless 表除非，故选 C，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-17",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 办公室搬迁",
+   "grammar": "将来进行时",
+   "options": [
+    "A. will be moving",
+    "B. move",
+    "C. moved",
+    "D. moves"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "We will be moving to a larger office next month.",
+     "zh": "我们下个月将搬到更大的办公室。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "表将来某时正在进行的计划动作用 will be moving；move/moves 为一般现在，moved 为过去，均不合时间状语，故选 A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-18",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 质量检查",
+   "grammar": "分词作定语",
+   "options": [
+    "A. inspecting",
+    "B. inspected",
+    "C. inspect",
+    "D. inspection"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Products inspected by the quality team are shipped the same day.",
+     "zh": "经质检团队检查的产品当天发货。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "products 与 inspect 被动，用过去分词 inspected 作后置定语；inspecting 表主动，inspect 原形，inspection 名词，故选 B。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-19",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 招聘启事",
+   "grammar": "词义 qualified",
+   "options": [
+    "A. qualifying",
+    "B. qualification",
+    "C. qualified",
+    "D. qualify"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Only qualified candidates will be contacted for an interview.",
+     "zh": "只有符合资格的候选人才会被联系面试。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "修饰 candidates 需形容词 qualified 意为合格的；qualifying 多作定语表资格赛，qualification 名词，qualify 动词，故选 C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-20",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 财务报告",
+   "grammar": "主谓一致",
+   "options": [
+    "A. show",
+    "B. showing",
+    "C. shown",
+    "D. shows"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The report shows a steady increase in revenue this year.",
+     "zh": "报告显示今年收入稳步增长。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "主语 report 单数，谓语用 shows；show 为复数形式，showing/shown 非谓语，不能独立作谓语，故选 D，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-21",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 合作伙伴",
+   "grammar": "介词 in charge of",
+   "options": [
+    "A. in charge for",
+    "B. in charge of",
+    "C. charge of",
+    "D. charged of"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "Mr. Lee is in charge of negotiations with overseas partners.",
+     "zh": "李先生负责与海外伙伴谈判。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "in charge of 是固定短语意为负责；in charge for、charge of、charged of 均搭配错误，故选 B，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-22",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 软件更新",
+   "grammar": "条件句 if",
+   "options": [
+    "A. update",
+    "B. will update",
+    "C. updated",
+    "D. updates"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "If you update the software, the error should disappear.",
+     "zh": "如果你更新软件，错误应该会消失。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "真实条件句 if 从句用一般现在时 update，主句 should；will update 不用于 if 从句，updated/updates 主谓或时态不合，故选 A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-23",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 广告投放",
+   "grammar": "词义辨析 effective",
+   "options": [
+    "A. efficient",
+    "B. affective",
+    "C. defective",
+    "D. effective"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The new advertisement proved effective in attracting younger customers.",
+     "zh": "新广告在吸引年轻客户方面很有效。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "effective 意为有效的达到效果；efficient 指效率高，affective 指情感的，defective 指有缺陷的，故选 D。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-24",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 仓库扩建",
+   "grammar": "不定式作定语",
+   "options": [
+    "A. expand",
+    "B. expanding",
+    "C. to expand",
+    "D. expanded"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The company has plans to expand its warehouse next year.",
+     "zh": "公司计划明年扩建仓库。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "plans 后接不定式 to expand 作定语表内容；expand 原形、expanding、expanded 均不能直接修饰 plans，故选 C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-25",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 客户投诉",
+   "grammar": "介词 regarding",
+   "options": [
+    "A. regarding",
+    "B. regard",
+    "C. regarded",
+    "D. regards"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "We received several complaints regarding the delivery delay.",
+     "zh": "我们收到多起关于配送延误的投诉。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "regarding 是介词意为关于；regard 动词或名词，regarded 过去分词，regards 第三人称，均不能作介词，故选 A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-26",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 员工福利",
+   "grammar": "平行结构",
+   "options": [
+    "A. health insurance, paid leave, and bonus giving",
+    "B. health insurance, paid leave, and bonuses",
+    "C. health insurance, paying leave, and bonuses",
+    "D. health insurance, paid leave, and to give bonuses"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The company provides health insurance, paid leave, and bonuses to employees.",
+     "zh": "公司为员工提供健康保险、带薪假和奖金。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "并列三项需词性一致，均为名词短语的 A 符合平行结构；其余含动名词或不定式，结构不一致，故选 B，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-27",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 数据分析",
+   "grammar": "副词位置",
+   "options": [
+    "A. analyzed carefully data",
+    "B. careful analyzed",
+    "C. carefully analyzed",
+    "D. analyze carefully"
+   ],
+   "answer": "C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The data was carefully analyzed before the presentation.",
+     "zh": "数据在汇报前经过仔细分析。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "被动结构 was 与过去分词间放副词 carefully analyzed；careful 形容词错误，其余语序或时态不对，故选 C，判断时要结合句意、搭配和语法结构综合排除干扰项。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-28",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 供应商选择",
+   "grammar": "最高级",
+   "options": [
+    "A. reliable",
+    "B. more reliable",
+    "C. reliably",
+    "D. most reliable"
+   ],
+   "answer": "D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "We chose the most reliable supplier among the three candidates.",
+     "zh": "我们在三家候选供应商中选了最可靠的。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "三者比较且有 the，用最高级 most reliable；reliable 原级，more reliable 比较级，reliably 副词，故选 D。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-29",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 会议纪要",
+   "grammar": "过去完成时",
+   "options": [
+    "A. sends",
+    "B. had sent",
+    "C. sent",
+    "D. send"
+   ],
+   "answer": "B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "By the time the meeting ended, she had sent the minutes to all attendees.",
+     "zh": "会议结束时，她已把纪要发给所有与会者。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "by the time 过去时，发送在此之前完成，用过去完成时 had sent；sends/send 时态不对，sent 不能表先后，故选 B。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p5-30",
+   "day": 15,
+   "part": 5,
+   "title": "难题冲刺3 Part 5 · 环保政策",
+   "grammar": "词义辨析 reduce",
+   "options": [
+    "A. reduce",
+    "B. reuse",
+    "C. recycle",
+    "D. refuse"
+   ],
+   "answer": "A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "answer",
+     "text": "The factory aims to reduce waste by improving its production process.",
+     "zh": "工厂旨在通过改进生产流程减少废弃物。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "reduce 意为减少数量；reuse 再利用，recycle 回收，refuse 拒绝，与 waste 搭配表减少用 reduce，故选 A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "answer": "Q1 B / Q2 C / Q3 A / Q4 D",
+   "day": 15,
+   "id": "hard3-p6-01",
+   "options": [
+    "Q1. [句子插入] A. As a result, employees will no longer be required to use passwords when signing in.  B. Although the additional step may seem inconvenient at first, it should take less than a minute once the application has been configured.  C. In fact, the office will remain closed to all staff until the new system is replaced.  D. For example, several former employees were recently invited to test the application.",
+    "Q2. A. renewed  B. delegated  C. revoked  D. monitored",
+    "Q3. A. have been installed  B. installs  C. installing  D. be install",
+    "Q4. A. Unless  B. Despite  C. Whereas  D. Should"
+   ],
+   "part": 6,
+   "segments": [
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Effective April 1, all employees who access internal systems from outside the office will be required to use the company's new authentication application.",
+     "zh": "自4月1日起，所有从办公室外访问内部系统的员工都必须使用公司新的身份验证应用程序。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The change follows a security review that found several accounts had remained active after their temporary passwords expired.",
+     "zh": "此次变更源于一次安全审查；审查发现，几个账户在临时密码过期后仍处于启用状态。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Under the new procedure, employees will enter their password and then approve a notification sent to a registered mobile device.",
+     "zh": "按照新流程，员工需输入密码，然后批准发送到已注册移动设备上的通知。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Although the additional step may seem inconvenient at first, it should take less than a minute once the application has been configured.",
+     "zh": "尽管这一额外步骤起初可能显得不便，但应用程序配置完成后，整个过程应不到一分钟。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "To avoid an interruption in access, please complete the setup no later than March 25.",
+     "zh": "为避免访问中断，请不迟于3月25日完成设置。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Access through the older verification method will be revoked after March 31.",
+     "zh": "3月31日后，通过旧验证方式获得的访问权限将被撤销。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "By the same deadline, the application must have been installed on every company-issued laptop.",
+     "zh": "到同一截止日期，该应用程序必须已经安装在每一台公司配发的笔记本电脑上。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Should an employee encounter a technical problem during setup, the help desk can provide assistance by phone or video call.",
+     "zh": "如果员工在设置过程中遇到技术问题，服务台可通过电话或视频通话提供帮助。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Managers are asked to confirm that all members of their teams have completed the transition before the end of the month.",
+     "zh": "请各位经理在本月底前确认其团队所有成员均已完成过渡。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题句子插入：空前介绍新增验证步骤，空后要求3月25日前完成设置，B先承认不便、再说明配置后很快，衔接最自然；A说不再需要密码，与前文矛盾，C、D均偏离主题。第二题旧方式的访问权限在截止日后应被撤销，用revoked；renewed是续期，delegated是委派，monitored是监控。第三题by the same deadline表示到截止时必须已经完成，且application是被安装，故用must have been installed。第四题Should置于句首构成条件倒装，相当于If an employee should encounter；despite后不能直接接完整句，unless与whereas语义不合。",
+     "zh": ""
+    }
+   ],
+   "title": "难题冲刺3 Part 6 · 政策通知：远程访问安全（含句子插入）"
+  },
+  {
+   "answer": "Q1 A / Q2 D / Q3 B / Q4 C",
+   "day": 15,
+   "id": "hard3-p6-02",
+   "options": [
+    "Q1. [句子插入] A. This phased schedule was chosen specifically to minimize disruption for guests with existing reservations.  B. Consequently, the hotel will stop accepting reservations for the next two years.  C. Nevertheless, all guest rooms were renovated during the previous winter.  D. In contrast, the new restaurant will serve breakfast only to local residents.",
+    "Q2. A. amplify  B. circulate  C. overlook  D. absorb",
+    "Q3. A. transforms  B. will have been transformed  C. has transform  D. was being transform",
+    "Q4. A. Because of  B. In spite  C. Although  D. Unless"
+   ],
+   "part": 6,
+   "segments": [
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The Harborview Hotel announced on Monday that it will begin an extensive renovation of its guest rooms and lobby next month.",
+     "zh": "海港景酒店周一宣布，将于下月开始对客房和大堂进行大规模翻新。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Rooms will be taken out of service one floor at a time, allowing the hotel to remain open throughout the project.",
+     "zh": "客房将逐层停止使用，从而使酒店在整个工程期间保持营业。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "This phased schedule was chosen specifically to minimize disruption for guests with existing reservations.",
+     "zh": "选择这种分阶段安排，正是为了尽量减少对已有预订客人的干扰。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The renovated rooms will feature thicker windows and wall insulation designed to absorb noise from the street below.",
+     "zh": "翻新后的客房将配备更厚的窗户和墙体隔音材料，旨在吸收下方街道的噪声。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Local artists have also been commissioned to create artwork reflecting the city's maritime history.",
+     "zh": "酒店还委托当地艺术家创作反映该市海洋历史的艺术作品。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "By the time the summer travel season begins, the lobby will have been transformed into a brighter space with additional seating and a small café.",
+     "zh": "到夏季旅游旺季开始时，大堂将已被改造成一个更明亮的空间，并增设座位和一家小咖啡馆。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Although construction noise may occasionally be heard during daytime hours, guests staying on floors adjacent to the work area will receive discounted rates.",
+     "zh": "尽管白天偶尔可能听到施工噪声，住在施工区相邻楼层的客人将享受折扣房价。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The entire renovation is expected to be completed by November, well ahead of the city's annual winter festival.",
+     "zh": "整个翻新工程预计将于11月完成，远早于该市一年一度的冬季节庆。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题空前说逐层停用、酒店照常营业，A解释分阶段安排是为了减少对客人的干扰，逻辑最完整；B与照常营业矛盾，C与即将翻新矛盾，D谈餐厅与上下文无关。第二题隔音材料的作用是吸收噪声，用absorb；amplify是放大，circulate是使循环，overlook是俯瞰或忽略。第三题by the time加将来时间点，表示届时已经完成，且lobby被改造，用将来完成被动式will have been transformed。第四题前后是让步关系，后接完整句子，用Although；because of后接名词短语，in spite须与of连用，unless表示除非，语义不合。",
+     "zh": ""
+    }
+   ],
+   "title": "难题冲刺3 Part 6 · 新闻稿：酒店分阶段翻新（含句子插入）"
+  },
+  {
+   "answer": "Q1 C / Q2 A / Q3 D / Q4 B",
+   "day": 15,
+   "id": "hard3-p6-03",
+   "options": [
+    "Q1. A. inventory  B. deadline  C. bottleneck  D. warranty",
+    "Q2. [句子插入] A. Staff will therefore be reassigned to exception handling and quality checks rather than removed from the operation.  B. For this reason, all incoming shipments will be refused until further notice.  C. In other words, employees will no longer need to attend any training sessions.  D. By contrast, the pilot program increased processing errors by eighteen percent.",
+    "Q3. A. reduce  B. were reduce  C. had reducing  D. have been reduced",
+    "Q4. A. in spite of  B. subject to  C. instead of  D. regardless"
+   ],
+   "part": 6,
+   "segments": [
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Beginning in June, the distribution center will introduce automated scanners and sorting equipment on the first two floors.",
+     "zh": "从6月开始，配送中心将在一、二楼引入自动扫描仪和分拣设备。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The new system is expected to eliminate the bottleneck that forms whenever several large shipments arrive at the same time.",
+     "zh": "新系统预计将消除多批大型货物同时到达时形成的瓶颈。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Routine sorting will be handled by machines, while employees will focus on damaged packages and orders requiring special documentation.",
+     "zh": "常规分拣将由机器处理，员工则专注于破损包裹和需要特殊文件的订单。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Staff will therefore be reassigned to exception handling and quality checks rather than removed from the operation.",
+     "zh": "因此，员工将被重新分配到异常处理和质量检查岗位，而不是被裁撤出运营团队。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Training sessions for the revised roles will be held during regular shifts throughout May.",
+     "zh": "针对调整后岗位的培训将在整个5月的正常班次期间举行。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Since the pilot program began in January, processing errors have been reduced by eighteen percent.",
+     "zh": "自试点项目1月启动以来，处理错误已减少了18%。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The full rollout will proceed floor by floor, subject to a final safety inspection by the facilities team.",
+     "zh": "全面推广将逐层进行，但须以设施团队的最终安全检查为条件。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Supervisors should report any concerns about staffing levels to the operations manager by Friday.",
+     "zh": "主管应在周五前向运营经理报告任何有关人员配置水平的担忧。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题多批货物同时到达造成流程堵塞，bottleneck指瓶颈；inventory是库存，deadline是截止日期，warranty是保修。第二题空前说机器做常规分拣、员工处理特殊情况，空后安排新岗位培训，A说明员工转岗而非被裁，承接最自然；B拒绝所有货物、C取消培训均与后文矛盾，D与错误减少18%的结果相反。第三题since加过去时间点且影响持续至今，errors是被减少，用现在完成被动式have been reduced。第四题subject to表示以……为条件、须经……，符合先检查再推广；in spite of表让步，instead of表替代，regardless通常需与of连用。",
+     "zh": ""
+    }
+   ],
+   "title": "难题冲刺3 Part 6 · 内部备忘录：仓库自动化（含句子插入）"
+  },
+  {
+   "answer": "Q1 D / Q2 B / Q3 C / Q4 A",
+   "day": 15,
+   "id": "hard3-p6-04",
+   "options": [
+    "Q1. [句子插入] A. Successful applicants will be notified by email within six weeks of the closing date.  B. The program was originally established to support large manufacturing companies.  C. Applicants may also submit photographs of their business premises if they wish.  D. Applications that omit the required financial statements will not be reviewed, even if they are submitted before the deadline.",
+    "Q2. A. reluctant  B. eligible  C. accustomed  D. equivalent",
+    "Q3. A. gives  B. given  C. have received  D. receiving",
+    "Q4. A. Because  B. Despite  C. Unless  D. Provided"
+   ],
+   "part": 6,
+   "segments": [
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The city has opened applications for a new grant program intended to help small businesses reduce their energy costs.",
+     "zh": "该市已开放一项新补助金计划的申请，旨在帮助小企业降低能源成本。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Businesses with fewer than fifty employees are eligible to apply, provided that they have operated within the city for at least two years.",
+     "zh": "员工少于50人的企业有资格申请，前提是已在本市经营至少两年。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Applicants must describe the equipment they plan to replace and estimate the savings expected during the first year.",
+     "zh": "申请人必须说明计划更换的设备，并估算第一年预计节省的费用。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Applications that omit the required financial statements will not be reviewed, even if they are submitted before the deadline.",
+     "zh": "缺少所需财务报表的申请将不予审查，即使在截止日期前提交也是如此。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "The final deadline is September 15, although applications received by August 1 were given priority during the initial review.",
+     "zh": "最终截止日期为9月15日，不过8月1日前收到的申请在初步审查中获得了优先处理。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "If an application had been submitted by the early deadline, the applicant would have received priority consideration.",
+     "zh": "如果申请在提前截止日期前提交，申请人本会获得优先考虑。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "Because demand is expected to exceed the available funding, some qualified proposals may be placed on a waiting list.",
+     "zh": "由于预计需求将超过可用资金，一些符合条件的提案可能会被列入候补名单。"
+    },
+    {
+     "kind": "passage",
+     "speaker": "en_f",
+     "text": "A workshop explaining the application process will be held at the public library next Tuesday evening.",
+     "zh": "下周二晚上将在公共图书馆举办一场说明申请流程的讲座。"
+    },
+    {
+     "kind": "explain",
+     "speaker": "zh_f",
+     "text": "第一题空前列出申请材料要求，空后转入截止日期，D强调缺财务报表不予审查，是对材料要求的补充；A谈结果通知过早，B与扶持小企业矛盾，C的照片并非必需信息。第二题eligible表示符合资格，常与to apply连用；reluctant是不情愿，accustomed是习惯于，equivalent是等同的。第三题If加过去完成被动式表示与过去事实相反的虚拟条件，主句用would have加过去分词，故选have received。第四题需求超过资金是部分提案候补的原因，用Because引导原因状语从句；despite后接名词或动名词，unless表除非，provided通常与that连用表条件，均不合。",
+     "zh": ""
+    }
+   ],
+   "title": "难题冲刺3 Part 6 · 申请通知：小企业补助金（含句子插入）"
+  },
+  {
+   "id": "hard3-p7-01",
+   "day": 15,
+   "part": 7,
+   "title": "Memorandum: Revised Hybrid Work and Expense Policy",
+   "options": [
+    "Q1. What is the main purpose of the memorandum? A. To explain changes to remote work and related expenses B. To announce a new office location C. To recruit client-facing staff D. To report productivity data from the past six months",
+    "Q2. According to the memorandum, which employee is NOT eligible for the standard remote arrangement? A. An employee whose manager approved a schedule B. An employee in a client-facing role on a day without meetings C. An employee still in the probationary period D. An employee who uses the company VPN",
+    "Q3. What can be inferred about the 30,000 yen stipend? A. It must be repaid if an employee works on site B. It can be used for monthly internet bills in full C. It is paid every month for six months D. Purchased equipment does not become the employee's personal property",
+    "Q4. The word 'offset' in the memorandum is closest in meaning to A. delay B. compensate for C. record accurately D. increase sharply",
+    "Q5. Why are questions directed to Human Resources? A. To ensure exceptions are treated in the same way in every department B. Because managers do not hold weekly check-ins C. Because only HR can approve VPN access D. To reduce productivity data collection"
+   ],
+   "answer": "Q1 A / Q2 C / Q3 D / Q4 B / Q5 A",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "To: All Department Heads From: Office of Human Resources Date: March 3 Subject: Revised Hybrid Work and Expense Policy Effective April 1",
+     "zh": "收件人：各部门主管；发件人：人力资源办公室；日期：3月3日；主题：4月1日起修订混合办公与费用政策。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Beginning April 1, employees who have completed their probationary period may work remotely up to two days per week, provided their manager approves a written schedule in advance.",
+     "zh": "自4月1日起，已通过试用期的员工经经理事先批准书面日程后，每周最多可远程办公两天。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Employees in client-facing roles, however, must be present on site on days when in-person meetings are scheduled, even if those days were originally designated as remote days.",
+     "zh": "然而，面向客户岗位的员工在安排了线下会议的日子必须到场，即使那些日子原定为远程日。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Requests for a third remote day will be considered only when a documented medical need or a temporary caregiving responsibility makes commuting unusually difficult.",
+     "zh": "只有当有证明的医疗需求或临时照护责任使通勤异常困难时，才会考虑第三个远程日的申请。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The company will provide a one-time stipend of 30,000 yen toward home-office equipment, but receipts must be submitted within sixty days of purchase and the equipment remains company property.",
+     "zh": "公司将提供一次性3万日元居家办公设备补贴，但须在购买后60天内提交收据，且设备仍属公司财产。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Monthly internet costs will no longer be reimbursed separately, as the stipend is intended to offset general home-office expenses rather than cover recurring bills in full.",
+     "zh": "每月网络费用将不再单独报销，因为该补贴旨在抵消一般居家办公开支，而非全额覆盖经常性账单。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "To protect confidential information, remote workers must use the company VPN, refrain from printing client documents at home, and store paper files in a locked drawer when not in use.",
+     "zh": "为保护机密信息，远程员工必须使用公司VPN，不得在家打印客户文件，不使用时将纸质文件存放在上锁抽屉中。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Managers are expected to evaluate remote staff by measurable outcomes rather than by hours visible online, and to hold a brief weekly check-in with each remote employee.",
+     "zh": "经理应以可衡量成果而非在线可见时长评估远程员工，并与每名远程员工每周简短沟通一次。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "A review after six months will determine whether the two-day limit should be retained, expanded, or withdrawn, based on productivity data and employee feedback.",
+     "zh": "六个月后将根据生产率数据和员工反馈，审查两天上限应保留、扩大还是取消。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Questions should be directed to Human Resources, not to individual managers, so that exceptions are handled consistently across departments.",
+     "zh": "疑问应向人力资源部门提出，而非个别经理，以便各部门一致处理例外情况。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "逐题定位：Q1看主题，内容是远程办公与费用政策修订，选A；Q2为否定题，第二句限定已过试用期者才可申请，故C不符合；Q3推断题，设备仍属公司财产，即非个人所有，D为同义改写，其余过度推断；Q4词汇题，目标词在语境中指抵消一般开支，选B；Q5末句说明集中咨询是为一致处理例外，A准确改写。注意限定与转折词。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-02",
+   "day": 15,
+   "part": 7,
+   "title": "Product Safety Notice: AquaPure Water Heaters",
+   "options": [
+    "Q1. What is the notice mainly about? A. The launch of the AP-60 model B. A change in retailer opening hours C. A voluntary recall and free repair or refund D. The results of a completed internal investigation",
+    "Q2. Which of the following is NOT stated about the defect? A. It led to fires and property damage B. It caused overheating in reported cases C. It involved a thermostat that failed to shut off D. It was linked to units from one plant",
+    "Q3. What are owners advised to do first? A. Remove the side panel B. Post the notice at a service counter C. Replace the pressure-relief valve themselves D. Turn off the power and stop using the hot water",
+    "Q4. The word 'dispatching' is closest in meaning to A. repairing B. sending out C. refunding D. inspecting",
+    "Q5. What can be inferred about customers who choose a refund? A. They will also recover third-party installation costs B. They must wait forty-five minutes for a technician C. They may keep using the heater until June 30 D. They receive the purchase price but not every related expense"
+   ],
+   "answer": "Q1 C / Q2 A / Q3 D / Q4 B / Q5 D",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "NorthPeak Appliances is voluntarily recalling approximately 18,000 AquaPure electric water heaters, models AP-40 and AP-55, sold between June 2023 and November 2024.",
+     "zh": "NorthPeak电器自愿召回约18000台AquaPure电热水器，型号AP-40和AP-55，售于2023年6月至2024年11月之间。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The company has received twelve reports of a thermostat failing to shut off, causing water to overheat and, in two cases, minor burns when hot water was discharged.",
+     "zh": "公司收到12起温控器未能关闭的报告，导致水过热，其中两起在热水排出时造成轻微烫伤。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "No fires or property damage have been reported, and the defect appears to be limited to units manufactured at one plant during a three-month period.",
+     "zh": "尚未报告火灾或财产损失，缺陷似乎仅限于一家工厂在三个月期间生产的机型。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Owners should immediately switch off the power supply to the heater and avoid using hot water from the unit until a free repair has been completed.",
+     "zh": "用户应立即切断热水器电源，在免费维修完成前避免使用该机热水。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "A certified technician will replace the thermostat and inspect the pressure-relief valve at no charge, a visit that typically takes less than forty-five minutes.",
+     "zh": "认证技术人员将免费更换温控器并检查泄压阀，该上门服务通常不到45分钟。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Customers who prefer not to wait for a repair may instead return the unit for a full refund of the purchase price, although installation fees paid to third parties will not be reimbursed.",
+     "zh": "不愿等待维修的客户可改为退回机器获得全额购买价退款，但支付给第三方的安装费不予报销。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "To arrange service, owners must provide the serial number printed on the side panel, which allows the company to confirm whether a unit is affected before dispatching a technician.",
+     "zh": "安排服务时，用户须提供侧面板上的序列号，以便公司在派遣技术人员前确认机器是否受影响。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Retailers have been instructed to remove unsold AP-40 and AP-55 heaters from shelves and to post this notice at service counters until June 30.",
+     "zh": "零售商已被要求将未售出的AP-40和AP-55热水器下架，并在6月30日前在服务柜台张贴本通知。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "NorthPeak emphasized that newer models, including the AP-60 introduced in January, use a different thermostat design and are not covered by this recall.",
+     "zh": "NorthPeak强调，包括1月推出的AP-60在内的新型号采用不同温控器设计，不在此次召回范围内。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The company apologized for the inconvenience and said it would publish the results of its internal investigation once the review is complete.",
+     "zh": "公司对不便表示歉意，并称内部调查审查完成后将公布结果。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "逐题定位：Q1首句说明自愿召回，后文给出免费维修或退款，选C，新型号只是排除范围；Q2为否定题，文中明确没有火灾或财产损失，A与原文相反；Q3第四句要求立即断电并停用热水，D为同义改写；Q4词汇题，目标词指派遣技术人员上门，选B；Q5推断题，只退购买价而不报销第三方安装费，故并非全部费用可退，选D。注意转折限定。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-03",
+   "day": 15,
+   "part": 7,
+   "title": "Job Advertisement: Senior Logistics Coordinator",
+   "options": [
+    "Q1. What is the main purpose of the advertisement? A. To invite applications for a logistics position B. To describe a new hospital customer C. To explain a rotating holiday schedule to current staff D. To announce a certification course",
+    "Q2. Which qualification is NOT required of applicants? A. Five years of relevant operations experience B. Two years in a supervisory role C. Familiarity with inventory-management software D. Experience with temperature-controlled pharmaceuticals",
+    "Q3. What can be inferred about weekend work in the role? A. It occurs every weekend without compensation B. It is required only on national holidays C. It is occasional and offset by extra time off D. It replaces the performance bonus",
+    "Q4. The phrase 'commensurate with experience' means the salary will be A. identical for all candidates B. based on the candidate's level of experience C. paid twice a year D. decided after the practical exercise",
+    "Q5. Why does the cover letter ask about redesigning a process? A. To confirm applicants already hold a logistics certification B. To check authorization to work in Japan C. To test whether applicants can describe improving operations to cut delays D. To replace the panel interview"
+   ],
+   "answer": "Q1 A / Q2 D / Q3 C / Q4 B / Q5 C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "HarborLine Distribution, a regional wholesaler of medical supplies, is seeking a Senior Logistics Coordinator for its Osaka distribution center.",
+     "zh": "医疗用品区域批发商HarborLine Distribution正在为其大阪配送中心招聘高级物流协调员。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The successful candidate will oversee daily inbound and outbound shipments, negotiate rates with carriers, and resolve delivery discrepancies before they affect hospital customers.",
+     "zh": "成功候选人将监督每日出入库运输、与承运商谈判费率，并在交付差异影响医院客户前予以解决。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Applicants should have at least five years of experience in warehouse or freight operations, including two years in a supervisory capacity.",
+     "zh": "申请者应至少有五年仓储或货运运营经验，其中两年为监督岗位。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Familiarity with inventory-management software is essential, while experience with temperature-controlled pharmaceuticals will be regarded as a strong advantage rather than a requirement.",
+     "zh": "熟悉库存管理软件是必备条件，而温控药品经验将被视为显著优势而非硬性要求。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Because the center operates on some national holidays, the coordinator will join a rotating on-call schedule approximately one weekend in four, compensated with additional leave.",
+     "zh": "由于中心在某些法定假日运营，协调员将参加轮值待命，约每四周一个周末，并以额外休假补偿。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The position offers a salary commensurate with experience, a performance bonus paid twice a year, and support for obtaining a logistics certification after the first year.",
+     "zh": "该职位提供与经验相称的薪资、每年两次的绩效奖金，以及第一年后考取物流证书的支持。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "HarborLine does not sponsor work visas for this role, so applicants must already be authorized to work in Japan at the time of application.",
+     "zh": "HarborLine不为该职位担保工作签证，因此申请时必须已获准在日本工作。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "To apply, submit a resume and a cover letter describing a time you redesigned a process to reduce delays, through the careers portal by May 20.",
+     "zh": "申请时请在5月20日前通过招聘门户提交简历和求职信，描述一次你重新设计流程以减少延误的经历。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Shortlisted candidates will be invited to a panel interview and asked to complete a practical exercise based on a simulated shipping backlog.",
+     "zh": "入围候选人将受邀参加小组面试，并完成一项基于模拟运输积压的实操练习。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "HarborLine is an equal-opportunity employer and welcomes applications from candidates returning to the workforce after a career break.",
+     "zh": "HarborLine是机会均等雇主，欢迎职业中断后重返职场的候选人申请。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "逐题定位：Q1首句表明正在招聘，作者意图是邀请申请该物流职位，选A；Q2为否定题，温控药品经验只是优势而非硬性要求，故选D，年限与软件熟悉度均为必备；Q3推断题，约四周轮值一个周末且有补休，改写为偶尔工作并获额外休假，选C；Q4词汇题，薪资与经验相称即按经验水平定薪，选B；Q5求职信要求举例说明如何改流程减延误，选C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-04",
+   "day": 15,
+   "part": 7,
+   "title": "News Report: Riverfront Library Reopens After Renovation",
+   "options": [
+    "Q1. What is the article mainly about? A. A dispute over discarding rare books B. A nonprofit cafe seeking new staff C. Plans to close a reference section permanently D. The reopening of a renovated library and reactions to it",
+    "Q2. Which change is NOT mentioned as part of the renovation? A. A larger collection of books B. Additional study rooms C. A children's reading area D. Step-free access",
+    "Q3. What does Sato imply about the smaller reference section? A. Researchers will no longer be able to obtain stored materials B. Group tables will be removed in September C. The inconvenience is limited because requests are handled promptly D. Rarely used volumes have been thrown away",
+    "Q4. The word 'trade-off' in the article is closest in meaning to A. a commercial exchange B. a compromise involving both gain and loss C. a sudden increase in visitors D. a formal survey"
+   ],
+   "answer": "Q1 D / Q2 A / Q3 C / Q4 B",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The Riverfront Public Library reopened on Saturday after an eight-month renovation that added study rooms, a children's reading area, and step-free access throughout the building.",
+     "zh": "河滨公共图书馆在八个月翻修后于周六重新开放，新增自习室、儿童阅读区和全馆无台阶通道。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "More than 1,200 residents visited on the first day, many of them drawn by a local-history exhibition assembled from photographs donated by families in the neighborhood.",
+     "zh": "首日有1200多名居民到访，许多人被由社区家庭捐赠照片汇集的地方历史展览所吸引。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Library director Mina Sato said the renovation was designed less to increase the size of the collection than to make the building usable for people who had previously found it difficult to enter or to find a quiet place to work.",
+     "zh": "馆长佐藤美奈表示，翻修设计与其说为扩大藏书，不如说为让此前难以进入或找不到安静工作场所的人也能使用该馆。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The ground floor now houses a cafe operated by a local nonprofit, whose profits will fund literacy programs for new residents.",
+     "zh": "一楼现设有由当地非营利组织经营的咖啡馆，其利润将资助面向新居民的识字项目。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Some long-time users, however, expressed concern that the smaller reference section, reduced to make room for group tables, may force researchers to request materials from storage more often.",
+     "zh": "然而，一些长期用户担心，为腾出小组桌而缩小的参考区可能迫使研究人员更常从库房索取资料。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Sato acknowledged the trade-off but noted that requests are typically filled within one business day and that rarely used volumes remain available rather than discarded.",
+     "zh": "佐藤承认这一取舍，但指出索取通常在一个工作日内完成，且很少使用的书籍仍可获得而非被丢弃。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "To mark the reopening, the library will host author talks every Friday evening in June, with tickets free but reservations required because seating is limited.",
+     "zh": "为纪念重新开放，图书馆将在6月每个周五晚举办作家讲座，门票免费但因座位有限需预约。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Officials estimate that annual visits could rise by twenty percent, although they cautioned that the first weekend's crowds may not be a reliable guide to long-term use.",
+     "zh": "官员估计年访问量可能增长20%，但提醒首个周末的人群可能不是长期使用的可靠指标。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "A survey of visitors will be conducted in September to decide whether opening hours should be extended on Sunday evenings.",
+     "zh": "9月将进行访客调查，以决定是否延长周日晚间开放时间。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "逐题定位：Q1首句写图书馆翻修后重开，后文谈居民反应，选D；Q2为否定题，馆长明确翻修并非为扩大藏书，故A未提及，自习室、儿童区与无台阶通道均在首句；Q3推断题，虽承认参考区缩小，但索取资料通常一日内完成，说明不便有限，选C，丢弃书籍与原文相反；Q4词汇题，目标词指有得有失的取舍妥协，选B。注意比较与让步结构。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-05",
+   "day": 15,
+   "part": 7,
+   "title": "难题冲刺3 Part7 双篇 · 采购邮件与供应商回复",
+   "options": [
+    "Q1. Why did Ms. Chen write the first e-mail? A. To cancel Purchase Order 2841 B. To stress that the chairs are needed before the office opening C. To request a catalogue of ergonomic chairs D. To complain about the quality of a previous delivery",
+    "Q2. If Ms. Chen accepts Mr. Alvarez's proposal, how many chairs will be available for the March 17 opening? A. 250 B. 600 C. 350 D. 500",
+    "Q3. Under what condition will the 5 percent discount apply? A. If the buyer accepts the split delivery B. If the buyer pays the full amount in advance C. If the buyer orders 600 additional chairs D. If assembly is completed by March 12",
+    "Q4. According to the two e-mails, which of the following is NOT true? A. A machine breakdown caused the delay. B. The original delivery date was March 10. C. Assembly is free for the first batch. D. Assembly is free for all 600 chairs.",
+    "Q5. What can be inferred about Ms. Chen's company if it accepts the proposal? A. It will postpone its office opening until March 19. B. It will no longer need the remaining 250 chairs. C. It may need temporary seating for some employees. D. It will receive all chairs before March 14."
+   ],
+   "answer": "Q1 B / Q2 C / Q3 A / Q4 D / Q5 C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 1] Dear Mr. Alvarez, I am writing regarding Purchase Order 2841 for 600 ergonomic chairs.",
+     "zh": "【文本1】亲爱的阿尔瓦雷斯先生，我写信是关于 600 把人体工学椅的 2841 号采购订单。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Under our contract, the full order was scheduled to arrive at our new office by March 10.",
+     "zh": "根据合同，全部订单原定于 3 月 10 日前送达我们的新办公室。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Our office opening is fixed for March 17, and we must have seating installed by March 14 at the latest.",
+     "zh": "我们的办公室开业日期定在 3 月 17 日，最迟必须在 3 月 14 日前安装好座椅。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please confirm today whether the March 10 delivery date can still be met.",
+     "zh": "请今天确认是否仍能赶上 3 月 10 日的交货日期。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "If there is any risk of delay, I need to know the exact quantity you can deliver and the revised dates.",
+     "zh": "如果有任何延期风险，我需要知道你们能交付的确切数量和修订后的日期。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Our contract also states that a discount will be discussed if delivery is split or postponed.",
+     "zh": "我们的合同还规定，如果交货被拆分或推迟，将商议折扣。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I appreciate your prompt attention to this urgent matter. Sincerely, Ms. Chen, Procurement Manager.",
+     "zh": "感谢您迅速关注这一紧急事项。此致，陈女士，采购经理。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 2] Dear Ms. Chen, I sincerely apologize, but a machine breakdown at our factory has delayed production.",
+     "zh": "【文本2】亲爱的陈女士，我深表歉意，但我们工厂的机器故障延误了生产。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "We can deliver 350 chairs on March 12, which is before your March 14 installation deadline.",
+     "zh": "我们可以在 3 月 12 日交付 350 把椅子，这在您 3 月 14 日的安装期限之前。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The remaining 250 chairs would arrive on March 19, two days after your office opening.",
+     "zh": "其余 250 把椅子将于 3 月 19 日到达，即您办公室开业两天后。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "To compensate, we will assemble the first batch of 350 chairs free of charge.",
+     "zh": "作为补偿，我们将免费组装第一批 350 把椅子。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Assembly for the second batch would be charged at the normal rate.",
+     "zh": "第二批的组装将按正常费率收费。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "In addition, if you accept this split delivery, we will apply a 5 percent discount to the entire order.",
+     "zh": "此外，如果您接受这种拆分交付，我们将对整个订单给予 5% 的折扣。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Please let me know by tomorrow so that we can reserve the March 12 delivery trucks. Regards, Mr. Alvarez.",
+     "zh": "请在明天前告知我，以便我们预留 3 月 12 日的送货卡车。此致，阿尔瓦雷斯先生。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1定位文本1：开业3月17日、座椅须3月14日前装好，故写信强调时限，选B。Q2跨篇：文本2首批350把3月12日到、余250把3月19日开业后才到，故开业时只有350把，选C。Q3跨篇：文本1提出拆分须谈折扣，文本2明确接受拆分交付才享全单5%折扣，选A。Q4 NOT题：免费组装仅限首批350把，第二批正常收费，D与原文矛盾。Q5推断：开业缺250把座椅，公司可能需临时座椅，选C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-06",
+   "day": 15,
+   "part": 7,
+   "title": "难题冲刺3 Part7 双篇 · 共享办公广告与用户评价",
+   "options": [
+    "Q1. What is the main benefit emphasized in the advertisement? A. Flexible 24-hour access near a station B. Free parking for all members C. Private offices with large storage lockers D. Unlimited free meeting-room use",
+    "Q2. How much did Daniel most likely pay for his first month? A. $180 B. $360 C. $45 D. $90",
+    "Q3. Which advertised feature is criticized in the reviews? A. The quiet floor B. The availability of meeting rooms on Fridays C. The distance from the station D. The 24-hour access",
+    "Q4. According to the advertisement and reviews, which of the following is NOT true? A. Members receive four free meeting-room hours each month. B. The quiet floor is praised by a reviewer. C. Free parking is offered to members. D. A six-month contract is required for the first-month discount.",
+    "Q5. For whom would Harbor Work Hub probably be most suitable? A. A commuter who needs a quiet place to work late B. A driver who needs free on-site parking C. A team that needs meeting rooms all day every Friday D. A worker who needs to store large equipment on site"
+   ],
+   "answer": "Q1 A / Q2 D / Q3 B / Q4 C / Q5 A",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 1] Harbor Work Hub offers flexible desks just a three-minute walk from Central Station.",
+     "zh": "【文本1】Harbor Work Hub 提供灵活工位，距中央车站步行仅三分钟。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Members enjoy 24-hour access, fast Wi-Fi, and a dedicated quiet floor for focused work.",
+     "zh": "会员享有 24 小时出入、高速 Wi-Fi，以及专为专注工作设的安静楼层。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "A standard desk costs $180 per month, including printing and four free meeting-room hours monthly.",
+     "zh": "标准工位每月 180 美元，包括打印服务和每月四小时免费会议室使用。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Sign a six-month contract and receive 50 percent off your first month.",
+     "zh": "签订六个月合同，首月可享五折优惠。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Additional meeting-room hours can be booked through our app at a member rate.",
+     "zh": "额外的会议室时长可通过我们的应用以会员价预订。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Lockers are available for laptops and personal items.",
+     "zh": "我们提供可存放笔记本电脑和个人物品的储物柜。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Visit us this week for a free trial day and a tour of the quiet floor.",
+     "zh": "本周来访可享免费体验日，并参观安静楼层。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 2] Maya R.: The quiet floor is excellent, and I often work there until late in the evening.",
+     "zh": "【文本2】玛雅·R：安静楼层非常好，我经常在那里工作到深夜。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "However, the meeting rooms are almost always fully booked on Fridays, even for members.",
+     "zh": "然而，会议室在周五几乎总是被订满，即使对会员也是如此。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The printers are also slower than I expected when many people print at once.",
+     "zh": "当很多人同时打印时，打印机也比我预期的慢。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Daniel K.: I signed the six-month contract, so the first-month discount made the price very reasonable.",
+     "zh": "丹尼尔·K：我签了六个月合同，所以首月折扣让价格非常合理。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The staff are helpful, and being so close to the station saves me a long commute.",
+     "zh": "工作人员很乐于助人，离车站这么近也省去了我长途通勤。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "My only complaints are that the lockers are too small for my equipment and there is no parking.",
+     "zh": "我唯一的抱怨是储物柜太小装不下我的设备，而且没有停车位。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Overall, I would recommend it to anyone who arrives by train.",
+     "zh": "总的来说，我会推荐给任何乘火车来的人。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1定位广告：近车站、24小时、安静楼层是主打卖点，选A，免费停车与无限会议室均未承诺。Q2跨篇：广告月费180美元、六个月合同首月五折，评价中丹尼尔正是签了六个月合同，故首月付90美元，选D。Q3跨篇：广告宣传每月四小时免费会议室，评价却指出周五会议室总被订满，选B。Q4 NOT题：评价明确说没有停车位，C错误。Q5推断：适合乘火车通勤、需安静晚间工作的人，选A。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-07",
+   "day": 15,
+   "part": 7,
+   "title": "难题冲刺3 Part7 双篇 · 新报销系统通知与培训表",
+   "options": [
+    "Q1. What is the main purpose of the notice? A. To announce a change in travel policy B. To recruit trainers for the Finance Department C. To explain how to book Room A D. To inform staff about a new expense system and its deadlines",
+    "Q2. A department manager who approves expenses should attend which session? A. The March 19 online session for department managers B. The March 18 session for Finance staff only C. No session, because training is optional for managers D. The March 20 session for all employees only",
+    "Q3. An employee who is traveling on March 20 can still be trained and meet the submission deadline by doing what? A. Waiting until April 1 to submit March expenses B. Attending the March 21 make-up session and submitting by March 24 C. Using the old system after March 25 D. Asking Finance to approve expenses without training",
+    "Q4. According to the notice and table, which of the following is NOT true? A. The old system closes on March 25. B. Training is optional for managers who approve expenses. C. March expenses must be submitted by March 24. D. A make-up session is offered on March 21.",
+    "Q5. Why does the notice mention March 24 and March 25 separately? A. To show that training ends before the new system launches B. To indicate that Room A is unavailable on those dates C. To warn that managers must approve expenses in April D. To distinguish the submission deadline from the old system's closing date"
+   ],
+   "answer": "Q1 D / Q2 A / Q3 B / Q4 B / Q5 D",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 1] Notice to all staff: Our new expense system will launch on April 1.",
+     "zh": "【文本1】全体员工通知：我们的新报销系统将于 4 月 1 日上线。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The old system will close permanently on March 25 and will no longer accept entries.",
+     "zh": "旧系统将于 3 月 25 日永久关闭，不再接受录入。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Therefore, all March expenses must be submitted through the old system by March 24.",
+     "zh": "因此，所有 3 月费用必须在 3 月 24 日前通过旧系统提交。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Training is mandatory for department managers who approve expenses.",
+     "zh": "对负责审批费用的部门经理，培训是强制性的。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Other employees are strongly encouraged to attend a session before the launch.",
+     "zh": "强烈鼓励其他员工在上线前参加一次培训。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Please check the training table below and register through the staff portal.",
+     "zh": "请查看下面的培训表，并通过员工门户注册。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 2] The table lists four training sessions in March.",
+     "zh": "【文本2】该表列出了 3 月的四场培训。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "On March 18 at 10 a.m., Finance staff will meet in Room A for a technical briefing.",
+     "zh": "3 月 18 日上午 10 点，财务人员将在 A 会议室参加技术简报会。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "On March 19 at 2 p.m., department managers will attend an online session on approving expenses.",
+     "zh": "3 月 19 日下午 2 点，部门经理将参加关于审批费用的线上培训。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "On March 20 at 10 a.m., all employees are invited to a general session in the main hall.",
+     "zh": "3 月 20 日上午 10 点，邀请全体员工在主厅参加通用培训。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "On March 21 at 3 p.m., a make-up session will be held online for staff who missed earlier sessions.",
+     "zh": "3 月 21 日下午 3 点，将为错过此前培训的员工举办线上补训。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Each session lasts one hour and includes time for questions.",
+     "zh": "每场培训持续一小时，并包含提问时间。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Employees who complete training will receive a quick-reference guide by e-mail.",
+     "zh": "完成培训的员工将通过电子邮件收到快速参考指南。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1定位通知：新系统4月1日上线并给出截止日期，选D。Q2跨篇：通知说审批费用的经理必须培训，表格中3月19日线上场专为部门经理讲审批，故选A，3月18日仅限财务人员是陷阱。Q3跨篇：3月20日出差可参加3月21日补训，且仍赶在3月24日提交期限前，选B。Q4 NOT题：经理培训是强制而非可选，B错误。Q5意图题：3月24日是提交截止、3月25日是旧系统关闭，两日期须区分，选D。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-08",
+   "day": 15,
+   "part": 7,
+   "title": "难题冲刺3 Part7 双篇 · 会议日程与聊天记录",
+   "options": [
+    "Q1. According to the schedule, where will the panel on remote work be held? A. Room 201 B. Room 203 C. Hall A D. Hall B",
+    "Q2. Which session will Lena and Tom most likely attend together? A. The data security session at 10:30 B. The panel on remote work at 2:30 C. The budgeting workshop at 1:00 D. The product demo at 11:30",
+    "Q3. Who will actually deliver the keynote speech? A. Dr. Patel B. Lena C. Tom D. Dr. Nguyen",
+    "Q4. According to the schedule and chat, which of the following is NOT true? A. Tom can attend the full data security session. B. Lena has registered for the budgeting workshop. C. The product demo is scheduled before lunch. D. Lena and Tom plan to meet in the lobby at 12:15.",
+    "Q5. What can be inferred about Lena and Tom's lunch plan? A. It will take place after the closing session. B. It replaces the panel on remote work. C. It fits between the product demo and the budgeting workshop. D. It will be held in Room 203 during the workshop."
+   ],
+   "answer": "Q1 C / Q2 B / Q3 D / Q4 A / Q5 C",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 1] Conference schedule for May 15: The keynote speech on AI ethics begins at 9:00 in Hall A.",
+     "zh": "【文本1】5 月 15 日会议日程：关于人工智能伦理的主旨演讲上午 9 点在 A 厅开始。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The schedule lists Dr. Patel as the keynote speaker.",
+     "zh": "日程表上列出的主旨演讲嘉宾是帕特尔博士。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "At 10:30, a session on data security will be held in Room 201.",
+     "zh": "10 点 30 分，数据安全专场将在 201 室举行。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "At 11:30, a product demo will take place in Hall B.",
+     "zh": "11 点 30 分，产品演示将在 B 厅举行。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "At 1:00, a budgeting workshop in Room 203 requires advance registration.",
+     "zh": "下午 1 点在 203 室举行的预算工作坊需要提前注册。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "At 2:30, a panel discussion on remote work will be held in Hall A.",
+     "zh": "下午 2 点 30 分，关于远程工作的专题讨论将在 A 厅举行。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The closing session begins at 4:00 in Hall A.",
+     "zh": "闭幕专场下午 4 点在 A 厅开始。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 2] Lena: Tom, are you going to the data security session at 10:30?",
+     "zh": "【文本2】莉娜：汤姆，你去参加 10 点 30 分的数据安全专场吗？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Tom: I wanted to, but I have a client call from 10:30 to 11:15, so I will miss it.",
+     "zh": "汤姆：我想去，但我 10 点 30 分到 11 点 15 分有客户电话，所以会错过。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Lena: I have already registered for the budgeting workshop at 1:00, so I cannot skip that.",
+     "zh": "莉娜：我已经注册了下午 1 点的预算工作坊，所以不能缺席。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Tom: Then let us meet in the lobby at 12:15 for lunch after the product demo.",
+     "zh": "汤姆：那我们产品演示后 12 点 15 分在大厅见面吃午饭吧。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Lena: Good idea. By the way, Dr. Patel cancelled, so Dr. Nguyen will give the keynote instead.",
+     "zh": "莉娜：好主意。顺便说，帕特尔博士取消了，所以将由阮博士做主旨演讲。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Tom: Thanks for telling me. Shall we attend the remote-work panel together at 2:30?",
+     "zh": "汤姆：谢谢告诉我。我们一起参加 2 点 30 分的远程工作专题讨论好吗？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Lena: Yes, that works for both of us, and we can go to the closing session afterward.",
+     "zh": "莉娜：好的，那个时间对我们俩都合适，之后我们还可以去闭幕专场。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1定位日程：2点30分远程工作专题讨论在A厅，选C，Room201是数据安全场。Q2跨篇：汤姆因客户电话错过10点30分场，莉娜1点工作坊已注册，两人明确约好共同参加2点30分专题讨论，选B。Q3跨篇：日程写帕特尔博士，但聊天说其取消、改由阮博士演讲，选D。Q4 NOT题：汤姆电话与数据安全场冲突，无法全程参加，A错误。Q5推断：午餐12点15分，介于11点30分演示与1点工作坊之间，选C。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-09",
+   "day": 15,
+   "part": 7,
+   "title": "Part 7 三篇：广告+邮件+表格 — BrightDesk Coworking Plans",
+   "options": [
+    "Q1. If Mr. Patel signs up for the Team Plan on March 28, how much will he pay for that plan in April, excluding optional services? A. $750 B. $600 C. $640 D. $675",
+    "Q2. Why is the Flex Plan unsuitable for each member of Mr. Patel's team? A. It does not allow meeting-room reservations. B. It is available only on weekends. C. Each member needs about 72 hours a month, far more than the 40 hours included. D. It requires a one-year contract.",
+    "Q3. What problem does the Team Plan present for Mr. Patel's team? A. It does not offer weekend access, although two members sometimes work on Saturdays. B. It covers only two named members. C. It includes no meeting-room hours. D. It cannot start in April.",
+    "Q4. If all three members take the Pro Plan, sign up by March 31, and two add weekend access, what is their total cost in May? A. $768 B. $828 C. $960 D. $888",
+    "Q5. Why does Laura Chen advise Mr. Patel to compare the Pro and Team options carefully? A. Both plans include free parking and lockers. B. The Team Plan is cheaper but lacks weekend access, while three Pro Plans will exceed the budget after the discount period. C. The Pro Plan has no meeting-room allowance. D. The Team Plan is available only to new freelancers."
+   ],
+   "answer": "Q1 B / Q2 C / Q3 A / Q4 D / Q5 B",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 1] BrightDesk Hub offers flexible workspaces for freelancers and small teams in downtown Austin.",
+     "zh": "BrightDesk Hub在奥斯汀市中心为自由职业者和小团队提供灵活办公空间。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The Flex Plan costs $180 per month for 40 hours of weekday access between 7 a.m. and 10 p.m.",
+     "zh": "Flex套餐每月180美元，包含工作日上午7点至晚上10点之间40小时的使用权。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Flex members pay $25 per hour for meeting rooms and may purchase additional workspace hours for $6 each.",
+     "zh": "Flex会员使用会议室每小时付25美元，额外办公时长每小时6美元。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The Pro Plan costs $320 per month and includes unlimited weekday access and eight meeting-room hours.",
+     "zh": "Pro套餐每月320美元，包含工作日无限使用权和8小时会议室时长。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Additional meeting-room hours for Pro members cost $15 each, while weekend access can be added for $60 per month.",
+     "zh": "Pro会员额外会议室时长每小时15美元，周末使用权可每月加60美元。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The Team Plan costs $750 per month for up to five named members, all with unlimited weekday access.",
+     "zh": "Team套餐每月750美元，最多五名登记成员，均可工作日无限使用。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The Team Plan includes 20 meeting-room hours, but weekend access is not available under this plan.",
+     "zh": "Team套餐包含20小时会议室时长，但不提供周末使用权。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "New members who sign up by March 31 receive 20 percent off their first two monthly payments.",
+     "zh": "3月31日前报名的新会员前两个月月费享八折。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Discounts do not apply to optional services such as parking, lockers, or guest passes.",
+     "zh": "折扣不适用于停车、储物柜或访客通行证等可选服务。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 2] Dear Mr. Patel, thank you for asking about a workspace for your three-person design team starting in April.",
+     "zh": "亲爱的Patel先生，感谢您咨询为三人设计团队从4月起租用办公空间。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Your team will work on site every Tuesday and Thursday, roughly eight hours each day, for about nine days a month.",
+     "zh": "您的团队每月约九天在每周二和周四到场办公，每天约八小时。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "You also expect one three-hour client meeting each month and occasional Saturday work by two members.",
+     "zh": "您还预计每月有一次三小时客户会议，两名成员偶尔周六工作。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Because your budget is $850 per month before optional services, I recommend comparing the Pro and Team options carefully.",
+     "zh": "由于您每月预算为850美元（不含可选服务），我建议仔细比较Pro和Team方案。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Please note that all named members must show photo identification on their first visit.",
+     "zh": "请注意，所有登记成员首次到访须出示带照片的身份证件。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "If you decide before March 31, I can reserve desks near the windows. Sincerely, Laura Chen",
+     "zh": "如果您在3月31日前决定，我可以预留靠窗的桌位。此致，Laura Chen"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 3] The table lists optional monthly services: lockers cost $20 each, parking spaces cost $90 each, and guest passes cost $15 per visit.",
+     "zh": "表格列出可选月度服务：储物柜每个20美元，停车位每个90美元，访客通行证每次15美元。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Printing is charged at 10 cents per black-and-white page and 40 cents per color page.",
+     "zh": "打印收费为黑白每页10美分，彩色每页40美分。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Meeting rooms can be reserved up to 30 days in advance, but cancellations within 24 hours are charged at half the hourly rate.",
+     "zh": "会议室最多可提前30天预订，但24小时内取消按小时费率的一半收费。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "The center is closed on national holidays, even for members with weekend access.",
+     "zh": "该中心在全国假日关闭，即使有周末使用权的会员也不能使用。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1结合广告与邮件：3月28日报Team享前两月八折，750×80%=600美元。Q2每人每月约9天×8小时=72小时，远超Flex的40小时。Q3广告明确Team无周末使用权，与邮件中两人偶尔周六工作冲突。Q4三人Pro折后320×3×80%=768美元，加两人周末费120美元（不打折），共888美元。Q5 Team便宜却缺周末权限，Pro满足需求但折扣后960美元超850美元预算，故须仔细比较权衡。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-10",
+   "day": 15,
+   "part": 7,
+   "title": "Part 7 三篇：通知+聊天+日程表 — Database Training Sessions",
+   "options": [
+    "Q1. Which session could Ben and Maya attend together? A. The introductory session on May 12 B. The advanced session on May 13 C. The advanced session on May 14 D. The advanced session on May 16",
+    "Q2. What must Maya do before attending that session with Ben? A. Complete the online security module. B. Request permission to watch a recording. C. Change to a morning shift permanently. D. Book a room at headquarters.",
+    "Q3. According to the notice, which of the following is NOT true? A. The new database will launch on May 20. B. Advanced training must be attended live. C. Seats are assigned on a first-come, first-served basis. D. Employees may attend both an introductory and an advanced session.",
+    "Q4. Why can Ben not attend the advanced session on Friday, May 16? A. It is already full. B. He will be traveling on Thursday and Friday. C. He has not completed the security module. D. He works the evening shift that day.",
+    "Q5. What can be inferred about the Wednesday afternoon session? A. It will be recorded for evening-shift staff. B. It has more seats left than any other session. C. Ben and Maya should register soon because only four seats remain. D. It is intended only for employees who have never used the system."
+   ],
+   "answer": "Q1 C / Q2 A / Q3 D / Q4 B / Q5 C",
+   "segments": [
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 1] All employees must complete training before the new client database launches on May 20.",
+     "zh": "所有员工必须在新客户数据库5月20日上线前完成培训。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Introductory sessions cover basic navigation and are required for staff who have never used the system.",
+     "zh": "入门课程介绍基本操作，从未使用过该系统的员工必须参加。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Advanced sessions focus on reporting tools and require completion of the online security module.",
+     "zh": "高级课程侧重报表工具，要求先完成在线安全模块。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Employees may attend only one session, and seats are assigned on a first-come, first-served basis.",
+     "zh": "员工只能参加一场课程，座位按先到先得分配。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Those who work evening shifts may request recorded introductory training, but advanced training must be attended live.",
+     "zh": "晚班员工可申请入门培训录像，但高级培训必须现场参加。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 2] Ben: I finished the security module yesterday, so I want the advanced reporting session.",
+     "zh": "Ben：我昨天完成了安全模块，所以想上高级报表课程。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Maya: I have not taken it yet, and I am on the evening shift next week, so live morning sessions are difficult.",
+     "zh": "Maya：我还没学，而且下周上晚班，所以上午的现场课程很难参加。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Ben: Could you do the introductory recording instead?",
+     "zh": "Ben：那你改看入门录像怎么样？"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Maya: Yes, but my manager also wants me to learn reporting before June, so I will finish the security module this weekend and look for an afternoon advanced session.",
+     "zh": "Maya：可以，但经理还希望我在6月前学会报表，所以我本周末完成安全模块，再找下午的高级课程。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Ben: I am free only on Wednesday afternoon because I travel on Thursday and Friday.",
+     "zh": "Ben：我只有周三下午有空，因为周四和周五要出差。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Maya: Then perhaps we can attend together if there is a Wednesday afternoon advanced session with seats left.",
+     "zh": "Maya：那如果周三下午有还有座位的高级课程，我们也许可以一起参加。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 3] Monday, May 12: Introductory, 9 to 11 a.m., Room A, 12 seats remaining.",
+     "zh": "5月12日周一：入门课，上午9至11点，A室，剩12个座位。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Tuesday, May 13: Advanced, 9 to 11 a.m., Room B, full.",
+     "zh": "5月13日周二：高级课，上午9至11点，B室，已满。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Wednesday, May 14: Advanced, 2 to 4 p.m., Room B, 4 seats remaining.",
+     "zh": "5月14日周三：高级课，下午2至4点，B室，剩4个座位。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Thursday, May 15: Introductory, 2 to 4 p.m., Room A, 8 seats remaining.",
+     "zh": "5月15日周四：入门课，下午2至4点，A室，剩8个座位。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Friday, May 16: Advanced, 2 to 4 p.m., Room C, 10 seats remaining.",
+     "zh": "5月16日周五：高级课，下午2至4点，C室，剩10个座位。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "All sessions are held at headquarters, and participants should bring their employee ID cards.",
+     "zh": "所有课程都在总部举行，参加者应携带员工证。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1须整合三篇：Ben只有周三下午有空，Maya想上高级课，日程表中5月14日周三下午正是高级课且剩4座。Q2通知规定高级课须先完成在线安全模块，Maya尚未完成，计划本周末补上。Q3通知明确每人只能参加一场，故D称可同时上入门与高级课不成立。Q4聊天中Ben说周四、周五出差，因此周五高级课虽有座也无法参加。Q5由通知的先到先得与日程表仅剩4座可推断，两人应尽快报名，以免周三场次满员。",
+     "zh": ""
+    }
+   ]
+  },
+  {
+   "id": "hard3-p7-11",
+   "day": 15,
+   "part": 7,
+   "title": "Part 7 三篇：新闻+评论+公告 — Farmers Market Relocation",
+   "options": [
+    "Q1. Why will the farmers market move to Harbor Park? A. Central Square will undergo drainage repairs and repaving. B. Harbor Park vendors requested a new location. C. The market will expand to five days a week. D. Central Square will become a parking garage.",
+    "Q2. How does the city's announcement address the vendor's parking concern? A. It promises to build 120 additional parking spaces at Harbor Park. B. It lowers stall fees for drivers. C. It moves the market to Sunday mornings. D. It provides a free shuttle from the Central Square parking garage and adds bicycle racks.",
+    "Q3. Which of the following is NOT true about the temporary relocation? A. The market will still operate on Saturdays from 8 a.m. to 1 p.m. B. Harbor Park can accommodate more stalls than Central Square. C. Stall fees will increase during the relocation. D. Vendors may begin setting up at 6 a.m.",
+    "Q4. What is the vendor's attitude toward the move? A. Entirely opposed, because extra stalls will only increase competition. B. Cautiously positive, welcoming the shade and space while worrying about parking and fees. C. Indifferent, because baked goods are unaffected by heat. D. Confident that elderly customers will stop driving.",
+    "Q5. If a vendor who held a permit in May attends the market on all four Saturdays in June, what will happen? A. The vendor will receive priority in stall assignment and pay $160 in total stall fees. B. The vendor will pay $200 because June fees are higher. C. The vendor must compete for a stall with no priority and pay $120. D. The vendor will receive a free stall for the first Saturday."
+   ],
+   "answer": "Q1 A / Q2 D / Q3 C / Q4 B / Q5 A",
+   "segments": [
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 1] The city council voted on Tuesday to move the Riverside Farmers Market from Central Square to Harbor Park from June 7 to September 27.",
+     "zh": "市议会周二投票决定，6月7日至9月27日将河滨农贸市场从中央广场迁至海港公园。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The move is necessary while Central Square undergoes drainage repairs and repaving.",
+     "zh": "中央广场进行排水维修和重新铺路期间，搬迁是必要的。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Officials expect Harbor Park to provide more shade and space for up to 80 stalls, compared with 55 at Central Square.",
+     "zh": "官员预计海港公园有更多阴凉处，可容纳多达80个摊位，而中央广场只有55个。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "However, Harbor Park has only 120 parking spaces, about half as many as Central Square.",
+     "zh": "然而海港公园只有120个停车位，约为中央广场的一半。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The market will continue to operate on Saturdays from 8 a.m. to 1 p.m.",
+     "zh": "市场将继续在周六上午8点至下午1点营业。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "[Text 2] As a vendor who sells baked goods, I welcome the extra shade because summer heat often damages our products.",
+     "zh": "作为卖烘焙食品的摊主，我欢迎更多阴凉，因为夏日高温常损坏我们的产品。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "Still, many of my regular customers are elderly and drive to the market, so reduced parking worries me.",
+     "zh": "不过，我的许多老顾客是开车来市场的老年人，停车位减少让我担忧。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "I also hope the city will not raise stall fees while we are adjusting to a new location.",
+     "zh": "我也希望市政府在我们适应新地点期间不要提高摊位费。"
+    },
+    {
+     "speaker": "en_f",
+     "kind": "passage",
+     "text": "If extra stalls attract new vendors, competition could increase, but a larger market may also bring more shoppers.",
+     "zh": "如果更多摊位吸引新摊主，竞争可能加剧，但更大的市场也可能带来更多购物者。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "[Text 3] The city announced that stall fees will remain $40 per Saturday during the temporary relocation.",
+     "zh": "市政府宣布，临时搬迁期间摊位费保持每个周六40美元。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Vendors who held permits in May will receive priority when stall locations are assigned at Harbor Park.",
+     "zh": "5月持有许可证的摊主在分配海港公园摊位时享有优先权。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "A free shuttle will run every 20 minutes between the Central Square parking garage and Harbor Park from 7:30 a.m. to 1:30 p.m.",
+     "zh": "上午7点30分至下午1点30分，免费班车每20分钟往返于中央广场停车楼与海港公园之间。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Bicycle racks for 200 bicycles will be installed near the park entrance by June 1.",
+     "zh": "6月1日前，公园入口附近将安装可停200辆自行车的车架。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "Vendors may set up from 6 a.m. and must clear their stalls by 2 p.m.",
+     "zh": "摊主可从上午6点开始布置，须在下午2点前清理完摊位。"
+    },
+    {
+     "speaker": "en_m",
+     "kind": "passage",
+     "text": "The market is expected to return to Central Square on October 4, weather permitting.",
+     "zh": "如天气允许，市场预计10月4日返回中央广场。"
+    },
+    {
+     "speaker": "zh_f",
+     "kind": "explain",
+     "text": "Q1新闻指出搬迁原因是中央广场排水维修与重新铺路。Q2须串联三篇：新闻说海港公园停车位仅约一半，评论中摊主担心开车的老顾客，公告则以中央广场停车楼免费班车和200个自行车架回应。Q3公告明确摊位费维持每逢周六40美元，故C称费用上涨不成立，其余均有原文依据。Q4摊主欢迎阴凉与更大空间，同时担忧停车、费用和竞争，态度是谨慎乐观。Q5结合公告条件计算：5月持证者优先分摊，6月四个周六费用为40×4=160美元。",
+     "zh": ""
+    }
+   ]
+  }
+ ]
+}
