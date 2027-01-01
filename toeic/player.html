@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>TOEIC 语音备考</title>
 <style>
+*{box-sizing:border-box}
 body{font-family:system-ui,"Microsoft YaHei",sans-serif;margin:0;background:#111827;color:#e5e7eb}
 header{padding:14px 18px;background:#1f2937;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 h1{font-size:19px;margin:0} select,button{background:#374151;color:#fff;border:1px solid #4b5563;border-radius:8px;padding:7px 12px;font-size:15px}
@@ -36,7 +37,7 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
   header label{font-size:12px;display:inline-flex;align-items:center;gap:4px}
   select,button{padding:6px 8px;font-size:13px;border-radius:6px}
   #scorebar{font-size:11px;padding:5px 10px;flex:0 0 auto;line-height:1.4}
-  main{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;height:auto;min-height:0}
+  main{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;height:auto}
   #list{
     position:fixed;top:0;left:0;bottom:0;width:84vw;max-width:340px;
     background:#111827;border-right:1px solid #374151;
@@ -85,7 +86,7 @@ main{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 60px)}
 <div id="options"></div><div id="segs"></div>
 </section></main>
 <script>
-let pack=null,current=null,segIdx=-1,playing=false,audio=new Audio(),zhCache={},itemStart=0;
+let pack=null,current=null,segIdx=-1,playing=false,audio=new Audio(),zhCache={},itemStart=0,revealed=false;
 const marks=JSON.parse(localStorage.getItem('toeic-marks')||'{}');
 const myAnswers=JSON.parse(localStorage.getItem('toeic-answers')||'{}');
 function saveAnswers(){localStorage.setItem('toeic-answers',JSON.stringify(myAnswers))}
@@ -148,6 +149,7 @@ $('day').innerHTML='<option value="0">全部</option>'+days.map(d=>'<option valu
 function renderList(){
   const day=parseInt($('day').value);
   const part=parseInt($('part').value);const items=pack.items.filter(it=>(!day||it.day===day)&&(part<0||it.part===part));
+  const prevId=current&&current.id;
   $('list').innerHTML='';let lastKey='';
   items.forEach(it=>{
     const key=(it.day||0)+'-'+it.part;
@@ -159,12 +161,15 @@ function renderList(){
     d.innerHTML=it.title+(it.grammar?'<br><small>'+it.grammar+'</small>':'');
     d.onclick=()=>select(it);$('list').appendChild(d);
   });
-  if(items.length)select(items[0]);
+  if(items.length){
+    const keep=prevId&&items.find(x=>x.id===prevId);
+    select(keep||items[0]);
+  }
 }
 $('day').onchange=renderList;$('part').onchange=renderList;
-function isExam(){return $('mode').value==='exam'}
+function isExam(){return $('mode').value==='exam'&&!revealed}
 function select(it){
-  stop();current=it;segIdx=-1;itemStart=Date.now();
+  stop();current=it;segIdx=-1;revealed=false;itemStart=Date.now();
   document.querySelectorAll('.item').forEach(e=>e.classList.toggle('active',e.dataset.id===it.id));
   $('title').textContent=it.title;updateScene();
   renderOptions();renderSegs();
@@ -215,8 +220,14 @@ function renderSegs(){
   });
 }
 function updateScene(){if(!current)return;const ph=$('photo');if(current.part===1){ph.src='/images/'+current.id+'.jpg';ph.style.display='block';ph.onerror=()=>{ph.style.display='none';$('scene').textContent='🖼️ 本题图片未生成：运行 python gen_part1_images.py 补齐（Day1 已生成）'}}else ph.style.display='none';$('scene').textContent=isExam()?'':(current.scene_zh||'')}
-$('mode').onchange=()=>{if(current){renderOptions();renderSegs();updateScene()}};
-$('reveal').onclick=()=>{$('mode').value='study';renderOptions();renderSegs();updateScene()};
+$('mode').onchange=()=>{revealed=false;if(current){renderOptions();renderSegs();updateScene()}};
+$('reveal').onclick=()=>{
+  if(!current)return;
+  revealed=true;
+  renderOptions();renderSegs();updateScene();
+  if(segIdx>=0&&current.segments[segIdx])highlight(segIdx);
+  else $('subtitle').innerHTML='已显示本题答案与讲解'+(current.scene_zh?'<span class="zh">'+current.scene_zh+'</span>':'');
+};
 function highlight(i){
   document.querySelectorAll('.seg').forEach((e,j)=>e.classList.toggle('playing',j===i));
   const s=current.segments[i];
